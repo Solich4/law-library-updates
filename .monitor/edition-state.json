@@ -18,15 +18,10 @@
       ]
     },
     "family": {
-      "editionId": 491992,
-      "editionDate": "20260518",
+      "editionId": 495926,
+      "editionDate": "20261201",
       "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 495926,
-          "editionDate": "20261201"
-        }
-      ]
+      "futureEditions": []
     },
     "water": {
       "editionId": 496074,
@@ -172,8 +167,8 @@
       ]
     },
     "budget": {
-      "editionId": 498753,
-      "editionDate": "20261113",
+      "editionId": 494247,
+      "editionDate": "20261201",
       "officialBodyReady": true,
       "futureEditions": [
         {
@@ -183,10 +178,6 @@
         {
           "editionId": 483533,
           "editionDate": "20280101"
-        },
-        {
-          "editionId": 494247,
-          "editionDate": "20261201"
         },
         {
           "editionId": 494249,
@@ -682,6 +673,119 @@
       ],
       "comparisonBasis": "technical-source-comparison-unreviewed",
       "baselineEditionId": 489497
+    },
+    "family:active-edition-changed:495926:": {
+      "document": "family",
+      "reason": "active-edition-changed",
+      "baseline": {
+        "editionId": 491992,
+        "editionDate": "20260518",
+        "officialBodyReady": true,
+        "futureEditions": [
+          {
+            "editionId": 495926,
+            "editionDate": "20261201"
+          }
+        ]
+      },
+      "observed": {
+        "editionId": 495926,
+        "editionDate": "20261201",
+        "officialBodyReady": true,
+        "futureEditions": []
+      },
+      "reviewRequired": true,
+      "articleChangesStatus": "compared",
+      "comparedEditionIds": [
+        495926
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 495926,
+          "editionDate": "20261201",
+          "future": false,
+          "changes": [
+            {
+              "article": "169",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "33b34f9d42cd15765ebc5231dedd16dc74c3db20d0eafac371460473dcf392cb"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 491992
+    },
+    "budget:active-edition-changed:494247:483532,483533,494249": {
+      "document": "budget",
+      "reason": "active-edition-changed",
+      "baseline": {
+        "editionId": 498753,
+        "editionDate": "20261113",
+        "officialBodyReady": true,
+        "futureEditions": [
+          {
+            "editionId": 483532,
+            "editionDate": "20270901"
+          },
+          {
+            "editionId": 483533,
+            "editionDate": "20280101"
+          },
+          {
+            "editionId": 494247,
+            "editionDate": "20261201"
+          },
+          {
+            "editionId": 494249,
+            "editionDate": "20270101"
+          }
+        ]
+      },
+      "observed": {
+        "editionId": 494247,
+        "editionDate": "20261201",
+        "officialBodyReady": true,
+        "futureEditions": [
+          {
+            "editionId": 483532,
+            "editionDate": "20270901"
+          },
+          {
+            "editionId": 483533,
+            "editionDate": "20280101"
+          },
+          {
+            "editionId": 494249,
+            "editionDate": "20270101"
+          }
+        ]
+      },
+      "reviewRequired": true,
+      "articleChangesStatus": "compared",
+      "comparedEditionIds": [
+        494247
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 494247,
+          "editionDate": "20261201",
+          "future": false,
+          "changes": [
+            {
+              "article": "51",
+              "kind": "changed"
+            },
+            {
+              "article": "57",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "59dba3b637a5162f77babe19b071b3ac6f68d555dc3a3058e648c24152eb36e6"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 498752
     }
   }
 }

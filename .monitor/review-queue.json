@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T08:13:33.356242+00:00",
+  "checkedAt": "2026-12-01T01:57:05.681451+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,276 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202611300080",
+      "title": "Федеральный закон от 30.11.2026 № 381-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300080",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "9a87d05303f0868e4d86bf0c91ca98d8762b086463e16b3f0672d56029fbc1e4",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300054",
+      "title": "Федеральный закон от 30.11.2026 № 380-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300054",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "a81960d6d375916d475ee10d359ccae41e6be565953f7f551495a6e3ecb0a779",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300053",
+      "title": "Федеральный закон от 30.11.2026 № 379-ФЗ \"О внесении изменения в статью 8 Федерального закона \"О социальных гарантиях сотрудникам органов внутренних дел Российской Федерации и внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300053",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "4a9552660dfe5203f0c0042244b65c91d0b992094fc43c5bf2b00af93e69659a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300082",
+      "title": "Федеральный закон от 30.11.2026 № 378-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300082",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "4cb46d03a6bcafa449bf684271bb645cccc5709fd253bf95c1b540479ce8a41c",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300052",
+      "title": "Федеральный закон от 30.11.2026 № 377-ФЗ \"О внесении изменений в статью 18 Федерального закона \"О содержании под стражей подозреваемых и обвиняемых в совершении преступлений\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300052",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "3c64d39cde13d0d5a40685cf4138d1ce6aab7680a920187febe8f6fd5d47f4c3",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300051",
+      "title": "Федеральный закон от 30.11.2026 № 376-ФЗ \"О внесении изменений в Федеральный закон \"Об обеспечении вызова экстренных оперативных служб по единому номеру \"112\" и о внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300051",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "6855d003c57cb4dcc60b5bea048fdfb54d25da0dee524b90c50357550d0d0342",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300050",
+      "title": "Федеральный закон от 30.11.2026 № 375-ФЗ \"О внесении изменений в Федеральный закон \"О страховании вкладов в банках Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300050",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "43962257c621a65e4c80efb4c48022fe613ae929ed397ab0122a59b53338e144",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300049",
+      "title": "Федеральный закон от 30.11.2026 № 374-ФЗ \"О внесении изменения в Федеральный закон \"О страховых пенсиях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300049",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "2008afaa24713b163e3dbd899e5e67cd4531664091af12d2f5c67820bfa5c4a0",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300048",
+      "title": "Федеральный закон от 30.11.2026 № 373-ФЗ \"О внесении изменений в Федеральный закон \"О статусе военнослужащих\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300048",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "535cabed2f3a1facb171945e7a5b91f1c26a61081de61355a5193142ef0593c9",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300085",
+      "title": "Федеральный закон от 30.11.2026 № 372-ФЗ \"О внесении изменения в статью 333-33 части второй Налогового кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300085",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "aa54ad03202d7dd00d42f9b9dd3c96c02bb7222f11ca6f2c94caf679c8bbd67e",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300044",
+      "title": "Федеральный закон от 30.11.2026 № 371-ФЗ \"О внесении изменения в статью 333-35 части второй Налогового кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300044",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "8c4290bf89fe576f63e2d849cbc4070a7b5f77c7a74f33dc2d9d26890d3088e0",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300043",
+      "title": "Федеральный закон от 30.11.2026 № 370-ФЗ \"О внесении изменения в статью 32.4 Кодекса Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300043",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "e56c549aa785bd81b4b146c08471827b2d41bcb5b71e60c8541ee03937b6dc5b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300042",
+      "title": "Федеральный закон от 30.11.2026 № 369-ФЗ \"О внесении изменений в статью 15.39 Кодекса Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300042",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "016ee3d0ae23c89fcb338ff16d33ae82680f2c9878db6274e4c8d01d15c3c0cf",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300041",
+      "title": "Федеральный закон от 30.11.2026 № 368-ФЗ \"О внесении изменений в статьи 3.5 и 14.26 Кодекса Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300041",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "d7542d8d0e9bc729de612005b40c5b3bb6940a359d8302d162e7c6fc86a08691",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300040",
+      "title": "Федеральный закон от 30.11.2026 № 367-ФЗ \"О ратификации Соглашения между Российской Федерацией и Республикой Зимбабве о взаимной защите граждан от злоупотреблений в сфере международной юстиции\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300040",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "0aa8de18bfb186fa71ee0ec1753e5ba90f2689a2238771d71a822ff4f1a52b7e",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300039",
+      "title": "Федеральный закон от 30.11.2026 № 366-ФЗ \"О ратификации Соглашения между Правительством Российской Федерации и Правительством Республики Беларусь об условиях деятельности Белорусско-Российского университета\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300039",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "8a86933e72fc4cad2b417c1eca6b7e64d75e01a81581e6fe9b26ea9204745fc5",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300038",
+      "title": "Федеральный закон от 30.11.2026 № 365-ФЗ \"О ратификации Договора между Российской Федерацией и Королевством Камбоджа о передаче лиц, осужденных к лишению свободы\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300038",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "ebac8272b5ece34abd9f1f8c8caf56da5b947cfd15daae8df806e999746b1d0b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300037",
+      "title": "Федеральный закон от 30.11.2026 № 364-ФЗ \"О ратификации Договора между Российской Федерацией и Республикой Зимбабве о передаче для отбывания наказания лиц, осужденных к лишению свободы\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300037",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "e978e857837cecead09e6f829165c93df6d1b8b6354980e44e28dcd99e317aaf",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300083",
+      "title": "Федеральный закон от 30.11.2026 № 363-ФЗ \"О внесении изменений в части первую и вторую Налогового кодекса Российской Федерации и отдельные законодательные акты Российской Федерации и признании утратившей силу части 5 статьи 5 Федерального закона \"О внесении изменений в отдельные законодательные акты Российской Федерации о налогах и сборах\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300083",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "bd022b0d5e261a5b261f5683425ea29e01a529196c050102700f3830370cab8a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300084",
+      "title": "Федеральный закон от 30.11.2026 № 362-ФЗ \"О налоге на сверхдоходы\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300084",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "66b688cc915e8b29edf24ca963c2cabc0f875bce54c0eabd52a0c2805ac8311a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300104",
+      "title": "Федеральный закон от 30.11.2026 № 361-ФЗ \"О бюджете Федерального фонда обязательного медицинского страхования на 2027 год и на плановый период 2028 и 2029 годов\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300104",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "2e37f455f29095198f6b2e7299d481204f4b6a88d29d941baf1bc573dcccc76b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300103",
+      "title": "Федеральный закон от 30.11.2026 № 360-ФЗ \"О бюджете Фонда пенсионного и социального страхования Российской Федерации на 2027 год и на плановый период 2028 и 2029 годов\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300103",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "bc83e8e5aeb9dbec95f864ac60437db8e944cd48c41487bfbbc080ac040e5848",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300102",
+      "title": "Федеральный закон от 30.11.2026 № 359-ФЗ \"О внесении изменений в Бюджетный кодекс Российской Федерации и отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300102",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "51c390e0a74dda738f6eebc24b3469decf8f4964902c22496ce137a1b4a8a4eb",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300109",
+      "title": "Федеральный закон от 30.11.2026 № 358-ФЗ \"О федеральном бюджете на 2027 год и на плановый период 2028 и 2029 годов\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300109",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "43e080e2f6bd08acc6445a758f9c922d4beae19605b38c4d50640e85947d1c20",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300036",
+      "title": "Федеральный закон от 30.11.2026 № 357-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации, приостановлении действия отдельных положений законодательных актов Российской Федерации, признании утратившими силу отдельных положений законодательных актов Российской Федерации и об установлении особенностей исполнения бюджетов бюджетной системы Российской Федерации в 2027 году\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300036",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "149a6587c777ef056391489c39cbbb53921c0b53aebf0e95ecea2cffdcf39432",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300033",
+      "title": "Указ Президента Российской Федерации от 30.11.2026 № 900 \"О присвоении 155 зенитному ракетному полку почетного наименования\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300033",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "eb0fabe736778c2d54db51337855a8e0e5cd4b19efc5d16d85c7e10b902da077",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202611300032",
+      "title": "Указ Президента Российской Федерации от 30.11.2026 № 899 \"О присвоении 6 мотострелковой дивизии почетного наименования\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202611300032",
+      "publishedAt": "2026-11-29T21:00:00+00:00",
+      "metadataHash": "24d461d87ed8f0560d258a5528a1b107bdd747e7946e1d6382e95b9a0572d433",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202611260009",
       "title": "Указ Президента Российской Федерации от 26.11.2026 № 883 \"О внесении изменений в Положение о Комиссии при Президенте Российской Федерации по вопросам развития технологий искусственного интеллекта и в состав этой Комиссии, утвержденные Указом Президента Российской Федерации от 26 февраля 2026 г. № 116\"",
