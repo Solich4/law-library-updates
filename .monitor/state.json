@@ -2,6 +2,8 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612010003": "396acb5ba6e8264a19ff60af84427e7bf0e0290a6453e3e857ff6d8047a43ae4",
+        "0001202612010002": "05bc3436ade434189a4b14697deaca355caacf23a94ed662db36f16fcda6779b",
         "0001202611300080": "9a87d05303f0868e4d86bf0c91ca98d8762b086463e16b3f0672d56029fbc1e4",
         "0001202611300054": "a81960d6d375916d475ee10d359ccae41e6be565953f7f551495a6e3ecb0a779",
         "0001202611300053": "4a9552660dfe5203f0c0042244b65c91d0b992094fc43c5bf2b00af93e69659a",
@@ -199,9 +201,7 @@
         "0001202609280022": "6358069946ce887048904bc9a5ae7bb51a76174498bb92c39b645b48c49d779f",
         "0001202609280017": "aeae3de01c4070ed2930329e4ad38fc2c441d77a60fcdad18350453fb838b2a7",
         "0001202609280018": "55dbacdc5cb8b739b34177bcefcb4b16a2b6ec6d1665ec9028f1456a1f17c9cc",
-        "0001202609280008": "8dc2b8b92208eb7ec4d329a2fcce855df5b28a60b0b5069c5eb4598f0101def3",
-        "0001202609280005": "663d50ece2ca18fa129345115bb07644f3348613217ba2294c638f93eecfb3e4",
-        "0001202609280007": "221e8127af674c611a59c572c449719a97e8cdaf85bac57943a15840e0d54173"
+        "0001202609280008": "8dc2b8b92208eb7ec4d329a2fcce855df5b28a60b0b5069c5eb4598f0101def3"
       }
     },
     "court": {
@@ -1316,6 +1316,26 @@
       "url": "https://publication.pravo.gov.ru/document/0001202611300032",
       "publishedAt": "2026-11-29T21:00:00+00:00",
       "metadataHash": "24d461d87ed8f0560d258a5528a1b107bdd747e7946e1d6382e95b9a0572d433",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612010003": {
+      "id": "0001202612010003",
+      "title": "Указ Президента Российской Федерации от 01.12.2026 № 906 \"О Чрезвычайном и Полномочном После Российской Федерации в Республике Таджикистан\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612010003",
+      "publishedAt": "2026-11-30T21:00:00+00:00",
+      "metadataHash": "396acb5ba6e8264a19ff60af84427e7bf0e0290a6453e3e857ff6d8047a43ae4",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612010002": {
+      "id": "0001202612010002",
+      "title": "Указ Президента Российской Федерации от 01.12.2026 № 905 \"О Григорьеве С.В.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612010002",
+      "publishedAt": "2026-11-30T21:00:00+00:00",
+      "metadataHash": "05bc3436ade434189a4b14697deaca355caacf23a94ed662db36f16fcda6779b",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
