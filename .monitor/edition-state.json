@@ -199,6 +199,10 @@
         {
           "editionId": 501287,
           "editionDate": "20280701"
+        },
+        {
+          "editionId": 501365,
+          "editionDate": "20270401"
         }
       ]
     },
@@ -1544,6 +1548,71 @@
           {
             "editionId": 501281,
             "editionDate": "20280701"
+          }
+        ]
+      },
+      "reviewRequired": true,
+      "articleChangesStatus": "unavailable",
+      "articleChangeError": "No official article headings"
+    },
+    "budget:new-deferred-edition:494247:483532,501283,501284,501286,501287,501365": {
+      "document": "budget",
+      "reason": "new-deferred-edition",
+      "baseline": {
+        "editionId": 494247,
+        "editionDate": "20261201",
+        "officialBodyReady": false,
+        "futureEditions": [
+          {
+            "editionId": 483532,
+            "editionDate": "20270901"
+          },
+          {
+            "editionId": 501283,
+            "editionDate": "20261211"
+          },
+          {
+            "editionId": 501284,
+            "editionDate": "20270101"
+          },
+          {
+            "editionId": 501286,
+            "editionDate": "20280101"
+          },
+          {
+            "editionId": 501287,
+            "editionDate": "20280701"
+          }
+        ]
+      },
+      "observed": {
+        "editionId": 494247,
+        "editionDate": "20261201",
+        "officialBodyReady": false,
+        "futureEditions": [
+          {
+            "editionId": 483532,
+            "editionDate": "20270901"
+          },
+          {
+            "editionId": 501283,
+            "editionDate": "20261211"
+          },
+          {
+            "editionId": 501284,
+            "editionDate": "20270101"
+          },
+          {
+            "editionId": 501286,
+            "editionDate": "20280101"
+          },
+          {
+            "editionId": 501287,
+            "editionDate": "20280701"
+          },
+          {
+            "editionId": 501365,
+            "editionDate": "20270401"
           }
         ]
       },

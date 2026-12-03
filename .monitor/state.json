@@ -2,6 +2,24 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612020023": "19d103045954bf97e374f113f487d324a3a53227e00bd01b4dcbd49ab911e2de",
+        "0001202612020038": "f016c3f59ef552542a713c1fd50fcb64a0e19adda114235637793757cd49c45a",
+        "0001202612020034": "5d70284bdff849b80842a352edc332f428b2cda7b22e72f09f496a341bd173e0",
+        "0001202612020031": "87749af892bca8aa649278b40018ac03557295ebba0eba1e732b45c72f0882a7",
+        "0001202612020030": "90c3dad7dcaa31c485151d2029fe34037dfa82dfbe7ed62bacf7d91af639bca8",
+        "0001202612020029": "a2a707d73b4f005799b02624caf3ae8738cd4f7d407b7364ea50442644766822",
+        "0001202612020028": "2c49486ed04f01a112e93f84c559830a152310c445fb69bdcfad65c795cdf93d",
+        "0001202612020033": "56de028e98ececef105b2df1144675c4bad416257573536597b319daf10a93ce",
+        "0001202612020037": "1723ee9e0282149a9fcc1e6b7a64512fd41d13b90bc5c2441a238a8825227515",
+        "0001202612020032": "6012c5fafb690a9b992b8613c49df4b824cb92361f3c6c4877db02f9088286e9",
+        "0001202612020036": "c835dea810ce039ccc1534c21fc8f3144a2c82532daecc3d7dd1a4a9fd7f4d9b",
+        "0001202612020035": "7058b443bb0323c84a8584c584f501e9010d194b89eaee375a164fa9da8a8b1f",
+        "0001202612020027": "2e96366d815da6d7cb7be832bde9c7dc4f0c9166c4fed3105ca9c06b5df90305",
+        "0001202612020025": "2561496b7021d5aad7fc4e3ca5e062f5e269b60522f8d8d74148da721f7adbcc",
+        "0001202612020026": "47c657cd3c901813be2357474c9d22846fa435cfad3bb95e67a9548fef2e3e16",
+        "0001202612020024": "2beffc65311f7dd487054cd1d8cc72e1b5fca648c241cb060ef39e6a125aac6e",
+        "0001202612020039": "afc9ac98e8c1378a199f88aa269b2b2c4954dd2d62dc99ab45eadbd2eb866cf6",
+        "0001202612020040": "9bc45f613961437758c6c8c83dea32df58458d40986b782e039497a8dc77f157",
         "0001202612010003": "396acb5ba6e8264a19ff60af84427e7bf0e0290a6453e3e857ff6d8047a43ae4",
         "0001202612010002": "05bc3436ade434189a4b14697deaca355caacf23a94ed662db36f16fcda6779b",
         "0001202611300080": "9a87d05303f0868e4d86bf0c91ca98d8762b086463e16b3f0672d56029fbc1e4",
@@ -183,25 +201,7 @@
         "0001202610060001": "85aaa17a5e0addf9630e3eaad6fc7b2f588731f21b8900b7c0d04e5de5eb0c52",
         "0001202610050002": "bfbc42cbd4893a67f64731dd331975ce7f883eeba767b94dbe7692c0345f6104",
         "0001202610050001": "184afea34af75da9d4cbb95557695d45dfb6f0f38de22fddf90d354e87088d88",
-        "0001202610050003": "ea1ae0a8c32748a8ecd85c2896a42b9fb0efa9adf1d6c7632159a47696709f89",
-        "0001202610020002": "3209d6d3ab4ed1d721c297dfbba6ce040ed0637ef797b4f6476d77da8efe2410",
-        "0001202610020001": "a1aa29690da1266d46931bcd4ce1fa3b8388c44a8ad7ceb2a61fab8635b96c91",
-        "0001202609300003": "7a740042b61609d7f74686d5071e554db807912987f7829500d8f56450b227fb",
-        "0001202609290020": "f0125ed0443c2cfcfa6df32d6ec4a83035eca917356c1b0335af180cf2ec3392",
-        "0001202609290021": "5a365df893bd5879bf2480eb38083fd97926bbe66774990a27946692b7749000",
-        "0001202609290002": "1538efbc7a0dad81aff1c333cfb81fdbfc74161b33463290c91f82dda52826ab",
-        "0001202609290001": "c1e80f47e517674513996d7c32b35f0f9199375e388cdd4a590dee59b51ebce1",
-        "0001202609280036": "bfa2c79f3459cddd5159fedd5b5e031f48d2c15dcb8205446afa98d5d144a6da",
-        "0001202609280038": "ccd9631b3303421078d3ad11204450b2eb90d3eeb05f873764b006c5981df3c6",
-        "0001202609280040": "2a65aa80853b4de73143fdefe4d2e2fec4d55e3daedfe79adfd0934ceaf1c1ed",
-        "0001202609280039": "7de7f8ecf83c358d607fc077dfc10a446ad965062c6bc78bf8159bf03ee51c12",
-        "0001202609280032": "9a78c088ac5e8c342e13f337b23b92224ff8ed06a58838d54ecd4911448aaa18",
-        "0001202609280028": "3a958d98c662c6bbcc3501c1ed396f65697a562746672a42a8e8810cf9cf0e8a",
-        "0001202609280023": "3225c82dee737b4eed35545339ce82135c6d3415b373f79e658218588a1a6808",
-        "0001202609280022": "6358069946ce887048904bc9a5ae7bb51a76174498bb92c39b645b48c49d779f",
-        "0001202609280017": "aeae3de01c4070ed2930329e4ad38fc2c441d77a60fcdad18350453fb838b2a7",
-        "0001202609280018": "55dbacdc5cb8b739b34177bcefcb4b16a2b6ec6d1665ec9028f1456a1f17c9cc",
-        "0001202609280008": "8dc2b8b92208eb7ec4d329a2fcce855df5b28a60b0b5069c5eb4598f0101def3"
+        "0001202610050003": "ea1ae0a8c32748a8ecd85c2896a42b9fb0efa9adf1d6c7632159a47696709f89"
       }
     },
     "court": {
@@ -1336,6 +1336,186 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612010002",
       "publishedAt": "2026-11-30T21:00:00+00:00",
       "metadataHash": "05bc3436ade434189a4b14697deaca355caacf23a94ed662db36f16fcda6779b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020023": {
+      "id": "0001202612020023",
+      "title": "Федеральный конституционный закон от 02.12.2026 № 5-ФКЗ \"О внесении изменений в отдельные федеральные конституционные законы\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020023",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "19d103045954bf97e374f113f487d324a3a53227e00bd01b4dcbd49ab911e2de",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020038": {
+      "id": "0001202612020038",
+      "title": "Федеральный закон от 02.12.2026 № 396-ФЗ \"О внесении изменений в статьи 1 и 13-1 Федерального закона \"О некоммерческих организациях\" и статью 71 Федерального закона \"Об образовании в Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020038",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "f016c3f59ef552542a713c1fd50fcb64a0e19adda114235637793757cd49c45a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020034": {
+      "id": "0001202612020034",
+      "title": "Федеральный закон от 02.12.2026 № 395-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020034",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "5d70284bdff849b80842a352edc332f428b2cda7b22e72f09f496a341bd173e0",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020031": {
+      "id": "0001202612020031",
+      "title": "Федеральный закон от 02.12.2026 № 394-ФЗ \"О внесении изменения в статью 5 Федерального закона \"О коммерческой тайне\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020031",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "87749af892bca8aa649278b40018ac03557295ebba0eba1e732b45c72f0882a7",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020030": {
+      "id": "0001202612020030",
+      "title": "Федеральный закон от 02.12.2026 № 393-ФЗ \"О внесении изменений в статью 17 Федерального закона \"О Государственной компании \"Российские автомобильные дороги\" и о внесении изменений в отдельные законодательные акты Российской Федерации\" и статью 7-2 Федерального закона \"О некоммерческих организациях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020030",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "90c3dad7dcaa31c485151d2029fe34037dfa82dfbe7ed62bacf7d91af639bca8",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020029": {
+      "id": "0001202612020029",
+      "title": "Федеральный закон от 02.12.2026 № 392-ФЗ \"О внесении изменения в статью 7 Федерального закона \"О библиотечном деле\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020029",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "a2a707d73b4f005799b02624caf3ae8738cd4f7d407b7364ea50442644766822",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020028": {
+      "id": "0001202612020028",
+      "title": "Федеральный закон от 02.12.2026 № 391-ФЗ \"О внесении изменений в Федеральный закон \"Об аквакультуре (рыбоводстве) и о внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020028",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "2c49486ed04f01a112e93f84c559830a152310c445fb69bdcfad65c795cdf93d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020033": {
+      "id": "0001202612020033",
+      "title": "Федеральный закон от 02.12.2026 № 390-ФЗ \"О внесении изменения в статью 6 Федерального закона \"О государственной регистрации юридических лиц и индивидуальных предпринимателей\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020033",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "56de028e98ececef105b2df1144675c4bad416257573536597b319daf10a93ce",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020037": {
+      "id": "0001202612020037",
+      "title": "Федеральный закон от 02.12.2026 № 389-ФЗ \"О внесении изменений в Федеральный закон \"О государственной кадастровой оценке\" и признании утратившими силу отдельных положений законодательных актов Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020037",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "1723ee9e0282149a9fcc1e6b7a64512fd41d13b90bc5c2441a238a8825227515",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020032": {
+      "id": "0001202612020032",
+      "title": "Федеральный закон от 02.12.2026 № 388-ФЗ \"О внесении изменений в статьи 87 и 104 Федерального закона \"Об исполнительном производстве\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020032",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "6012c5fafb690a9b992b8613c49df4b824cb92361f3c6c4877db02f9088286e9",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020036": {
+      "id": "0001202612020036",
+      "title": "Федеральный закон от 02.12.2026 № 387-ФЗ \"О внесении изменения в статью 1 Федерального закона \"Об общем числе мировых судей и количестве судебных участков в субъектах Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020036",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "c835dea810ce039ccc1534c21fc8f3144a2c82532daecc3d7dd1a4a9fd7f4d9b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020035": {
+      "id": "0001202612020035",
+      "title": "Федеральный закон от 02.12.2026 № 386-ФЗ \"О внесении изменений в Земельный кодекс Российской Федерации и статьи 2 и 4 Федерального закона \"О гаражных объединениях и о внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020035",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "7058b443bb0323c84a8584c584f501e9010d194b89eaee375a164fa9da8a8b1f",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020027": {
+      "id": "0001202612020027",
+      "title": "Федеральный закон от 02.12.2026 № 385-ФЗ \"О внесении изменений в Уголовный кодекс Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020027",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "2e96366d815da6d7cb7be832bde9c7dc4f0c9166c4fed3105ca9c06b5df90305",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020025": {
+      "id": "0001202612020025",
+      "title": "Федеральный закон от 02.12.2026 № 384-ФЗ \"Об упразднении некоторых районных судов Красноярского края, образовании постоянных судебных присутствий в составе некоторых районных и городских судов Красноярского края и о признании утратившим силу пункта 5 статьи 1 Федерального закона \"О преобразовании судов общей юрисдикции Таймырского (Долгано-Ненецкого) автономного округа и Эвенкийского автономного округа в связи с образованием Красноярского края\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020025",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "2561496b7021d5aad7fc4e3ca5e062f5e269b60522f8d8d74148da721f7adbcc",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020026": {
+      "id": "0001202612020026",
+      "title": "Федеральный закон от 02.12.2026 № 383-ФЗ \"О проведении на территории Московской области эксперимента в сфере строительства, реконструкции жилых домов, садовых домов и хозяйственных построек и внесении изменений в статью 29-1 Федерального закона \"О кадастровой деятельности\" и статью 70 Федерального закона \"О государственной регистрации недвижимости\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020026",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "47c657cd3c901813be2357474c9d22846fa435cfad3bb95e67a9548fef2e3e16",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020024": {
+      "id": "0001202612020024",
+      "title": "Федеральный закон от 02.12.2026 № 382-ФЗ \"О внесении изменения в статью 7 Федерального закона \"О применении положений Уголовного кодекса Российской Федерации и Уголовно-процессуального кодекса Российской Федерации на территориях Донецкой Народной Республики, Луганской Народной Республики, Запорожской области и Херсонской области\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020024",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "2beffc65311f7dd487054cd1d8cc72e1b5fca648c241cb060ef39e6a125aac6e",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020039": {
+      "id": "0001202612020039",
+      "title": "Распоряжение Президента Российской Федерации от 02.12.2026 № 459-рп \"О специальном решении о совершении сделок публичным акционерным обществом \"Нефтяная компания \"ЛУКОЙЛ\" и лицами, находящимися под его контролем\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020039",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "afc9ac98e8c1378a199f88aa269b2b2c4954dd2d62dc99ab45eadbd2eb866cf6",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612020040": {
+      "id": "0001202612020040",
+      "title": "Распоряжение Президента Российской Федерации от 02.12.2026 № 458-рп \"О поощрении\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612020040",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "metadataHash": "9bc45f613961437758c6c8c83dea32df58458d40986b782e039497a8dc77f157",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
