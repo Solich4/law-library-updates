@@ -2,6 +2,12 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612070061": "0bde7ac80b6df52f8a1bd6c418b57ff95982bb992903678d50706f1ef0996bbc",
+        "0001202612070063": "82bd3a5a89d3561e3a3afc8240142090823ff4ba56ffde2a1cb31117d49af145",
+        "0001202612070062": "28a8f97db562537bddbcb5fa9b7feaa58681a81672ba829f36e8e5bf72ed12e2",
+        "0001202612070060": "352392dbda35660306f233bb265180cfd661d7f96c6b2adac6dfe6be1f7df103",
+        "0001202612070030": "b90ffc6e6c244c96f1a480970d087d0110143657de17f72e26c15dde918daa45",
+        "0001202612070064": "c1b29f798589d99bdce8f47bfa4ac2b70c579f63e2b4076e405261525e6e5052",
         "0001202612030021": "99d361e7be6ff928bd2b7b187cd952b85aec0b1a82d8a069699d533a0d72d678",
         "0001202612030018": "730b16ca744e7374585c867b3d910964017ec14b2f6aa8898219288e726ab775",
         "0001202612030017": "14cda60942eb9ad468cedcb4915ce6502ba667b24517479a4655f172d6753b7d",
@@ -195,13 +201,7 @@
         "0001202610120005": "7a42bbf759c99a9bdb3089570d21ba72715754b3269d46c620467896eb21eff4",
         "0001202610120004": "30d0962cd54d39c3ee09fc2118962e7b7da32d365e4695960b438a420df39bed",
         "0001202610120003": "aed1fe4642bc2e8584aa315deeed925065ce951a8226eb7a73d7270616b739ce",
-        "0001202610120002": "74c8c3d89c49e36ea517f8947c1a093b3fe242c0c6a5be084f462c2681b36679",
-        "0001202610120001": "432d70b9d3f0d5eb23c303094170b1f0b526910ccce626fc12ab1347687d2bd6",
-        "0001202610120031": "cd9664a24227b6e4e3d3a277cdf67dcd67829b534c2c128840e4e5395a53dc90",
-        "0001202610120010": "9a652dc804961cc8a61a0df8c1396e616560ff555a17cacc5035390f3b9acc0b",
-        "0001202610120008": "64a38c52ca1a12dc1fac00be63136098db6bc044a48d3531c46f5b2e8d1ce8e5",
-        "0001202610120006": "82fef60aa894b8ed1f48d2a66bdcaa49029822af2d299004dcf9a37e1362eb36",
-        "0001202610120009": "abea92907c9bc9934d9db5703918a35a7caf3dc343832c252875d59a970afebc"
+        "0001202610120002": "74c8c3d89c49e36ea517f8947c1a093b3fe242c0c6a5be084f462c2681b36679"
       }
     },
     "court": {
@@ -1598,6 +1598,66 @@
       "metadataHash": "52acfdac5aed2f23e7a2109c76e87cb70455f93bbc3a1f56a9e89e8898a85cfb",
       "reason": "new-publication",
       "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612070061": {
+      "id": "0001202612070061",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 928 \"О внесении изменений в Положение о Министерстве обороны Российской Федерации, утвержденное Указом Президента Российской Федерации от 16 августа 2004 г. № 1082\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070061",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "0bde7ac80b6df52f8a1bd6c418b57ff95982bb992903678d50706f1ef0996bbc",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612070063": {
+      "id": "0001202612070063",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 927 \"О внесении изменений в Указ Президента Российской Федерации от 7 октября 2022 г. № 722 \"О некоторых вопросах награждения личного состава Вооруженных Сил Российской Федерации, войск национальной гвардии Российской Федерации, Министерства Российской Федерации по делам гражданской обороны, чрезвычайным ситуациям и ликвидации последствий стихийных бедствий и граждан, пребывающих в добровольческих формированиях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070063",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "82bd3a5a89d3561e3a3afc8240142090823ff4ba56ffde2a1cb31117d49af145",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612070062": {
+      "id": "0001202612070062",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 926 \"О внесении изменения в состав Совета при Президенте Российской Федерации по межнациональным отношениям, утвержденный Указом Президента Российской Федерации от 5 июня 2012 г. № 776\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070062",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "28a8f97db562537bddbcb5fa9b7feaa58681a81672ba829f36e8e5bf72ed12e2",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612070060": {
+      "id": "0001202612070060",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 925 \"О внесении изменения в Указ Президента Российской Федерации от 24 августа 2026 г. № 604 \"О мерах по обеспечению безопасности объектов критической инфраструктуры Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070060",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "352392dbda35660306f233bb265180cfd661d7f96c6b2adac6dfe6be1f7df103",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612070030": {
+      "id": "0001202612070030",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 924 \"О реорганизации федерального государственного унитарного предприятия \"Московский эндокринный завод\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070030",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "b90ffc6e6c244c96f1a480970d087d0110143657de17f72e26c15dde918daa45",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612070064": {
+      "id": "0001202612070064",
+      "title": "Распоряжение Президента Российской Федерации от 07.12.2026 № 467-рп \"О специальном решении о совершении сделок акционерным обществом \"Глобал девелопмент\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070064",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "c1b29f798589d99bdce8f47bfa4ac2b70c579f63e2b4076e405261525e6e5052",
+      "reason": "new-publication",
+      "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
     }
   }

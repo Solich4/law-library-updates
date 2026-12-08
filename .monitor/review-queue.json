@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T08:02:08.916713+00:00",
+  "checkedAt": "2026-12-08T01:57:40.563349+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,66 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612070061",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 928 \"О внесении изменений в Положение о Министерстве обороны Российской Федерации, утвержденное Указом Президента Российской Федерации от 16 августа 2004 г. № 1082\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070061",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "0bde7ac80b6df52f8a1bd6c418b57ff95982bb992903678d50706f1ef0996bbc",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612070063",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 927 \"О внесении изменений в Указ Президента Российской Федерации от 7 октября 2022 г. № 722 \"О некоторых вопросах награждения личного состава Вооруженных Сил Российской Федерации, войск национальной гвардии Российской Федерации, Министерства Российской Федерации по делам гражданской обороны, чрезвычайным ситуациям и ликвидации последствий стихийных бедствий и граждан, пребывающих в добровольческих формированиях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070063",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "82bd3a5a89d3561e3a3afc8240142090823ff4ba56ffde2a1cb31117d49af145",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612070062",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 926 \"О внесении изменения в состав Совета при Президенте Российской Федерации по межнациональным отношениям, утвержденный Указом Президента Российской Федерации от 5 июня 2012 г. № 776\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070062",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "28a8f97db562537bddbcb5fa9b7feaa58681a81672ba829f36e8e5bf72ed12e2",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612070060",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 925 \"О внесении изменения в Указ Президента Российской Федерации от 24 августа 2026 г. № 604 \"О мерах по обеспечению безопасности объектов критической инфраструктуры Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070060",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "352392dbda35660306f233bb265180cfd661d7f96c6b2adac6dfe6be1f7df103",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612070030",
+      "title": "Указ Президента Российской Федерации от 07.12.2026 № 924 \"О реорганизации федерального государственного унитарного предприятия \"Московский эндокринный завод\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070030",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "b90ffc6e6c244c96f1a480970d087d0110143657de17f72e26c15dde918daa45",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612070064",
+      "title": "Распоряжение Президента Российской Федерации от 07.12.2026 № 467-рп \"О специальном решении о совершении сделок акционерным обществом \"Глобал девелопмент\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612070064",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "metadataHash": "c1b29f798589d99bdce8f47bfa4ac2b70c579f63e2b4076e405261525e6e5052",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612030021",
       "title": "Указ Президента Российской Федерации от 03.12.2026 № 917 \"О награждении государственными наградами Российской Федерации\"",
