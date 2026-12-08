@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T01:57:40.563349+00:00",
+  "checkedAt": "2026-12-08T18:17:44.893235+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,36 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612080002",
+      "title": "Указ Президента Российской Федерации от 08.12.2026 № 933 \"О Чрезвычайном и Полномочном После Российской Федерации в Республике Наоэро по совместительству\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612080002",
+      "publishedAt": "2026-12-07T21:00:00+00:00",
+      "metadataHash": "fb3a4a6dd5bb697c7bcf4f8533cfb3fd79602d64856fdb6256adddebf50dd748",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612080001",
+      "title": "Указ Президента Российской Федерации от 08.12.2026 № 932 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612080001",
+      "publishedAt": "2026-12-07T21:00:00+00:00",
+      "metadataHash": "d43f74994969fa9bbc51bf75c5600de7056f9e22ac173b62c79687337f212e32",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612080020",
+      "title": "Распоряжение Президента Российской Федерации от 08.12.2026 № 469-рп \"О специальном решении о совершении сделки с акциями акционерного общества \"НИПИгазпереработка\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612080020",
+      "publishedAt": "2026-12-07T21:00:00+00:00",
+      "metadataHash": "3db607288f3b6e7e5d7d8e51c2fcfa38c65d5f42b26209e6a9c0e1ef4b2fff05",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612070061",
       "title": "Указ Президента Российской Федерации от 07.12.2026 № 928 \"О внесении изменений в Положение о Министерстве обороны Российской Федерации, утвержденное Указом Президента Российской Федерации от 16 августа 2004 г. № 1082\"",

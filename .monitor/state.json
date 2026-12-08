@@ -2,6 +2,9 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612080002": "fb3a4a6dd5bb697c7bcf4f8533cfb3fd79602d64856fdb6256adddebf50dd748",
+        "0001202612080001": "d43f74994969fa9bbc51bf75c5600de7056f9e22ac173b62c79687337f212e32",
+        "0001202612080020": "3db607288f3b6e7e5d7d8e51c2fcfa38c65d5f42b26209e6a9c0e1ef4b2fff05",
         "0001202612070061": "0bde7ac80b6df52f8a1bd6c418b57ff95982bb992903678d50706f1ef0996bbc",
         "0001202612070063": "82bd3a5a89d3561e3a3afc8240142090823ff4ba56ffde2a1cb31117d49af145",
         "0001202612070062": "28a8f97db562537bddbcb5fa9b7feaa58681a81672ba829f36e8e5bf72ed12e2",
@@ -198,10 +201,7 @@
         "0001202610150003": "f6e70146e7118cef45bfa2fcbda1d7ba86f436ce211c12f93754ca25542499c2",
         "0001202610150001": "91d74d8b6b8099e8f6f36d77434c363965b79b5565106a3e3094a2bd0de12083",
         "0001202610150052": "e12b97190538ecbca41ab78bb59e661446a4faaab51d22ea0bf3c4328d84d0d2",
-        "0001202610120005": "7a42bbf759c99a9bdb3089570d21ba72715754b3269d46c620467896eb21eff4",
-        "0001202610120004": "30d0962cd54d39c3ee09fc2118962e7b7da32d365e4695960b438a420df39bed",
-        "0001202610120003": "aed1fe4642bc2e8584aa315deeed925065ce951a8226eb7a73d7270616b739ce",
-        "0001202610120002": "74c8c3d89c49e36ea517f8947c1a093b3fe242c0c6a5be084f462c2681b36679"
+        "0001202610120005": "7a42bbf759c99a9bdb3089570d21ba72715754b3269d46c620467896eb21eff4"
       }
     },
     "court": {
@@ -1656,6 +1656,36 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612070064",
       "publishedAt": "2026-12-06T21:00:00+00:00",
       "metadataHash": "c1b29f798589d99bdce8f47bfa4ac2b70c579f63e2b4076e405261525e6e5052",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612080002": {
+      "id": "0001202612080002",
+      "title": "Указ Президента Российской Федерации от 08.12.2026 № 933 \"О Чрезвычайном и Полномочном После Российской Федерации в Республике Наоэро по совместительству\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612080002",
+      "publishedAt": "2026-12-07T21:00:00+00:00",
+      "metadataHash": "fb3a4a6dd5bb697c7bcf4f8533cfb3fd79602d64856fdb6256adddebf50dd748",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612080001": {
+      "id": "0001202612080001",
+      "title": "Указ Президента Российской Федерации от 08.12.2026 № 932 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612080001",
+      "publishedAt": "2026-12-07T21:00:00+00:00",
+      "metadataHash": "d43f74994969fa9bbc51bf75c5600de7056f9e22ac173b62c79687337f212e32",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612080020": {
+      "id": "0001202612080020",
+      "title": "Распоряжение Президента Российской Федерации от 08.12.2026 № 469-рп \"О специальном решении о совершении сделки с акциями акционерного общества \"НИПИгазпереработка\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612080020",
+      "publishedAt": "2026-12-07T21:00:00+00:00",
+      "metadataHash": "3db607288f3b6e7e5d7d8e51c2fcfa38c65d5f42b26209e6a9c0e1ef4b2fff05",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"

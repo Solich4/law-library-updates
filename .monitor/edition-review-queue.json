@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T01:57:49.344765+00:00",
+  "checkedAt": "2026-12-08T18:17:53.832376+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
   "errors": [],
@@ -774,8 +774,31 @@
         ]
       },
       "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangesStatus": "compared",
+      "articleChangeError": "No official article headings",
+      "comparedEditionIds": [
+        494247
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 494247,
+          "editionDate": "20261201",
+          "future": false,
+          "changes": [
+            {
+              "article": "51",
+              "kind": "changed"
+            },
+            {
+              "article": "57",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "b390e5dfa9743d8477d49e8f43adc8d3f4a16ab0c33c8271f1a01612f4ab796b"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 498752
     },
     "budget:new-deferred-edition:494247:483532,501283,501284,501286,501287": {
       "document": "budget",
@@ -900,8 +923,131 @@
         ]
       },
       "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article source total timeout"
+      "articleChangesStatus": "compared",
+      "articleChangeError": "Article source total timeout",
+      "comparedEditionIds": [
+        501259
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 501259,
+          "editionDate": "20261130",
+          "future": false,
+          "changes": [
+            {
+              "article": "146",
+              "kind": "changed"
+            },
+            {
+              "article": "149",
+              "kind": "changed"
+            },
+            {
+              "article": "164",
+              "kind": "changed"
+            },
+            {
+              "article": "170",
+              "kind": "changed"
+            },
+            {
+              "article": "171",
+              "kind": "changed"
+            },
+            {
+              "article": "200",
+              "kind": "changed"
+            },
+            {
+              "article": "201",
+              "kind": "changed"
+            },
+            {
+              "article": "204",
+              "kind": "changed"
+            },
+            {
+              "article": "214.7",
+              "kind": "changed"
+            },
+            {
+              "article": "217",
+              "kind": "changed"
+            },
+            {
+              "article": "250",
+              "kind": "changed"
+            },
+            {
+              "article": "251",
+              "kind": "changed"
+            },
+            {
+              "article": "264",
+              "kind": "changed"
+            },
+            {
+              "article": "265",
+              "kind": "changed"
+            },
+            {
+              "article": "271",
+              "kind": "changed"
+            },
+            {
+              "article": "272",
+              "kind": "changed"
+            },
+            {
+              "article": "283",
+              "kind": "changed"
+            },
+            {
+              "article": "284",
+              "kind": "changed"
+            },
+            {
+              "article": "317",
+              "kind": "changed"
+            },
+            {
+              "article": "342",
+              "kind": "changed"
+            },
+            {
+              "article": "346.2",
+              "kind": "changed"
+            },
+            {
+              "article": "346.15",
+              "kind": "changed"
+            },
+            {
+              "article": "346.16",
+              "kind": "changed"
+            },
+            {
+              "article": "396",
+              "kind": "changed"
+            },
+            {
+              "article": "407",
+              "kind": "changed"
+            },
+            {
+              "article": "408",
+              "kind": "changed"
+            },
+            {
+              "article": "422",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "887f8833484f84ad5d217240ca2789c806cc2653456d97dd7a2dba7b809b7d68"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 496111
     },
     "tax-2:active-body-status-changed:501259:483515,501262,501263,501264,501265,501266,501267,501268,501269,501270": {
       "document": "tax-2",
@@ -1745,6 +1891,134 @@
       ],
       "comparisonBasis": "technical-source-comparison-unreviewed",
       "baselineEditionId": 496043
+    },
+    "budget:active-body-status-changed:494247:483532,501283,501284,501286,501287,501365": {
+      "document": "budget",
+      "reason": "active-body-status-changed",
+      "baseline": {
+        "editionId": 494247,
+        "editionDate": "20261201",
+        "officialBodyReady": false,
+        "futureEditions": [
+          {
+            "editionId": 483532,
+            "editionDate": "20270901"
+          },
+          {
+            "editionId": 501283,
+            "editionDate": "20261211"
+          },
+          {
+            "editionId": 501284,
+            "editionDate": "20270101"
+          },
+          {
+            "editionId": 501286,
+            "editionDate": "20280101"
+          },
+          {
+            "editionId": 501287,
+            "editionDate": "20280701"
+          },
+          {
+            "editionId": 501365,
+            "editionDate": "20270401"
+          }
+        ]
+      },
+      "observed": {
+        "editionId": 494247,
+        "editionDate": "20261201",
+        "officialBodyReady": true,
+        "futureEditions": [
+          {
+            "editionId": 483532,
+            "editionDate": "20270901"
+          },
+          {
+            "editionId": 501283,
+            "editionDate": "20261211"
+          },
+          {
+            "editionId": 501284,
+            "editionDate": "20270101"
+          },
+          {
+            "editionId": 501286,
+            "editionDate": "20280101"
+          },
+          {
+            "editionId": 501287,
+            "editionDate": "20280701"
+          },
+          {
+            "editionId": 501365,
+            "editionDate": "20270401"
+          }
+        ]
+      },
+      "reviewRequired": true,
+      "articleChangesStatus": "compared",
+      "comparedEditionIds": [
+        494247
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 494247,
+          "editionDate": "20261201",
+          "future": false,
+          "changes": [
+            {
+              "article": "51",
+              "kind": "changed"
+            },
+            {
+              "article": "57",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "b390e5dfa9743d8477d49e8f43adc8d3f4a16ab0c33c8271f1a01612f4ab796b"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 498752
+    },
+    "criminal-procedure:new-deferred-edition:501417:501681": {
+      "document": "criminal-procedure",
+      "reason": "new-deferred-edition",
+      "baseline": {
+        "editionId": 501417,
+        "editionDate": "20261203",
+        "officialBodyReady": true,
+        "futureEditions": []
+      },
+      "observed": {
+        "editionId": 501417,
+        "editionDate": "20261203",
+        "officialBodyReady": true,
+        "futureEditions": [
+          {
+            "editionId": 501681,
+            "editionDate": "20261213"
+          }
+        ]
+      },
+      "reviewRequired": true,
+      "articleChangesStatus": "compared",
+      "comparedEditionIds": [
+        501681
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 501681,
+          "editionDate": "20261213",
+          "future": true,
+          "changes": [],
+          "sourceSha256": "7dcddb865c37f062a511f7dd5e282198a13e9e3daa574367f74091ae3fb1af37"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 495402
     }
   },
   "observed": {
@@ -1934,7 +2208,7 @@
     "budget": {
       "editionId": 494247,
       "editionDate": "20261201",
-      "officialBodyReady": false,
+      "officialBodyReady": true,
       "futureEditions": [
         {
           "editionId": 483532,
@@ -2059,7 +2333,12 @@
       "editionId": 501417,
       "editionDate": "20261203",
       "officialBodyReady": true,
-      "futureEditions": []
+      "futureEditions": [
+        {
+          "editionId": 501681,
+          "editionDate": "20261213"
+        }
+      ]
     },
     "administrative-offences": {
       "editionId": 496101,
