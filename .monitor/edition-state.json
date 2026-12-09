@@ -950,8 +950,40 @@
         ]
       },
       "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangesStatus": "compared",
+      "articleChangeError": "No official article headings",
+      "comparedEditionIds": [
+        501218,
+        501219
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 501218,
+          "editionDate": "20270101",
+          "future": true,
+          "changes": [
+            {
+              "article": "43",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "014291e8ff1ff74593070e48c7122c5c1b91c43f23312304bb3e5e9042db6612"
+        },
+        {
+          "editionId": 501219,
+          "editionDate": "20270301",
+          "future": true,
+          "changes": [
+            {
+              "article": "43",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "0ff5aa818227c44f4f1e47ea511ef52e88fcd5a8fcf4268fdf0c4486967561e1"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 496043
     },
     "housing:active-edition-changed:501232:485998,485999,495376": {
       "document": "housing",
@@ -2096,8 +2128,63 @@
         ]
       },
       "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangesStatus": "compared",
+      "articleChangeError": "No official article headings",
+      "comparedEditionIds": [
+        501418
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 501418,
+          "editionDate": "20261213",
+          "future": true,
+          "changes": [
+            {
+              "article": "27",
+              "kind": "changed"
+            },
+            {
+              "article": "39.10",
+              "kind": "changed"
+            },
+            {
+              "article": "39.16",
+              "kind": "changed"
+            },
+            {
+              "article": "39.20",
+              "kind": "changed"
+            },
+            {
+              "article": "39.23",
+              "kind": "changed"
+            },
+            {
+              "article": "39.33",
+              "kind": "changed"
+            },
+            {
+              "article": "39.34",
+              "kind": "changed"
+            },
+            {
+              "article": "70.1",
+              "kind": "changed"
+            },
+            {
+              "article": "87",
+              "kind": "changed"
+            },
+            {
+              "article": "93",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "29752f55353ce542c7add773950f1356515b21e1ddc11c22068c16c4dcfe0dad"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 486035
     },
     "criminal:new-deferred-edition:496140:494253,501424": {
       "document": "criminal",

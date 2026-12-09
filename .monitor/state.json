@@ -206,6 +206,7 @@
     },
     "court": {
       "known": {
+        "0001202612090001": "2ce247df45228c043ce8d1c70ec0d8df5a822cf0e56ee4a2ecc9b7ccc98c83b2",
         "0001202612030001": "52acfdac5aed2f23e7a2109c76e87cb70455f93bbc3a1f56a9e89e8898a85cfb",
         "0001202611260001": "f4cff6c8be622713603c9003627563d706f7f879b07d44a4fa3df9d7bdc2a895",
         "0001202611250001": "8a1009750485c7cdf928e54af766a0ddcf26832ef4466f974b27d28356fc5122",
@@ -404,8 +405,7 @@
         "0001202310200001": "0743e0815d873e94960e1c25416b1bab1ff1961437a6d3837d70baf3a91ec25c",
         "0001202310160002": "71cd0c2849aa279d82e703258a36bb61310c2ae68640b8129846a9a311c67e74",
         "0001202310050001": "6cd1cc6daba54634aadff0ed109f5ca44d8a988bf8bb77f7f9fbd77d059f694a",
-        "0001202309280001": "050b1d85571c86d910a74b8d14e35b6bb2b1b6d5b5af0dc37efbea2b31ccf1ac",
-        "0001202307260001": "297aeaace7920441183850e731f4f4152c3d7f1ae2bc67bac0ee825f7775d615"
+        "0001202309280001": "050b1d85571c86d910a74b8d14e35b6bb2b1b6d5b5af0dc37efbea2b31ccf1ac"
       }
     }
   },
@@ -1688,6 +1688,16 @@
       "metadataHash": "3db607288f3b6e7e5d7d8e51c2fcfa38c65d5f42b26209e6a9c0e1ef4b2fff05",
       "reason": "new-publication",
       "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612090001": {
+      "id": "0001202612090001",
+      "title": "Постановление Конституционного Суда Российской Федерации от 08.12.2026 № 70-П по делу о проверке конституционности статей 124 и 125 Уголовно-процессуального кодекса Российской Федерации в связи с жалобой гражданина Иванова Сергея Владимировича",
+      "url": "https://publication.pravo.gov.ru/document/0001202612090001",
+      "publishedAt": "2026-12-08T21:00:00+00:00",
+      "metadataHash": "2ce247df45228c043ce8d1c70ec0d8df5a822cf0e56ee4a2ecc9b7ccc98c83b2",
+      "reason": "new-publication",
+      "sourceGroup": "court",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
     }
   }

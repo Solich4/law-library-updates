@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T03:48:07.196773+00:00",
+  "checkedAt": "2026-12-09T20:52:10.835228+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,16 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612090001",
+      "title": "Постановление Конституционного Суда Российской Федерации от 08.12.2026 № 70-П по делу о проверке конституционности статей 124 и 125 Уголовно-процессуального кодекса Российской Федерации в связи с жалобой гражданина Иванова Сергея Владимировича",
+      "url": "https://publication.pravo.gov.ru/document/0001202612090001",
+      "publishedAt": "2026-12-08T21:00:00+00:00",
+      "metadataHash": "2ce247df45228c043ce8d1c70ec0d8df5a822cf0e56ee4a2ecc9b7ccc98c83b2",
+      "reason": "new-publication",
+      "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612080002",
       "title": "Указ Президента Российской Федерации от 08.12.2026 № 933 \"О Чрезвычайном и Полномочном После Российской Федерации в Республике Наоэро по совместительству\"",
