@@ -2,6 +2,7 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612120001": "89f4c2c74fb49a4a20608e4e382c2e6d64fa0b555f861915c7c45c5f4f023d3d",
         "0001202612080002": "fb3a4a6dd5bb697c7bcf4f8533cfb3fd79602d64856fdb6256adddebf50dd748",
         "0001202612080001": "d43f74994969fa9bbc51bf75c5600de7056f9e22ac173b62c79687337f212e32",
         "0001202612080020": "3db607288f3b6e7e5d7d8e51c2fcfa38c65d5f42b26209e6a9c0e1ef4b2fff05",
@@ -200,8 +201,7 @@
         "0001202610150004": "b3b5784bbb3ee76515de9279b500c2208bcf38f40808d9050c1eba0907c18a2e",
         "0001202610150003": "f6e70146e7118cef45bfa2fcbda1d7ba86f436ce211c12f93754ca25542499c2",
         "0001202610150001": "91d74d8b6b8099e8f6f36d77434c363965b79b5565106a3e3094a2bd0de12083",
-        "0001202610150052": "e12b97190538ecbca41ab78bb59e661446a4faaab51d22ea0bf3c4328d84d0d2",
-        "0001202610120005": "7a42bbf759c99a9bdb3089570d21ba72715754b3269d46c620467896eb21eff4"
+        "0001202610150052": "e12b97190538ecbca41ab78bb59e661446a4faaab51d22ea0bf3c4328d84d0d2"
       }
     },
     "court": {
@@ -1698,6 +1698,16 @@
       "metadataHash": "2ce247df45228c043ce8d1c70ec0d8df5a822cf0e56ee4a2ecc9b7ccc98c83b2",
       "reason": "new-publication",
       "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612120001": {
+      "id": "0001202612120001",
+      "title": "Указ Президента Российской Федерации от 12.12.2026 № 936 \"О присвоении дипломатических рангов\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612120001",
+      "publishedAt": "2026-12-11T21:00:00+00:00",
+      "metadataHash": "89f4c2c74fb49a4a20608e4e382c2e6d64fa0b555f861915c7c45c5f4f023d3d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
     }
   }
