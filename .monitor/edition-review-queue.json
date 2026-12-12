@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T09:13:59.502444+00:00",
+  "checkedAt": "2026-12-12T05:52:38.079074+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
   "errors": [],
@@ -1375,7 +1375,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "Article source total timeout"
     },
     "administrative-offences:new-deferred-edition:496101:495401,496102,501253": {
       "document": "administrative-offences",
@@ -1844,8 +1844,163 @@
         ]
       },
       "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangesStatus": "compared",
+      "articleChangeError": "No official article headings",
+      "comparedEditionIds": [
+        501424
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 501424,
+          "editionDate": "20261213",
+          "future": true,
+          "changes": [
+            {
+              "article": "146",
+              "kind": "changed"
+            },
+            {
+              "article": "159",
+              "kind": "changed"
+            },
+            {
+              "article": "165",
+              "kind": "changed"
+            },
+            {
+              "article": "170.2",
+              "kind": "changed"
+            },
+            {
+              "article": "171",
+              "kind": "changed"
+            },
+            {
+              "article": "171.1",
+              "kind": "changed"
+            },
+            {
+              "article": "171.5",
+              "kind": "changed"
+            },
+            {
+              "article": "172",
+              "kind": "changed"
+            },
+            {
+              "article": "172.2",
+              "kind": "changed"
+            },
+            {
+              "article": "172.3",
+              "kind": "changed"
+            },
+            {
+              "article": "175",
+              "kind": "changed"
+            },
+            {
+              "article": "176",
+              "kind": "changed"
+            },
+            {
+              "article": "177",
+              "kind": "changed"
+            },
+            {
+              "article": "178",
+              "kind": "changed"
+            },
+            {
+              "article": "180",
+              "kind": "changed"
+            },
+            {
+              "article": "185",
+              "kind": "changed"
+            },
+            {
+              "article": "185.1",
+              "kind": "changed"
+            },
+            {
+              "article": "185.2",
+              "kind": "changed"
+            },
+            {
+              "article": "185.4",
+              "kind": "changed"
+            },
+            {
+              "article": "185.6",
+              "kind": "changed"
+            },
+            {
+              "article": "186",
+              "kind": "changed"
+            },
+            {
+              "article": "191",
+              "kind": "changed"
+            },
+            {
+              "article": "192",
+              "kind": "changed"
+            },
+            {
+              "article": "193.1",
+              "kind": "changed"
+            },
+            {
+              "article": "194",
+              "kind": "changed"
+            },
+            {
+              "article": "195",
+              "kind": "changed"
+            },
+            {
+              "article": "196",
+              "kind": "changed"
+            },
+            {
+              "article": "197",
+              "kind": "changed"
+            },
+            {
+              "article": "199",
+              "kind": "changed"
+            },
+            {
+              "article": "199.1",
+              "kind": "changed"
+            },
+            {
+              "article": "199.2",
+              "kind": "changed"
+            },
+            {
+              "article": "199.3",
+              "kind": "changed"
+            },
+            {
+              "article": "199.4",
+              "kind": "changed"
+            },
+            {
+              "article": "200.4",
+              "kind": "changed"
+            },
+            {
+              "article": "200.6",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "efee71f55c5454e66c8ca417060684b7767fa955429490fbc4345aa1c93f72e6"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 496140
     },
     "criminal-procedure:active-edition-changed:501417:": {
       "document": "criminal-procedure",
