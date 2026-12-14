@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-13T13:24:28.362591+00:00",
+  "checkedAt": "2026-12-14T07:52:22.065434+00:00",
   "mode": "live-official-trigger",
-  "transports": {
-    "president": "http-untrusted-trigger-only",
-    "court": "http-untrusted-trigger-only"
-  },
+  "transports": {},
   "lawCurrentnessConfirmed": false,
   "contentPublished": false,
   "monitoringSince": "2026-10-23",
-  "problems": [],
+  "problems": [
+    "president: <urlopen error timed out>; <urlopen error timed out>",
+    "court: <urlopen error timed out>; <urlopen error timed out>"
+  ],
   "pendingReview": [
     {
       "id": "0001202612120001",
