@@ -1,113 +1,8 @@
 {
-  "checkedAt": "2026-12-14T07:55:18.644666+00:00",
+  "checkedAt": "2026-12-15T10:03:21.245441+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
-  "errors": [
-    {
-      "document": "police",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "labour",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "family",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "water",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "housing",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "land",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "criminal",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "forest",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "urban",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "air",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "inland-water",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "penal-enforcement",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "civil-3",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "civil-4",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "budget",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "arbitration",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "administrative-procedure",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "merchant-shipping",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "civil-procedure",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "tax-2",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "civil-1",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "civil-2",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "criminal-procedure",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "administrative-offences",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "tax-1",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "constitution",
-      "error": "<urlopen error timed out>"
-    }
-  ],
+  "errors": [],
   "pending": {
     "land:new-deferred-edition:486035:496107,498750": {
       "document": "land",
@@ -628,7 +523,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "police:active-body-status-changed:501217:501218,501219": {
       "document": "police",
@@ -656,7 +551,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "police:new-deferred-edition:501217:501218,501219": {
       "document": "police",
@@ -988,7 +883,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "tax-2:active-edition-changed:501259:483515,501262,501263,501264,501265,501266,501267,501268,501269,501270": {
       "document": "tax-2",
@@ -1480,7 +1375,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "administrative-offences:new-deferred-edition:496101:495401,496102,501253": {
       "document": "administrative-offences",
@@ -1763,8 +1658,1523 @@
         ]
       },
       "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangesStatus": "compared",
+      "articleChangeError": "No official article headings",
+      "comparedEditionIds": [
+        501277,
+        501278,
+        501279,
+        501280,
+        501281
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 501277,
+          "editionDate": "20270101",
+          "future": true,
+          "changes": [
+            {
+              "article": "2",
+              "kind": "changed"
+            },
+            {
+              "article": "4",
+              "kind": "changed"
+            },
+            {
+              "article": "6.1",
+              "kind": "changed"
+            },
+            {
+              "article": "8",
+              "kind": "changed"
+            },
+            {
+              "article": "11",
+              "kind": "changed"
+            },
+            {
+              "article": "11.3",
+              "kind": "changed"
+            },
+            {
+              "article": "13",
+              "kind": "changed"
+            },
+            {
+              "article": "21",
+              "kind": "changed"
+            },
+            {
+              "article": "23",
+              "kind": "changed"
+            },
+            {
+              "article": "24.2",
+              "kind": "changed"
+            },
+            {
+              "article": "25.13",
+              "kind": "changed"
+            },
+            {
+              "article": "25.14",
+              "kind": "changed"
+            },
+            {
+              "article": "31",
+              "kind": "changed"
+            },
+            {
+              "article": "45",
+              "kind": "changed"
+            },
+            {
+              "article": "46",
+              "kind": "changed"
+            },
+            {
+              "article": "52",
+              "kind": "changed"
+            },
+            {
+              "article": "59",
+              "kind": "changed"
+            },
+            {
+              "article": "60",
+              "kind": "changed"
+            },
+            {
+              "article": "69",
+              "kind": "changed"
+            },
+            {
+              "article": "73",
+              "kind": "changed"
+            },
+            {
+              "article": "74",
+              "kind": "changed"
+            },
+            {
+              "article": "75",
+              "kind": "changed"
+            },
+            {
+              "article": "76",
+              "kind": "changed"
+            },
+            {
+              "article": "77",
+              "kind": "changed"
+            },
+            {
+              "article": "79",
+              "kind": "changed"
+            },
+            {
+              "article": "82",
+              "kind": "changed"
+            },
+            {
+              "article": "83",
+              "kind": "changed"
+            },
+            {
+              "article": "84",
+              "kind": "changed"
+            },
+            {
+              "article": "85",
+              "kind": "changed"
+            },
+            {
+              "article": "86",
+              "kind": "changed"
+            },
+            {
+              "article": "100",
+              "kind": "changed"
+            },
+            {
+              "article": "101",
+              "kind": "changed"
+            },
+            {
+              "article": "101.4",
+              "kind": "changed"
+            },
+            {
+              "article": "102",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-1",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-6",
+              "kind": "changed"
+            },
+            {
+              "article": "105.17",
+              "kind": "changed"
+            },
+            {
+              "article": "105.24",
+              "kind": "changed"
+            },
+            {
+              "article": "116",
+              "kind": "changed"
+            },
+            {
+              "article": "119",
+              "kind": "changed"
+            },
+            {
+              "article": "119.1",
+              "kind": "changed"
+            },
+            {
+              "article": "119.2",
+              "kind": "changed"
+            },
+            {
+              "article": "120",
+              "kind": "changed"
+            },
+            {
+              "article": "125",
+              "kind": "changed"
+            },
+            {
+              "article": "126",
+              "kind": "changed"
+            },
+            {
+              "article": "126.1",
+              "kind": "changed"
+            },
+            {
+              "article": "128",
+              "kind": "changed"
+            },
+            {
+              "article": "129",
+              "kind": "changed"
+            },
+            {
+              "article": "129.1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.3",
+              "kind": "changed"
+            },
+            {
+              "article": "129.4",
+              "kind": "changed"
+            },
+            {
+              "article": "129.5",
+              "kind": "changed"
+            },
+            {
+              "article": "129.6",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7-1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.8",
+              "kind": "changed"
+            },
+            {
+              "article": "129.9",
+              "kind": "changed"
+            },
+            {
+              "article": "129.10",
+              "kind": "changed"
+            },
+            {
+              "article": "129.11",
+              "kind": "changed"
+            },
+            {
+              "article": "132",
+              "kind": "changed"
+            },
+            {
+              "article": "134",
+              "kind": "changed"
+            },
+            {
+              "article": "135",
+              "kind": "changed"
+            },
+            {
+              "article": "135.1",
+              "kind": "changed"
+            },
+            {
+              "article": "135.2",
+              "kind": "changed"
+            },
+            {
+              "article": "135.4",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "abf65847becb1103141b377bcfb2b74895127c0ba821ee023c4dcaa185c738c0"
+        },
+        {
+          "editionId": 501278,
+          "editionDate": "20270701",
+          "future": true,
+          "changes": [
+            {
+              "article": "2",
+              "kind": "changed"
+            },
+            {
+              "article": "4",
+              "kind": "changed"
+            },
+            {
+              "article": "6.1",
+              "kind": "changed"
+            },
+            {
+              "article": "8",
+              "kind": "changed"
+            },
+            {
+              "article": "11",
+              "kind": "changed"
+            },
+            {
+              "article": "11.2",
+              "kind": "changed"
+            },
+            {
+              "article": "11.3",
+              "kind": "changed"
+            },
+            {
+              "article": "13",
+              "kind": "changed"
+            },
+            {
+              "article": "21",
+              "kind": "changed"
+            },
+            {
+              "article": "23",
+              "kind": "changed"
+            },
+            {
+              "article": "24.2",
+              "kind": "changed"
+            },
+            {
+              "article": "25.13",
+              "kind": "changed"
+            },
+            {
+              "article": "25.14",
+              "kind": "changed"
+            },
+            {
+              "article": "31",
+              "kind": "changed"
+            },
+            {
+              "article": "45",
+              "kind": "changed"
+            },
+            {
+              "article": "46",
+              "kind": "changed"
+            },
+            {
+              "article": "52",
+              "kind": "changed"
+            },
+            {
+              "article": "54.2",
+              "kind": "added"
+            },
+            {
+              "article": "57",
+              "kind": "changed"
+            },
+            {
+              "article": "58",
+              "kind": "changed"
+            },
+            {
+              "article": "59",
+              "kind": "changed"
+            },
+            {
+              "article": "60",
+              "kind": "changed"
+            },
+            {
+              "article": "69",
+              "kind": "changed"
+            },
+            {
+              "article": "73",
+              "kind": "changed"
+            },
+            {
+              "article": "74",
+              "kind": "changed"
+            },
+            {
+              "article": "75",
+              "kind": "changed"
+            },
+            {
+              "article": "76",
+              "kind": "changed"
+            },
+            {
+              "article": "77",
+              "kind": "changed"
+            },
+            {
+              "article": "79",
+              "kind": "changed"
+            },
+            {
+              "article": "82",
+              "kind": "changed"
+            },
+            {
+              "article": "83",
+              "kind": "changed"
+            },
+            {
+              "article": "84",
+              "kind": "changed"
+            },
+            {
+              "article": "85",
+              "kind": "changed"
+            },
+            {
+              "article": "86",
+              "kind": "changed"
+            },
+            {
+              "article": "86.4",
+              "kind": "changed"
+            },
+            {
+              "article": "88",
+              "kind": "changed"
+            },
+            {
+              "article": "100",
+              "kind": "changed"
+            },
+            {
+              "article": "101",
+              "kind": "changed"
+            },
+            {
+              "article": "101.4",
+              "kind": "changed"
+            },
+            {
+              "article": "102",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-1",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-6",
+              "kind": "changed"
+            },
+            {
+              "article": "105.17",
+              "kind": "changed"
+            },
+            {
+              "article": "105.24",
+              "kind": "changed"
+            },
+            {
+              "article": "116",
+              "kind": "changed"
+            },
+            {
+              "article": "119",
+              "kind": "changed"
+            },
+            {
+              "article": "119.1",
+              "kind": "changed"
+            },
+            {
+              "article": "119.2",
+              "kind": "changed"
+            },
+            {
+              "article": "120",
+              "kind": "changed"
+            },
+            {
+              "article": "125",
+              "kind": "changed"
+            },
+            {
+              "article": "126",
+              "kind": "changed"
+            },
+            {
+              "article": "126.1",
+              "kind": "changed"
+            },
+            {
+              "article": "128",
+              "kind": "changed"
+            },
+            {
+              "article": "129",
+              "kind": "changed"
+            },
+            {
+              "article": "129.1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.3",
+              "kind": "changed"
+            },
+            {
+              "article": "129.4",
+              "kind": "changed"
+            },
+            {
+              "article": "129.5",
+              "kind": "changed"
+            },
+            {
+              "article": "129.6",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7-1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.8",
+              "kind": "changed"
+            },
+            {
+              "article": "129.9",
+              "kind": "changed"
+            },
+            {
+              "article": "129.10",
+              "kind": "changed"
+            },
+            {
+              "article": "129.11",
+              "kind": "changed"
+            },
+            {
+              "article": "132",
+              "kind": "changed"
+            },
+            {
+              "article": "134",
+              "kind": "changed"
+            },
+            {
+              "article": "135",
+              "kind": "changed"
+            },
+            {
+              "article": "135.1",
+              "kind": "changed"
+            },
+            {
+              "article": "135.2",
+              "kind": "changed"
+            },
+            {
+              "article": "135.4",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "55095f9bee6aa143b83f6f6787cb7963a052b2205f2b19f8672c3205a8c2f933"
+        },
+        {
+          "editionId": 501279,
+          "editionDate": "20270901",
+          "future": true,
+          "changes": [
+            {
+              "article": "2",
+              "kind": "changed"
+            },
+            {
+              "article": "4",
+              "kind": "changed"
+            },
+            {
+              "article": "6.1",
+              "kind": "changed"
+            },
+            {
+              "article": "8",
+              "kind": "changed"
+            },
+            {
+              "article": "11",
+              "kind": "changed"
+            },
+            {
+              "article": "11.2",
+              "kind": "changed"
+            },
+            {
+              "article": "11.3",
+              "kind": "changed"
+            },
+            {
+              "article": "13",
+              "kind": "changed"
+            },
+            {
+              "article": "21",
+              "kind": "changed"
+            },
+            {
+              "article": "23",
+              "kind": "changed"
+            },
+            {
+              "article": "24.2",
+              "kind": "changed"
+            },
+            {
+              "article": "25.13",
+              "kind": "changed"
+            },
+            {
+              "article": "25.14",
+              "kind": "changed"
+            },
+            {
+              "article": "31",
+              "kind": "changed"
+            },
+            {
+              "article": "45",
+              "kind": "changed"
+            },
+            {
+              "article": "46",
+              "kind": "changed"
+            },
+            {
+              "article": "52",
+              "kind": "changed"
+            },
+            {
+              "article": "54.2",
+              "kind": "added"
+            },
+            {
+              "article": "57",
+              "kind": "changed"
+            },
+            {
+              "article": "58",
+              "kind": "changed"
+            },
+            {
+              "article": "59",
+              "kind": "changed"
+            },
+            {
+              "article": "60",
+              "kind": "changed"
+            },
+            {
+              "article": "61",
+              "kind": "changed"
+            },
+            {
+              "article": "62",
+              "kind": "changed"
+            },
+            {
+              "article": "63",
+              "kind": "changed"
+            },
+            {
+              "article": "64",
+              "kind": "changed"
+            },
+            {
+              "article": "69",
+              "kind": "changed"
+            },
+            {
+              "article": "73",
+              "kind": "changed"
+            },
+            {
+              "article": "74",
+              "kind": "changed"
+            },
+            {
+              "article": "75",
+              "kind": "changed"
+            },
+            {
+              "article": "76",
+              "kind": "changed"
+            },
+            {
+              "article": "77",
+              "kind": "changed"
+            },
+            {
+              "article": "79",
+              "kind": "changed"
+            },
+            {
+              "article": "82",
+              "kind": "changed"
+            },
+            {
+              "article": "83",
+              "kind": "changed"
+            },
+            {
+              "article": "84",
+              "kind": "changed"
+            },
+            {
+              "article": "85",
+              "kind": "changed"
+            },
+            {
+              "article": "86",
+              "kind": "changed"
+            },
+            {
+              "article": "86.4",
+              "kind": "changed"
+            },
+            {
+              "article": "88",
+              "kind": "changed"
+            },
+            {
+              "article": "100",
+              "kind": "changed"
+            },
+            {
+              "article": "101",
+              "kind": "changed"
+            },
+            {
+              "article": "101.4",
+              "kind": "changed"
+            },
+            {
+              "article": "102",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-1",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-6",
+              "kind": "changed"
+            },
+            {
+              "article": "105.17",
+              "kind": "changed"
+            },
+            {
+              "article": "105.24",
+              "kind": "changed"
+            },
+            {
+              "article": "116",
+              "kind": "changed"
+            },
+            {
+              "article": "119",
+              "kind": "changed"
+            },
+            {
+              "article": "119.1",
+              "kind": "changed"
+            },
+            {
+              "article": "119.2",
+              "kind": "changed"
+            },
+            {
+              "article": "120",
+              "kind": "changed"
+            },
+            {
+              "article": "125",
+              "kind": "changed"
+            },
+            {
+              "article": "126",
+              "kind": "changed"
+            },
+            {
+              "article": "126.1",
+              "kind": "changed"
+            },
+            {
+              "article": "128",
+              "kind": "changed"
+            },
+            {
+              "article": "129",
+              "kind": "changed"
+            },
+            {
+              "article": "129.1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.3",
+              "kind": "changed"
+            },
+            {
+              "article": "129.4",
+              "kind": "changed"
+            },
+            {
+              "article": "129.5",
+              "kind": "changed"
+            },
+            {
+              "article": "129.6",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7-1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.8",
+              "kind": "changed"
+            },
+            {
+              "article": "129.9",
+              "kind": "changed"
+            },
+            {
+              "article": "129.10",
+              "kind": "changed"
+            },
+            {
+              "article": "129.11",
+              "kind": "changed"
+            },
+            {
+              "article": "132",
+              "kind": "changed"
+            },
+            {
+              "article": "134",
+              "kind": "changed"
+            },
+            {
+              "article": "135",
+              "kind": "changed"
+            },
+            {
+              "article": "135.1",
+              "kind": "changed"
+            },
+            {
+              "article": "135.2",
+              "kind": "changed"
+            },
+            {
+              "article": "135.4",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "9c9423788928eff611e4b39b5e1d44db9241a08e075914d0e4966576e0eaaf37"
+        },
+        {
+          "editionId": 501280,
+          "editionDate": "20280101",
+          "future": true,
+          "changes": [
+            {
+              "article": "2",
+              "kind": "changed"
+            },
+            {
+              "article": "4",
+              "kind": "changed"
+            },
+            {
+              "article": "6.1",
+              "kind": "changed"
+            },
+            {
+              "article": "8",
+              "kind": "changed"
+            },
+            {
+              "article": "11",
+              "kind": "changed"
+            },
+            {
+              "article": "11.2",
+              "kind": "changed"
+            },
+            {
+              "article": "11.3",
+              "kind": "changed"
+            },
+            {
+              "article": "12",
+              "kind": "changed"
+            },
+            {
+              "article": "13",
+              "kind": "changed"
+            },
+            {
+              "article": "21",
+              "kind": "changed"
+            },
+            {
+              "article": "23",
+              "kind": "changed"
+            },
+            {
+              "article": "24.2",
+              "kind": "changed"
+            },
+            {
+              "article": "25.13",
+              "kind": "changed"
+            },
+            {
+              "article": "25.14",
+              "kind": "changed"
+            },
+            {
+              "article": "31",
+              "kind": "changed"
+            },
+            {
+              "article": "45",
+              "kind": "changed"
+            },
+            {
+              "article": "46",
+              "kind": "changed"
+            },
+            {
+              "article": "52",
+              "kind": "changed"
+            },
+            {
+              "article": "54.2",
+              "kind": "added"
+            },
+            {
+              "article": "57",
+              "kind": "changed"
+            },
+            {
+              "article": "58",
+              "kind": "changed"
+            },
+            {
+              "article": "59",
+              "kind": "changed"
+            },
+            {
+              "article": "60",
+              "kind": "changed"
+            },
+            {
+              "article": "61",
+              "kind": "changed"
+            },
+            {
+              "article": "62",
+              "kind": "changed"
+            },
+            {
+              "article": "63",
+              "kind": "changed"
+            },
+            {
+              "article": "64",
+              "kind": "changed"
+            },
+            {
+              "article": "69",
+              "kind": "changed"
+            },
+            {
+              "article": "73",
+              "kind": "changed"
+            },
+            {
+              "article": "74",
+              "kind": "changed"
+            },
+            {
+              "article": "75",
+              "kind": "changed"
+            },
+            {
+              "article": "76",
+              "kind": "changed"
+            },
+            {
+              "article": "77",
+              "kind": "changed"
+            },
+            {
+              "article": "79",
+              "kind": "changed"
+            },
+            {
+              "article": "82",
+              "kind": "changed"
+            },
+            {
+              "article": "83",
+              "kind": "changed"
+            },
+            {
+              "article": "84",
+              "kind": "changed"
+            },
+            {
+              "article": "85",
+              "kind": "changed"
+            },
+            {
+              "article": "86",
+              "kind": "changed"
+            },
+            {
+              "article": "86.4",
+              "kind": "changed"
+            },
+            {
+              "article": "86.6",
+              "kind": "added"
+            },
+            {
+              "article": "88",
+              "kind": "changed"
+            },
+            {
+              "article": "100",
+              "kind": "changed"
+            },
+            {
+              "article": "101",
+              "kind": "changed"
+            },
+            {
+              "article": "101.4",
+              "kind": "changed"
+            },
+            {
+              "article": "102",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-1",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-6",
+              "kind": "changed"
+            },
+            {
+              "article": "105.17",
+              "kind": "changed"
+            },
+            {
+              "article": "105.24",
+              "kind": "changed"
+            },
+            {
+              "article": "116",
+              "kind": "changed"
+            },
+            {
+              "article": "119",
+              "kind": "changed"
+            },
+            {
+              "article": "119.1",
+              "kind": "changed"
+            },
+            {
+              "article": "119.2",
+              "kind": "changed"
+            },
+            {
+              "article": "120",
+              "kind": "changed"
+            },
+            {
+              "article": "125",
+              "kind": "changed"
+            },
+            {
+              "article": "126",
+              "kind": "changed"
+            },
+            {
+              "article": "126.1",
+              "kind": "changed"
+            },
+            {
+              "article": "128",
+              "kind": "changed"
+            },
+            {
+              "article": "129",
+              "kind": "changed"
+            },
+            {
+              "article": "129.1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.3",
+              "kind": "changed"
+            },
+            {
+              "article": "129.4",
+              "kind": "changed"
+            },
+            {
+              "article": "129.5",
+              "kind": "changed"
+            },
+            {
+              "article": "129.6",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7-1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.8",
+              "kind": "changed"
+            },
+            {
+              "article": "129.9",
+              "kind": "changed"
+            },
+            {
+              "article": "129.10",
+              "kind": "changed"
+            },
+            {
+              "article": "129.11",
+              "kind": "changed"
+            },
+            {
+              "article": "132",
+              "kind": "changed"
+            },
+            {
+              "article": "134",
+              "kind": "changed"
+            },
+            {
+              "article": "135",
+              "kind": "changed"
+            },
+            {
+              "article": "135.1",
+              "kind": "changed"
+            },
+            {
+              "article": "135.2",
+              "kind": "changed"
+            },
+            {
+              "article": "135.4",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "604a28c42a1fdc8733257b1de99cdda9b8f5a643ba3fa99310c24049750b5044"
+        },
+        {
+          "editionId": 501281,
+          "editionDate": "20280701",
+          "future": true,
+          "changes": [
+            {
+              "article": "2",
+              "kind": "changed"
+            },
+            {
+              "article": "4",
+              "kind": "changed"
+            },
+            {
+              "article": "6.1",
+              "kind": "changed"
+            },
+            {
+              "article": "8",
+              "kind": "changed"
+            },
+            {
+              "article": "11",
+              "kind": "changed"
+            },
+            {
+              "article": "11.2",
+              "kind": "changed"
+            },
+            {
+              "article": "11.3",
+              "kind": "changed"
+            },
+            {
+              "article": "12",
+              "kind": "changed"
+            },
+            {
+              "article": "13",
+              "kind": "changed"
+            },
+            {
+              "article": "21",
+              "kind": "changed"
+            },
+            {
+              "article": "23",
+              "kind": "changed"
+            },
+            {
+              "article": "24.2",
+              "kind": "changed"
+            },
+            {
+              "article": "25.13",
+              "kind": "changed"
+            },
+            {
+              "article": "25.14",
+              "kind": "changed"
+            },
+            {
+              "article": "31",
+              "kind": "changed"
+            },
+            {
+              "article": "45",
+              "kind": "changed"
+            },
+            {
+              "article": "46",
+              "kind": "changed"
+            },
+            {
+              "article": "52",
+              "kind": "changed"
+            },
+            {
+              "article": "54.2",
+              "kind": "added"
+            },
+            {
+              "article": "57",
+              "kind": "changed"
+            },
+            {
+              "article": "58",
+              "kind": "changed"
+            },
+            {
+              "article": "59",
+              "kind": "changed"
+            },
+            {
+              "article": "60",
+              "kind": "changed"
+            },
+            {
+              "article": "61",
+              "kind": "changed"
+            },
+            {
+              "article": "62",
+              "kind": "changed"
+            },
+            {
+              "article": "63",
+              "kind": "changed"
+            },
+            {
+              "article": "64",
+              "kind": "changed"
+            },
+            {
+              "article": "69",
+              "kind": "changed"
+            },
+            {
+              "article": "73",
+              "kind": "changed"
+            },
+            {
+              "article": "74",
+              "kind": "changed"
+            },
+            {
+              "article": "75",
+              "kind": "changed"
+            },
+            {
+              "article": "76",
+              "kind": "changed"
+            },
+            {
+              "article": "77",
+              "kind": "changed"
+            },
+            {
+              "article": "79",
+              "kind": "changed"
+            },
+            {
+              "article": "82",
+              "kind": "changed"
+            },
+            {
+              "article": "83",
+              "kind": "changed"
+            },
+            {
+              "article": "84",
+              "kind": "changed"
+            },
+            {
+              "article": "85",
+              "kind": "changed"
+            },
+            {
+              "article": "86",
+              "kind": "changed"
+            },
+            {
+              "article": "86.4",
+              "kind": "changed"
+            },
+            {
+              "article": "86.6",
+              "kind": "added"
+            },
+            {
+              "article": "88",
+              "kind": "changed"
+            },
+            {
+              "article": "100",
+              "kind": "changed"
+            },
+            {
+              "article": "101",
+              "kind": "changed"
+            },
+            {
+              "article": "101.4",
+              "kind": "changed"
+            },
+            {
+              "article": "102",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-1",
+              "kind": "changed"
+            },
+            {
+              "article": "105.16-6",
+              "kind": "changed"
+            },
+            {
+              "article": "105.17",
+              "kind": "changed"
+            },
+            {
+              "article": "105.24",
+              "kind": "changed"
+            },
+            {
+              "article": "116",
+              "kind": "changed"
+            },
+            {
+              "article": "119",
+              "kind": "changed"
+            },
+            {
+              "article": "119.1",
+              "kind": "changed"
+            },
+            {
+              "article": "119.2",
+              "kind": "changed"
+            },
+            {
+              "article": "120",
+              "kind": "changed"
+            },
+            {
+              "article": "125",
+              "kind": "changed"
+            },
+            {
+              "article": "126",
+              "kind": "changed"
+            },
+            {
+              "article": "126.1",
+              "kind": "changed"
+            },
+            {
+              "article": "126.4",
+              "kind": "added"
+            },
+            {
+              "article": "128",
+              "kind": "changed"
+            },
+            {
+              "article": "129",
+              "kind": "changed"
+            },
+            {
+              "article": "129.1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.3",
+              "kind": "changed"
+            },
+            {
+              "article": "129.4",
+              "kind": "changed"
+            },
+            {
+              "article": "129.5",
+              "kind": "changed"
+            },
+            {
+              "article": "129.6",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7",
+              "kind": "changed"
+            },
+            {
+              "article": "129.7-1",
+              "kind": "changed"
+            },
+            {
+              "article": "129.8",
+              "kind": "changed"
+            },
+            {
+              "article": "129.9",
+              "kind": "changed"
+            },
+            {
+              "article": "129.10",
+              "kind": "changed"
+            },
+            {
+              "article": "129.11",
+              "kind": "changed"
+            },
+            {
+              "article": "132",
+              "kind": "changed"
+            },
+            {
+              "article": "134",
+              "kind": "changed"
+            },
+            {
+              "article": "135",
+              "kind": "changed"
+            },
+            {
+              "article": "135.1",
+              "kind": "changed"
+            },
+            {
+              "article": "135.2",
+              "kind": "changed"
+            },
+            {
+              "article": "135.4",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "4ca45b4228b07394e57de7c7156d8a96ef591d88442f7af2e9e8de5ef176e993"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 495415
     },
     "budget:new-deferred-edition:494247:483532,501283,501284,501286,501287,501365": {
       "document": "budget",
@@ -1829,7 +3239,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "land:new-deferred-edition:498750:496107,501418": {
       "document": "land",
@@ -2933,6 +4343,360 @@
       "baselineEditionId": 495402
     }
   },
-  "observed": {},
+  "observed": {
+    "police": {
+      "editionId": 496043,
+      "editionDate": "20260804",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 501218,
+          "editionDate": "20270101"
+        },
+        {
+          "editionId": 501219,
+          "editionDate": "20270301"
+        }
+      ]
+    },
+    "labour": {
+      "editionId": 492286,
+      "editionDate": "20260901",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 495396,
+          "editionDate": "20270301"
+        }
+      ]
+    },
+    "family": {
+      "editionId": 495926,
+      "editionDate": "20261201",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
+    "water": {
+      "editionId": 496074,
+      "editionDate": "20260804",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 496075,
+          "editionDate": "20270101"
+        }
+      ]
+    },
+    "housing": {
+      "editionId": 501232,
+      "editionDate": "20261130",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 485998,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 485999,
+          "editionDate": "20280301"
+        },
+        {
+          "editionId": 495376,
+          "editionDate": "20270901"
+        }
+      ]
+    },
+    "land": {
+      "editionId": 501418,
+      "editionDate": "20261213",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 496107,
+          "editionDate": "20270901"
+        }
+      ]
+    },
+    "criminal": {
+      "editionId": 501424,
+      "editionDate": "20261213",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 494253,
+          "editionDate": "20270301"
+        }
+      ]
+    },
+    "forest": {
+      "editionId": 496070,
+      "editionDate": "20260901",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 496071,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 496072,
+          "editionDate": "20270901"
+        },
+        {
+          "editionId": 496073,
+          "editionDate": "20280301"
+        }
+      ]
+    },
+    "urban": {
+      "editionId": 477703,
+      "editionDate": "20260901",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 337133,
+          "editionDate": "20270101"
+        },
+        {
+          "editionId": 493299,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 496081,
+          "editionDate": "20270901"
+        }
+      ]
+    },
+    "air": {
+      "editionId": 492300,
+      "editionDate": "20260901",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 492301,
+          "editionDate": "20280301"
+        }
+      ]
+    },
+    "inland-water": {
+      "editionId": 477761,
+      "editionDate": "20260301",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 495404,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 496108,
+          "editionDate": "20270901"
+        },
+        {
+          "editionId": 496109,
+          "editionDate": "20280301"
+        }
+      ]
+    },
+    "penal-enforcement": {
+      "editionId": 500816,
+      "editionDate": "20261125",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
+    "civil-3": {
+      "editionId": 498859,
+      "editionDate": "20261102",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
+    "civil-4": {
+      "editionId": 475868,
+      "editionDate": "20260104",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 496067,
+          "editionDate": "20270101"
+        }
+      ]
+    },
+    "budget": {
+      "editionId": 501283,
+      "editionDate": "20261211",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 483532,
+          "editionDate": "20270901"
+        },
+        {
+          "editionId": 501284,
+          "editionDate": "20270101"
+        },
+        {
+          "editionId": 501286,
+          "editionDate": "20280101"
+        },
+        {
+          "editionId": 501287,
+          "editionDate": "20280701"
+        },
+        {
+          "editionId": 501365,
+          "editionDate": "20270401"
+        }
+      ]
+    },
+    "arbitration": {
+      "editionId": 483504,
+      "editionDate": "20260101",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 495393,
+          "editionDate": "20270727"
+        }
+      ]
+    },
+    "administrative-procedure": {
+      "editionId": 490431,
+      "editionDate": "20260510",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
+    "merchant-shipping": {
+      "editionId": 477774,
+      "editionDate": "20260301",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 496116,
+          "editionDate": "20270901"
+        }
+      ]
+    },
+    "civil-procedure": {
+      "editionId": 496093,
+      "editionDate": "20260901",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
+    "tax-2": {
+      "editionId": 501259,
+      "editionDate": "20261130",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 483515,
+          "editionDate": "20271001"
+        },
+        {
+          "editionId": 501262,
+          "editionDate": "20270101"
+        },
+        {
+          "editionId": 501263,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 501264,
+          "editionDate": "20270401"
+        },
+        {
+          "editionId": 501265,
+          "editionDate": "20270701"
+        },
+        {
+          "editionId": 501266,
+          "editionDate": "20270727"
+        },
+        {
+          "editionId": 501267,
+          "editionDate": "20270901"
+        },
+        {
+          "editionId": 501268,
+          "editionDate": "20280101"
+        },
+        {
+          "editionId": 501269,
+          "editionDate": "20300101"
+        },
+        {
+          "editionId": 501270,
+          "editionDate": "20990101"
+        }
+      ]
+    },
+    "civil-1": {
+      "editionId": 498756,
+      "editionDate": "20261023",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
+    "civil-2": {
+      "editionId": 493400,
+      "editionDate": "20260610",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
+    "criminal-procedure": {
+      "editionId": 501681,
+      "editionDate": "20261213",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
+    "administrative-offences": {
+      "editionId": 501253,
+      "editionDate": "20261211",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 495401,
+          "editionDate": "20270123"
+        },
+        {
+          "editionId": 496102,
+          "editionDate": "20270101"
+        }
+      ]
+    },
+    "tax-1": {
+      "editionId": 501276,
+      "editionDate": "20261130",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 483526,
+          "editionDate": "20270401"
+        },
+        {
+          "editionId": 501277,
+          "editionDate": "20270101"
+        },
+        {
+          "editionId": 501278,
+          "editionDate": "20270701"
+        },
+        {
+          "editionId": 501279,
+          "editionDate": "20270901"
+        },
+        {
+          "editionId": 501280,
+          "editionDate": "20280101"
+        },
+        {
+          "editionId": 501281,
+          "editionDate": "20280701"
+        }
+      ]
+    },
+    "constitution": {
+      "editionId": 406785,
+      "editionDate": "20221005",
+      "officialBodyReady": false,
+      "futureEditions": []
+    }
+  },
   "contentRevision": 20
 }

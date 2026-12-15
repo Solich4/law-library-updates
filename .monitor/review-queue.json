@@ -1,15 +1,35 @@
 {
-  "checkedAt": "2026-12-14T07:52:22.065434+00:00",
+  "checkedAt": "2026-12-15T10:03:13.872557+00:00",
   "mode": "live-official-trigger",
-  "transports": {},
+  "transports": {
+    "president": "http-untrusted-trigger-only",
+    "court": "http-untrusted-trigger-only"
+  },
   "lawCurrentnessConfirmed": false,
   "contentPublished": false,
   "monitoringSince": "2026-10-23",
-  "problems": [
-    "president: <urlopen error timed out>; <urlopen error timed out>",
-    "court: <urlopen error timed out>; <urlopen error timed out>"
-  ],
+  "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612140002",
+      "title": "Указ Президента Российской Федерации от 14.12.2026 № 939 \"О Чрезвычайном и Полномочном После Российской Федерации в Швейцарской Конфедерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612140002",
+      "publishedAt": "2026-12-13T21:00:00+00:00",
+      "metadataHash": "41b6270022af835ae9e9072fe28a203d746091db910454b38485728f08c439ff",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612140001",
+      "title": "Указ Президента Российской Федерации от 14.12.2026 № 938 \"О Гармонине С.В.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612140001",
+      "publishedAt": "2026-12-13T21:00:00+00:00",
+      "metadataHash": "d6d87deb4927c08bd40c4c32cb0dc0b806b5c8d624d068b8ab55c59d26276d2c",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612120001",
       "title": "Указ Президента Российской Федерации от 12.12.2026 № 936 \"О присвоении дипломатических рангов\"",

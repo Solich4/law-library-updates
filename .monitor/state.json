@@ -2,6 +2,8 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612140002": "41b6270022af835ae9e9072fe28a203d746091db910454b38485728f08c439ff",
+        "0001202612140001": "d6d87deb4927c08bd40c4c32cb0dc0b806b5c8d624d068b8ab55c59d26276d2c",
         "0001202612120001": "89f4c2c74fb49a4a20608e4e382c2e6d64fa0b555f861915c7c45c5f4f023d3d",
         "0001202612080002": "fb3a4a6dd5bb697c7bcf4f8533cfb3fd79602d64856fdb6256adddebf50dd748",
         "0001202612080001": "d43f74994969fa9bbc51bf75c5600de7056f9e22ac173b62c79687337f212e32",
@@ -199,9 +201,7 @@
         "0001202610150039": "3fe1f674f67728e8d8b3937e6fddd580369b94a7b622715f1fe8ff2c46b7ee37",
         "0001202610150038": "c837b9750070a2da81146958411429c538e2f5a8cbc9c73f8f5377caa2d1ed34",
         "0001202610150004": "b3b5784bbb3ee76515de9279b500c2208bcf38f40808d9050c1eba0907c18a2e",
-        "0001202610150003": "f6e70146e7118cef45bfa2fcbda1d7ba86f436ce211c12f93754ca25542499c2",
-        "0001202610150001": "91d74d8b6b8099e8f6f36d77434c363965b79b5565106a3e3094a2bd0de12083",
-        "0001202610150052": "e12b97190538ecbca41ab78bb59e661446a4faaab51d22ea0bf3c4328d84d0d2"
+        "0001202610150003": "f6e70146e7118cef45bfa2fcbda1d7ba86f436ce211c12f93754ca25542499c2"
       }
     },
     "court": {
@@ -1706,6 +1706,26 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612120001",
       "publishedAt": "2026-12-11T21:00:00+00:00",
       "metadataHash": "89f4c2c74fb49a4a20608e4e382c2e6d64fa0b555f861915c7c45c5f4f023d3d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612140002": {
+      "id": "0001202612140002",
+      "title": "Указ Президента Российской Федерации от 14.12.2026 № 939 \"О Чрезвычайном и Полномочном После Российской Федерации в Швейцарской Конфедерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612140002",
+      "publishedAt": "2026-12-13T21:00:00+00:00",
+      "metadataHash": "41b6270022af835ae9e9072fe28a203d746091db910454b38485728f08c439ff",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612140001": {
+      "id": "0001202612140001",
+      "title": "Указ Президента Российской Федерации от 14.12.2026 № 938 \"О Гармонине С.В.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612140001",
+      "publishedAt": "2026-12-13T21:00:00+00:00",
+      "metadataHash": "d6d87deb4927c08bd40c4c32cb0dc0b806b5c8d624d068b8ab55c59d26276d2c",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
