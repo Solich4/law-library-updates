@@ -2,6 +2,10 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612150002": "e25f4f116b60e28a3467ca427c1e54f950c9b340b1f411c0a713859c7bb4d4b8",
+        "0001202612150001": "8227b98b160623a030f0c6e18748e5d88ba0f4bc207e0bcc4b01fe3dee8a4cbb",
+        "0001202612150022": "771cad88a8bcf397f5253fab124ff415994885d8f7274bcd0b2ce39391ea3879",
+        "0001202612150023": "1e0771b2ee6831ab9d950c4735e962fe8567377c4cf7192f6bb44a257d9aa2af",
         "0001202612140002": "41b6270022af835ae9e9072fe28a203d746091db910454b38485728f08c439ff",
         "0001202612140001": "d6d87deb4927c08bd40c4c32cb0dc0b806b5c8d624d068b8ab55c59d26276d2c",
         "0001202612120001": "89f4c2c74fb49a4a20608e4e382c2e6d64fa0b555f861915c7c45c5f4f023d3d",
@@ -197,11 +201,7 @@
         "0001202610150044": "2d576950cb141741ad806179f2acaf68cb709397b1a004e489fba51004ed32c8",
         "0001202610150042": "c745803604313f7e85d7d8abea9a5e0a79483edd3d63c7a14a61fc083a0ca115",
         "0001202610150040": "6e916c0b80c3471667fb3bb9bc7354ae38f122d659aafbbd2581eddfd6ece35a",
-        "0001202610150041": "259844858b43fdb56f87bca607d4927fc3b4f2aa8ae18cd254eaa84a93307145",
-        "0001202610150039": "3fe1f674f67728e8d8b3937e6fddd580369b94a7b622715f1fe8ff2c46b7ee37",
-        "0001202610150038": "c837b9750070a2da81146958411429c538e2f5a8cbc9c73f8f5377caa2d1ed34",
-        "0001202610150004": "b3b5784bbb3ee76515de9279b500c2208bcf38f40808d9050c1eba0907c18a2e",
-        "0001202610150003": "f6e70146e7118cef45bfa2fcbda1d7ba86f436ce211c12f93754ca25542499c2"
+        "0001202610150041": "259844858b43fdb56f87bca607d4927fc3b4f2aa8ae18cd254eaa84a93307145"
       }
     },
     "court": {
@@ -1726,6 +1726,46 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612140001",
       "publishedAt": "2026-12-13T21:00:00+00:00",
       "metadataHash": "d6d87deb4927c08bd40c4c32cb0dc0b806b5c8d624d068b8ab55c59d26276d2c",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612150002": {
+      "id": "0001202612150002",
+      "title": "Указ Президента Российской Федерации от 15.12.2026 № 941 \"О Чрезвычайном и Полномочном После Российской Федерации в Республике Мадагаскар\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612150002",
+      "publishedAt": "2026-12-14T21:00:00+00:00",
+      "metadataHash": "e25f4f116b60e28a3467ca427c1e54f950c9b340b1f411c0a713859c7bb4d4b8",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612150001": {
+      "id": "0001202612150001",
+      "title": "Указ Президента Российской Федерации от 15.12.2026 № 940 \"Об Андрееве А.В.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612150001",
+      "publishedAt": "2026-12-14T21:00:00+00:00",
+      "metadataHash": "8227b98b160623a030f0c6e18748e5d88ba0f4bc207e0bcc4b01fe3dee8a4cbb",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612150022": {
+      "id": "0001202612150022",
+      "title": "Указ Президента Российской Федерации от 14.12.2026 № 937 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612150022",
+      "publishedAt": "2026-12-14T21:00:00+00:00",
+      "metadataHash": "771cad88a8bcf397f5253fab124ff415994885d8f7274bcd0b2ce39391ea3879",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612150023": {
+      "id": "0001202612150023",
+      "title": "Распоряжение Президента Российской Федерации от 14.12.2026 № 470-рп \"О поощрении\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612150023",
+      "publishedAt": "2026-12-14T21:00:00+00:00",
+      "metadataHash": "1e0771b2ee6831ab9d950c4735e962fe8567377c4cf7192f6bb44a257d9aa2af",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"

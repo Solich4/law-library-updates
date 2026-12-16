@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T10:03:13.872557+00:00",
+  "checkedAt": "2026-12-16T05:56:01.374990+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,46 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612150002",
+      "title": "Указ Президента Российской Федерации от 15.12.2026 № 941 \"О Чрезвычайном и Полномочном После Российской Федерации в Республике Мадагаскар\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612150002",
+      "publishedAt": "2026-12-14T21:00:00+00:00",
+      "metadataHash": "e25f4f116b60e28a3467ca427c1e54f950c9b340b1f411c0a713859c7bb4d4b8",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612150001",
+      "title": "Указ Президента Российской Федерации от 15.12.2026 № 940 \"Об Андрееве А.В.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612150001",
+      "publishedAt": "2026-12-14T21:00:00+00:00",
+      "metadataHash": "8227b98b160623a030f0c6e18748e5d88ba0f4bc207e0bcc4b01fe3dee8a4cbb",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612150022",
+      "title": "Указ Президента Российской Федерации от 14.12.2026 № 937 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612150022",
+      "publishedAt": "2026-12-14T21:00:00+00:00",
+      "metadataHash": "771cad88a8bcf397f5253fab124ff415994885d8f7274bcd0b2ce39391ea3879",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612150023",
+      "title": "Распоряжение Президента Российской Федерации от 14.12.2026 № 470-рп \"О поощрении\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612150023",
+      "publishedAt": "2026-12-14T21:00:00+00:00",
+      "metadataHash": "1e0771b2ee6831ab9d950c4735e962fe8567377c4cf7192f6bb44a257d9aa2af",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612140002",
       "title": "Указ Президента Российской Федерации от 14.12.2026 № 939 \"О Чрезвычайном и Полномочном После Российской Федерации в Швейцарской Конфедерации\"",
