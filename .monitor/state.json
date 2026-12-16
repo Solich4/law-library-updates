@@ -2,6 +2,36 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612160018": "fef13666f29c9ba7d76d215662bcd431ec966a165b77615d1a070f622cccfe07",
+        "0001202612160017": "b680e1ea4550e92b2746720934fdae7053f942d9ca19bf9a03517e4cd79eb06f",
+        "0001202612160008": "6c23e07d691b0dcd80845d99f53904adf84a313bfa5665330191b21bfb644cdd",
+        "0001202612160016": "2eb564ff47ad35a0ceddbae3bdb26a485827c24a6bbde781253b3809a3fd9ddd",
+        "0001202612160012": "7b0ef50775976e068c96ee2643342ed3a3a33978b8941b71113811da7c701652",
+        "0001202612160010": "04a78a5a9a8fe3c51d688d24f5780603a503cc1d8e0dc2fdf4c8d90e758bbec8",
+        "0001202612160015": "df0bf13d663500097456d9629fe59818dbba7ee4b740ba797c14ad7c8f0c163b",
+        "0001202612160011": "6be19a0be29fae35ed5770d73fc8af415f569b40a3b055d658034914b8b09170",
+        "0001202612160014": "d90028d270e00f0685cba65775a5535b864ef4f444700a1a319b74ab1b9f4a0f",
+        "0001202612160006": "8e5590f666d03af62e13d917def8d7dea6ad9522208063a7d5e5d8bfecfbaef1",
+        "0001202612160007": "d21e70b6587160025f4936769fc46e0040c64a4bda6f85a72f7725b77e2e26ff",
+        "0001202612160013": "287f30a4f791e7bbba028f8f434bca39eb675fd034d26ab3bd25d0c6ac86b897",
+        "0001202612160009": "57c4ab0953924fa90637f03e7614e5d0de1b5fbfe17d97ec4e6b191eccb1aac7",
+        "0001202612160005": "93b903ef24460928de2429d358935d1ed9073b0d1f80a5df792144c501732a7f",
+        "0001202612160027": "f77780dda84b85d86604d29fdfd4a399be0eb849ab60b4c830e8de165d409f4b",
+        "0001202612160041": "c9b95d0b56f00feb1c54b5160d936ee6e355168a28a79f9342d1a2582667fb30",
+        "0001202612160025": "995f37a49021338cea724e3e4ab62f6719ebe9a07ffebc4b29954f3f5d0932fd",
+        "0001202612160026": "d63d0133259bf2380d41a321b454fd210da4c89ff44eb2728c54bc4c7e394c05",
+        "0001202612160024": "9cb9b40f73e7da364b2adf17ba32e3f41e5384837e7d09307908704ad95bc59b",
+        "0001202612160023": "99b3f2ac402e2228b288466878f78dff422897b8529259f0a9be45249b2398a5",
+        "0001202612160022": "273a26b7b951adfc8625a062f1956ee9985e37f1d323f87d7ecdc3a4e90aed19",
+        "0001202612160020": "aed7de5805e1f9110a2bb91e69888569db118916342228ae3a9eda3819279890",
+        "0001202612160052": "6ab7cbade7fd4d89238c278cfc0e5011d62792c580d18bc43ef67fdd66835868",
+        "0001202612160019": "ce8c3ec437e8ecd8298d1e591265b6b5c3478c5a26df8884bad7a2b51873e122",
+        "0001202612160021": "324c3ce25f43e75007045ddfbf28ad8575bff6f52ec4bce1c4574ac8cf8b0af1",
+        "0001202612160047": "3619e7608c0308c902b34002f2e9b3dabdfd4b060cb571b0a58d148cf1e4a34e",
+        "0001202612160033": "b3828d2ce41f01bd71075adf1a664f47834743314b5849c6fda373a737b1822b",
+        "0001202612160030": "310ba51b40951bfd3dd254f04ec69a4344112ce6485c52314c98648bcc2da79b",
+        "0001202612160029": "5642b0ccd4bca7dee553528352085e559d52e095e0f70f8017227c1552afba18",
+        "0001202612160028": "da8dc836d7bfce426c25a4320d7f10e6db6ff63edd07e5721fc5d6663da5acca",
         "0001202612150002": "e25f4f116b60e28a3467ca427c1e54f950c9b340b1f411c0a713859c7bb4d4b8",
         "0001202612150001": "8227b98b160623a030f0c6e18748e5d88ba0f4bc207e0bcc4b01fe3dee8a4cbb",
         "0001202612150022": "771cad88a8bcf397f5253fab124ff415994885d8f7274bcd0b2ce39391ea3879",
@@ -171,41 +201,12 @@
         "0001202610230014": "730f4eced6f5fec7c6cfcba2b038fbb6b0837c55e0a880d8b6294abfec3d23e9",
         "0001202610230013": "eb20e3ab1fc02d696d9f07f21594b70a70c547abe79070c3cb5bdc539d1d7dbc",
         "0001202610230012": "4d1f21ce84bc8a20eebd6cdca505b5b4cbdef118845d1b69f1065e628412a6aa",
-        "0001202610230011": "601b8456d67dfe2bcfe0d394c122be94121ef3309267b3cc2cd0e5dc0cf7b759",
-        "0001202610230010": "48c2586247d8bd2297b1b67576ee984ba5c5fd17eb4df02a0f0c6dc50682da4e",
-        "0001202610230009": "3fbcab9f2f9d1c9f4ff00a4aa83dd2f71fd30dcd61c86439803d7d0c2251660d",
-        "0001202610230008": "39028c0e28caec8800016db6a0189766b8ec77ed87b425eb3016a92363b11ecd",
-        "0001202610220072": "41bae728c16a1d31c09e323d2911f9bcdde9290d1c17c1567458f75a160ef296",
-        "0001202610220009": "f598dfc8508aa531a4d4b8482d1e8904344138f0cd1326bca4c96321979755e2",
-        "0001202610220008": "aa1da016aa563b70f31ba132d6b0999c032323529e641bed9f5a8e78e61160f9",
-        "0001202610220007": "665b8dc48215c19b71196b264b17bdb31b0223a0ec0dc9dd9ad89fa04022efc6",
-        "0001202610220006": "8c9406d4cfbaace728f5c84f42b8112a629a28583b10c598aa055136f3de466e",
-        "0001202610220005": "6fc29e79027ccec594dd31d6c06590294ca1909aab99a0bc536502b7049103c4",
-        "0001202610220004": "19e7f944df3244e266862303c3db2da17fa009d8cdc4576943699bb76966c6a7",
-        "0001202610220003": "45d8f836ba683e32ee0a4f79e8e7eb2597208c1b7d8c3a531cb22d26bb0c6261",
-        "0001202610220002": "5d81d809c312d4794943619621f56307b05121e0401e561f057b3a60c523fd8a",
-        "0001202610220001": "26d7e614f2c4ed3f0c2b053137cc0953117b7f9c69cb74eeab21c2763e8f26dd",
-        "0001202610190008": "d1052dcc43bab19cc0eb949462336947c9c2d86b84b3377787c3427848c20c2d",
-        "0001202610190009": "4d718b7359bd4e7acdd712fb52c463189309309910aa5b40d243d83becd4cb7e",
-        "0001202610190010": "23b16dba7f24b722c23225e0c3582d737b14002e7a1c57edc04da9a5096e4367",
-        "0001202610160002": "d5f06d4cae77af089cc9623dcbbdcf8a1607bd2d79cd694628ba85562e0ce86b",
-        "0001202610160001": "b9638627e5555265dc8eb9d2ebb1379cb392ad354a474d779c9c9fb882058217",
-        "0001202610150051": "7d3d9323e6fe7e5bbc8353012de75a1ecb33f4653775a6e4322a5c2ce6699011",
-        "0001202610150049": "0ea70b24e04be3b37c9544e45a54101823f1a7c6d3311ed7bb55e9f1ce5c039e",
-        "0001202610150050": "aa7e380074f56d6dcedb54ffaaf11659156635db2eb05b4621f5d036c9c6473f",
-        "0001202610150048": "e6bd4c39d3847a76199e3caae887447145ce82cfb81c0b9fc6722773550dffcb",
-        "0001202610150047": "a893b182dc726527fc8fb05e4db368a5e6b3c3ea7c78edf03498c56d1fdb6de2",
-        "0001202610150046": "497d6106e035ea3d4f8a869aaaf68a020ee79167b666e4b2424852e026b8cb25",
-        "0001202610150045": "f8481eba4ae9abdc342599442de5dfc29b2a99069e47cc8b849d28c0c0f89e8e",
-        "0001202610150043": "6074efe6e161a5663861d6b4836649debb6428fc1b0c31cefd254018ce194cef",
-        "0001202610150044": "2d576950cb141741ad806179f2acaf68cb709397b1a004e489fba51004ed32c8",
-        "0001202610150042": "c745803604313f7e85d7d8abea9a5e0a79483edd3d63c7a14a61fc083a0ca115",
-        "0001202610150040": "6e916c0b80c3471667fb3bb9bc7354ae38f122d659aafbbd2581eddfd6ece35a",
-        "0001202610150041": "259844858b43fdb56f87bca607d4927fc3b4f2aa8ae18cd254eaa84a93307145"
+        "0001202610230011": "601b8456d67dfe2bcfe0d394c122be94121ef3309267b3cc2cd0e5dc0cf7b759"
       }
     },
     "court": {
       "known": {
+        "0001202612160001": "83b1d19dd9df4985992eb639d5bba9c3f48a01e6cc811f2bf9000759d03056ff",
         "0001202612090001": "2ce247df45228c043ce8d1c70ec0d8df5a822cf0e56ee4a2ecc9b7ccc98c83b2",
         "0001202612030001": "52acfdac5aed2f23e7a2109c76e87cb70455f93bbc3a1f56a9e89e8898a85cfb",
         "0001202611260001": "f4cff6c8be622713603c9003627563d706f7f879b07d44a4fa3df9d7bdc2a895",
@@ -404,8 +405,7 @@
         "0001202310260001": "b4eb95439f73fd1d90131778346a886571fb8202fb48c6352514a47c3be017cf",
         "0001202310200001": "0743e0815d873e94960e1c25416b1bab1ff1961437a6d3837d70baf3a91ec25c",
         "0001202310160002": "71cd0c2849aa279d82e703258a36bb61310c2ae68640b8129846a9a311c67e74",
-        "0001202310050001": "6cd1cc6daba54634aadff0ed109f5ca44d8a988bf8bb77f7f9fbd77d059f694a",
-        "0001202309280001": "050b1d85571c86d910a74b8d14e35b6bb2b1b6d5b5af0dc37efbea2b31ccf1ac"
+        "0001202310050001": "6cd1cc6daba54634aadff0ed109f5ca44d8a988bf8bb77f7f9fbd77d059f694a"
       }
     }
   },
@@ -1768,6 +1768,316 @@
       "metadataHash": "1e0771b2ee6831ab9d950c4735e962fe8567377c4cf7192f6bb44a257d9aa2af",
       "reason": "new-publication",
       "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160018": {
+      "id": "0001202612160018",
+      "title": "Федеральный закон от 16.12.2026 № 410-ФЗ \"О внесении изменений в Федеральный закон \"Об основах туристской деятельности в Российской Федерации\" и отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160018",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "fef13666f29c9ba7d76d215662bcd431ec966a165b77615d1a070f622cccfe07",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160017": {
+      "id": "0001202612160017",
+      "title": "Федеральный закон от 16.12.2026 № 409-ФЗ \"О внесении изменений в Федеральный закон \"Об особенностях исполнения обязательств по кредитным договорам (договорам займа) отдельными категориями лиц, а также членами их семей в период проведения специальной военной операции и о внесении изменений в отдельные законодательные акты Российской Федерации\" и отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160017",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "b680e1ea4550e92b2746720934fdae7053f942d9ca19bf9a03517e4cd79eb06f",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160008": {
+      "id": "0001202612160008",
+      "title": "Федеральный закон от 16.12.2026 № 408-ФЗ \"О внесении изменений в Федеральный закон \"О проведении эксперимента по предоставлению услуг гостевых домов\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160008",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "6c23e07d691b0dcd80845d99f53904adf84a313bfa5665330191b21bfb644cdd",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160016": {
+      "id": "0001202612160016",
+      "title": "Федеральный закон от 16.12.2026 № 407-ФЗ \"О внесении изменений в статью 3 Федерального закона \"О безопасном обращении с пестицидами и агрохимикатами\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160016",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "2eb564ff47ad35a0ceddbae3bdb26a485827c24a6bbde781253b3809a3fd9ddd",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160012": {
+      "id": "0001202612160012",
+      "title": "Федеральный закон от 16.12.2026 № 406-ФЗ \"О внесении изменений в Федеральный закон \"Об аквакультуре (рыбоводстве) и о внесении изменений в отдельные законодательные акты Российской Федерации\" и статью 66 Федерального закона \"О рыболовстве и сохранении водных биологических ресурсов\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160012",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "7b0ef50775976e068c96ee2643342ed3a3a33978b8941b71113811da7c701652",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160010": {
+      "id": "0001202612160010",
+      "title": "Федеральный закон от 16.12.2026 № 405-ФЗ \"О внесении изменений в статью 17 Федерального закона \"О развитии сельского хозяйства\" и статью 43 Федерального закона \"О рыболовстве и сохранении водных биологических ресурсов\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160010",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "04a78a5a9a8fe3c51d688d24f5780603a503cc1d8e0dc2fdf4c8d90e758bbec8",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160015": {
+      "id": "0001202612160015",
+      "title": "Федеральный закон от 16.12.2026 № 404-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160015",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "df0bf13d663500097456d9629fe59818dbba7ee4b740ba797c14ad7c8f0c163b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160011": {
+      "id": "0001202612160011",
+      "title": "Федеральный закон от 16.12.2026 № 403-ФЗ \"О внесении изменений в статьи 3-6 и 3-9 Федерального закона \"О введении в действие Земельного кодекса Российской Федерации\" и статью 70 Федерального закона \"О государственной регистрации недвижимости\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160011",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "6be19a0be29fae35ed5770d73fc8af415f569b40a3b055d658034914b8b09170",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160014": {
+      "id": "0001202612160014",
+      "title": "Федеральный закон от 16.12.2026 № 402-ФЗ \"О внесении изменений в Федеральный закон \"О прокуратуре Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160014",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "d90028d270e00f0685cba65775a5535b864ef4f444700a1a319b74ab1b9f4a0f",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160006": {
+      "id": "0001202612160006",
+      "title": "Федеральный закон от 16.12.2026 № 401-ФЗ \"О внесении изменений в статьи 5 и 27 Федерального закона \"О пробации в Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160006",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "8e5590f666d03af62e13d917def8d7dea6ad9522208063a7d5e5d8bfecfbaef1",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160007": {
+      "id": "0001202612160007",
+      "title": "Федеральный закон от 16.12.2026 № 400-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160007",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "d21e70b6587160025f4936769fc46e0040c64a4bda6f85a72f7725b77e2e26ff",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160013": {
+      "id": "0001202612160013",
+      "title": "Федеральный закон от 16.12.2026 № 399-ФЗ \"О внесении изменений в статьи 49 и 53 Федерального закона \"О воинской обязанности и военной службе\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160013",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "287f30a4f791e7bbba028f8f434bca39eb675fd034d26ab3bd25d0c6ac86b897",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160009": {
+      "id": "0001202612160009",
+      "title": "Федеральный закон от 16.12.2026 № 398-ФЗ \"О внесении изменений в Федеральный закон \"О контрактной системе в сфере закупок товаров, работ, услуг для обеспечения государственных и муниципальных нужд\" и отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160009",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "57c4ab0953924fa90637f03e7614e5d0de1b5fbfe17d97ec4e6b191eccb1aac7",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160005": {
+      "id": "0001202612160005",
+      "title": "Федеральный закон от 16.12.2026 № 397-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160005",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "93b903ef24460928de2429d358935d1ed9073b0d1f80a5df792144c501732a7f",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160027": {
+      "id": "0001202612160027",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 962 \"О внесении изменения в перечень должностей высшего начальствующего состава федеральной противопожарной службы Государственной противопожарной службы и соответствующих этим должностям специальных званий, утвержденный Указом Президента Российской Федерации от 26 июля 2011 г. № 1010\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160027",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "f77780dda84b85d86604d29fdfd4a399be0eb849ab60b4c830e8de165d409f4b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160041": {
+      "id": "0001202612160041",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 961 \"О координации молодежной политики в сферах науки, образования и научно-технологического развития\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160041",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "c9b95d0b56f00feb1c54b5160d936ee6e355168a28a79f9342d1a2582667fb30",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160025": {
+      "id": "0001202612160025",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 957 \"О признании утратившими силу некоторых актов Президента Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160025",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "995f37a49021338cea724e3e4ab62f6719ebe9a07ffebc4b29954f3f5d0932fd",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160026": {
+      "id": "0001202612160026",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 956 \"О признании утратившими силу некоторых указов Президента Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160026",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "d63d0133259bf2380d41a321b454fd210da4c89ff44eb2728c54bc4c7e394c05",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160024": {
+      "id": "0001202612160024",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 955 \"О внесении изменений в некоторые указы Президента Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160024",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "9cb9b40f73e7da364b2adf17ba32e3f41e5384837e7d09307908704ad95bc59b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160023": {
+      "id": "0001202612160023",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 954 \"О внесении изменения в Указ Президента Российской Федерации от 17 января 2023 г. № 16 \"О временном порядке принятия решений органами некоторых российских юридических лиц\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160023",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "99b3f2ac402e2228b288466878f78dff422897b8529259f0a9be45249b2398a5",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160022": {
+      "id": "0001202612160022",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 952 \"О внесении изменений в Указ Президента Российской Федерации от 7 октября 2022 г. № 723 \"О применении дополнительных специальных экономических мер в топливно-энергетической сфере в связи с недружественными действиями некоторых иностранных государств и международных организаций\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160022",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "273a26b7b951adfc8625a062f1956ee9985e37f1d323f87d7ecdc3a4e90aed19",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160020": {
+      "id": "0001202612160020",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 951 \"О внесении изменений в состав Совета при Президенте Российской Федерации по стратегическому развитию и национальным проектам и в состав президиума этого Совета, утвержденные Указом Президента Российской Федерации от 6 февраля 2020 г. № 98\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160020",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "aed7de5805e1f9110a2bb91e69888569db118916342228ae3a9eda3819279890",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160052": {
+      "id": "0001202612160052",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 950 \"О юбилейной медали \"В память 250-летия Ставрополя\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160052",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "6ab7cbade7fd4d89238c278cfc0e5011d62792c580d18bc43ef67fdd66835868",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160019": {
+      "id": "0001202612160019",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 949 \"О материальном обеспечении Суриковой А.И.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160019",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "ce8c3ec437e8ecd8298d1e591265b6b5c3478c5a26df8884bad7a2b51873e122",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160021": {
+      "id": "0001202612160021",
+      "title": "Указ Президента Российской Федерации от 16.12.2026 № 947 \"О присвоении высшего квалификационного класса судье Конституционного Суда Российской Федерации Коробченко В.В.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160021",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "324c3ce25f43e75007045ddfbf28ad8575bff6f52ec4bce1c4574ac8cf8b0af1",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160047": {
+      "id": "0001202612160047",
+      "title": "Распоряжение Президента Российской Федерации от 16.12.2026 № 483-рп (О проведении заседания Государственного Совета Российской Федерации)",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160047",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "3619e7608c0308c902b34002f2e9b3dabdfd4b060cb571b0a58d148cf1e4a34e",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160033": {
+      "id": "0001202612160033",
+      "title": "Распоряжение Президента Российской Федерации от 16.12.2026 № 479-рп \"О подписании Протокола о внесении изменений в Договор о Таможенном кодексе Евразийского экономического союза от 11 апреля 2017 года\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160033",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "b3828d2ce41f01bd71075adf1a664f47834743314b5849c6fda373a737b1822b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160030": {
+      "id": "0001202612160030",
+      "title": "Распоряжение Президента Российской Федерации от 16.12.2026 № 478-рп \"О проведении мероприятий, посвященных празднованию 100-летия со дня рождения Ч.Т.Айтматова\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160030",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "310ba51b40951bfd3dd254f04ec69a4344112ce6485c52314c98648bcc2da79b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160029": {
+      "id": "0001202612160029",
+      "title": "Распоряжение Президента Российской Федерации от 16.12.2026 № 477-рп \"О подписании Договора между Российской Федерацией и Федеративной Республикой Бразилией о передаче для отбывания наказания лиц, осужденных к лишению свободы\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160029",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "5642b0ccd4bca7dee553528352085e559d52e095e0f70f8017227c1552afba18",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160028": {
+      "id": "0001202612160028",
+      "title": "Распоряжение Президента Российской Федерации от 16.12.2026 № 476-рп \"О специальном решении о совершении сделок (операций) с акциями международной компании акционерное общество \"СВОЙ\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160028",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "da8dc836d7bfce426c25a4320d7f10e6db6ff63edd07e5721fc5d6663da5acca",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612160001": {
+      "id": "0001202612160001",
+      "title": "Постановление Конституционного Суда Российской Федерации от 15.12.2026 № 71-П по делу о проверке конституционности статьи 395, пункта 2 статьи 1107 Гражданского кодекса Российской Федерации и части 1 статьи 52 Арбитражного процессуального кодекса Российской Федерации в связи с жалобой общества с ограниченной ответственностью \"Дорстар\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612160001",
+      "publishedAt": "2026-12-15T21:00:00+00:00",
+      "metadataHash": "83b1d19dd9df4985992eb639d5bba9c3f48a01e6cc811f2bf9000759d03056ff",
+      "reason": "new-publication",
+      "sourceGroup": "court",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
     }
   }

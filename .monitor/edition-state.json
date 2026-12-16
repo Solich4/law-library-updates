@@ -68,7 +68,7 @@
       "officialBodyReady": true,
       "futureEditions": [
         {
-          "editionId": 496107,
+          "editionId": 502170,
           "editionDate": "20270901"
         }
       ]
@@ -4692,6 +4692,35 @@
       ],
       "comparisonBasis": "technical-source-comparison-unreviewed",
       "baselineEditionId": 495402
+    },
+    "land:new-deferred-edition:501418:502170": {
+      "document": "land",
+      "reason": "new-deferred-edition",
+      "baseline": {
+        "editionId": 501418,
+        "editionDate": "20261213",
+        "officialBodyReady": true,
+        "futureEditions": [
+          {
+            "editionId": 496107,
+            "editionDate": "20270901"
+          }
+        ]
+      },
+      "observed": {
+        "editionId": 501418,
+        "editionDate": "20261213",
+        "officialBodyReady": true,
+        "futureEditions": [
+          {
+            "editionId": 502170,
+            "editionDate": "20270901"
+          }
+        ]
+      },
+      "reviewRequired": true,
+      "articleChangesStatus": "unavailable",
+      "articleChangeError": "No official article headings"
     }
   }
 }
