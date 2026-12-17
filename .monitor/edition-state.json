@@ -3589,8 +3589,215 @@
         ]
       },
       "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangesStatus": "compared",
+      "articleChangeError": "No official article headings",
+      "comparedEditionIds": [
+        501365
+      ],
+      "articleChangeGroups": [
+        {
+          "editionId": 501365,
+          "editionDate": "20270401",
+          "future": true,
+          "changes": [
+            {
+              "article": "35",
+              "kind": "changed"
+            },
+            {
+              "article": "40.1",
+              "kind": "changed"
+            },
+            {
+              "article": "46",
+              "kind": "changed"
+            },
+            {
+              "article": "47.1",
+              "kind": "changed"
+            },
+            {
+              "article": "47.2",
+              "kind": "changed"
+            },
+            {
+              "article": "50",
+              "kind": "changed"
+            },
+            {
+              "article": "51",
+              "kind": "changed"
+            },
+            {
+              "article": "56",
+              "kind": "changed"
+            },
+            {
+              "article": "57",
+              "kind": "changed"
+            },
+            {
+              "article": "61",
+              "kind": "changed"
+            },
+            {
+              "article": "61.1",
+              "kind": "changed"
+            },
+            {
+              "article": "61.2",
+              "kind": "changed"
+            },
+            {
+              "article": "61.3",
+              "kind": "changed"
+            },
+            {
+              "article": "61.6",
+              "kind": "changed"
+            },
+            {
+              "article": "87",
+              "kind": "changed"
+            },
+            {
+              "article": "93.6",
+              "kind": "changed"
+            },
+            {
+              "article": "96.6",
+              "kind": "changed"
+            },
+            {
+              "article": "105",
+              "kind": "changed"
+            },
+            {
+              "article": "107.1",
+              "kind": "changed"
+            },
+            {
+              "article": "108.2",
+              "kind": "changed"
+            },
+            {
+              "article": "108.4",
+              "kind": "changed"
+            },
+            {
+              "article": "110.1",
+              "kind": "changed"
+            },
+            {
+              "article": "132.1",
+              "kind": "changed"
+            },
+            {
+              "article": "138.6",
+              "kind": "changed"
+            },
+            {
+              "article": "145",
+              "kind": "changed"
+            },
+            {
+              "article": "146",
+              "kind": "changed"
+            },
+            {
+              "article": "158",
+              "kind": "changed"
+            },
+            {
+              "article": "160.1",
+              "kind": "changed"
+            },
+            {
+              "article": "166.1",
+              "kind": "changed"
+            },
+            {
+              "article": "168.2",
+              "kind": "changed"
+            },
+            {
+              "article": "169",
+              "kind": "changed"
+            },
+            {
+              "article": "170.1",
+              "kind": "changed"
+            },
+            {
+              "article": "179.1",
+              "kind": "changed"
+            },
+            {
+              "article": "192",
+              "kind": "changed"
+            },
+            {
+              "article": "215.1",
+              "kind": "changed"
+            },
+            {
+              "article": "217",
+              "kind": "changed"
+            },
+            {
+              "article": "219",
+              "kind": "changed"
+            },
+            {
+              "article": "219.2",
+              "kind": "changed"
+            },
+            {
+              "article": "220.1",
+              "kind": "changed"
+            },
+            {
+              "article": "241",
+              "kind": "changed"
+            },
+            {
+              "article": "242.13-1",
+              "kind": "changed"
+            },
+            {
+              "article": "242.23",
+              "kind": "changed"
+            },
+            {
+              "article": "242.27",
+              "kind": "changed"
+            },
+            {
+              "article": "264.1",
+              "kind": "changed"
+            },
+            {
+              "article": "266.1",
+              "kind": "changed"
+            },
+            {
+              "article": "267.1",
+              "kind": "changed"
+            },
+            {
+              "article": "269.2",
+              "kind": "changed"
+            },
+            {
+              "article": "270.2",
+              "kind": "changed"
+            }
+          ],
+          "sourceSha256": "53fd00a507249fb1bc83ad9c130180d6946b606734780e08e1ec19963c23d57c"
+        }
+      ],
+      "comparisonBasis": "technical-source-comparison-unreviewed",
+      "baselineEditionId": 498752
     },
     "land:new-deferred-edition:498750:496107,501418": {
       "document": "land",

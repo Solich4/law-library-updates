@@ -2,6 +2,8 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612170014": "dfed5bcb2b4231b131078880fdf96386f669773e13c58ec09a382f9038ca0094",
+        "0001202612170002": "48936591cfcc9489e9d6781e2f5d3f102cbbd19d9c304dad404e507ea301c21a",
         "0001202612160018": "fef13666f29c9ba7d76d215662bcd431ec966a165b77615d1a070f622cccfe07",
         "0001202612160017": "b680e1ea4550e92b2746720934fdae7053f942d9ca19bf9a03517e4cd79eb06f",
         "0001202612160008": "6c23e07d691b0dcd80845d99f53904adf84a313bfa5665330191b21bfb644cdd",
@@ -199,9 +201,7 @@
         "0001202610230016": "4d19f2a25a2029b49eb19115f1150cba6419b530e10bd91b6c9b7cb1d740e696",
         "0001202610230015": "df79a9ef47ef31f182959c14d27019701268018ce00f119819eec7c1b7af6aaa",
         "0001202610230014": "730f4eced6f5fec7c6cfcba2b038fbb6b0837c55e0a880d8b6294abfec3d23e9",
-        "0001202610230013": "eb20e3ab1fc02d696d9f07f21594b70a70c547abe79070c3cb5bdc539d1d7dbc",
-        "0001202610230012": "4d1f21ce84bc8a20eebd6cdca505b5b4cbdef118845d1b69f1065e628412a6aa",
-        "0001202610230011": "601b8456d67dfe2bcfe0d394c122be94121ef3309267b3cc2cd0e5dc0cf7b759"
+        "0001202610230013": "eb20e3ab1fc02d696d9f07f21594b70a70c547abe79070c3cb5bdc539d1d7dbc"
       }
     },
     "court": {
@@ -2078,6 +2078,26 @@
       "metadataHash": "83b1d19dd9df4985992eb639d5bba9c3f48a01e6cc811f2bf9000759d03056ff",
       "reason": "new-publication",
       "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612170014": {
+      "id": "0001202612170014",
+      "title": "Указ Президента Российской Федерации от 17.12.2026 № 968 \"О Терехине Е.Е.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612170014",
+      "publishedAt": "2026-12-16T21:00:00+00:00",
+      "metadataHash": "dfed5bcb2b4231b131078880fdf96386f669773e13c58ec09a382f9038ca0094",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612170002": {
+      "id": "0001202612170002",
+      "title": "Указ Президента Российской Федерации от 17.12.2026 № 967 \"О Десятникове Г.Ф.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612170002",
+      "publishedAt": "2026-12-16T21:00:00+00:00",
+      "metadataHash": "48936591cfcc9489e9d6781e2f5d3f102cbbd19d9c304dad404e507ea301c21a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
     }
   }
