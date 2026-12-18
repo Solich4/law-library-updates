@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T12:39:39.334424+00:00",
+  "checkedAt": "2026-12-18T21:56:50.007745+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -46,6 +46,16 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612180001",
       "publishedAt": "2026-12-17T21:00:00+00:00",
       "metadataHash": "eb8ba117ef902f3ec86886b0257abc93a59795ca526c9d5bedf5c40e8527fbce",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612180046",
+      "title": "Указ Президента Российской Федерации от 17.12.2026 № 969 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180046",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "b1b7a9259fb5cb0c2e1ff3c02409ec47972348643a19c4e8ab1809ffdbccd23e",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"

@@ -5,6 +5,7 @@
         "0001202612180004": "f196114de1a3e33e2142eb9334fdedb69005634eaaa839890ca478714fe92ee0",
         "0001202612180003": "f3697da48a3b13bc99dc17b4f6ef0b54906989146dee0868acbdc3399d47a356",
         "0001202612180002": "73e30ae800b687a530e69cabba91425e441419b57876a494d9e0831135a93abe",
+        "0001202612180046": "b1b7a9259fb5cb0c2e1ff3c02409ec47972348643a19c4e8ab1809ffdbccd23e",
         "0001202612180001": "eb8ba117ef902f3ec86886b0257abc93a59795ca526c9d5bedf5c40e8527fbce",
         "0001202612170014": "dfed5bcb2b4231b131078880fdf96386f669773e13c58ec09a382f9038ca0094",
         "0001202612170002": "48936591cfcc9489e9d6781e2f5d3f102cbbd19d9c304dad404e507ea301c21a",
@@ -200,8 +201,7 @@
         "0001202611020028": "aa8a4355f7af313531c2e5a11804e5944ed7dc13980fbfb4ede49d4dfb1951e6",
         "0001202610300001": "a74160763b99eb623d0335d5a0bf3f2f2ef2a5eeff1e3e07a40ba5967fe98cc5",
         "0001202610230019": "d9fb6cb5651454aabf9a932265cc144623c83fafbee740f9cdc84bd088d61aa9",
-        "0001202610230018": "52079ea35e4818b2b93825b9f82d1917d50f1ce30fc9e68277a653331f1c595b",
-        "0001202610230017": "2e4df068c7a36a6f2985a9660183190086ae3b526d97b732c55d9e20ac11aa28"
+        "0001202610230018": "52079ea35e4818b2b93825b9f82d1917d50f1ce30fc9e68277a653331f1c595b"
       }
     },
     "court": {
@@ -2136,6 +2136,16 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612180001",
       "publishedAt": "2026-12-17T21:00:00+00:00",
       "metadataHash": "eb8ba117ef902f3ec86886b0257abc93a59795ca526c9d5bedf5c40e8527fbce",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612180046": {
+      "id": "0001202612180046",
+      "title": "Указ Президента Российской Федерации от 17.12.2026 № 969 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180046",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "b1b7a9259fb5cb0c2e1ff3c02409ec47972348643a19c4e8ab1809ffdbccd23e",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
