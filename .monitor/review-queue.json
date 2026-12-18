@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T05:16:29.307999+00:00",
+  "checkedAt": "2026-12-18T12:39:39.334424+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,46 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612180004",
+      "title": "Указ Президента Российской Федерации от 18.12.2026 № 972 \"Об установлении штатной численности Вооруженных Сил Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180004",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "f196114de1a3e33e2142eb9334fdedb69005634eaaa839890ca478714fe92ee0",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612180003",
+      "title": "Указ Президента Российской Федерации от 18.12.2026 № 971 \"О присвоении 88 саперному полку почетного наименования\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180003",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "f3697da48a3b13bc99dc17b4f6ef0b54906989146dee0868acbdc3399d47a356",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612180002",
+      "title": "Указ Президента Российской Федерации от 18.12.2026 № 970 \"О присвоении 36 инженерно-саперному полку почетного наименования\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180002",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "73e30ae800b687a530e69cabba91425e441419b57876a494d9e0831135a93abe",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612180001",
+      "title": "Распоряжение Президента Российской Федерации от 18.12.2026 № 487-рп \"О признании утратившим силу пункта 30 перечня российских кредитных организаций, в отношении которых установлен запрет на сделки (операции) с акциями, долями (вкладами), составляющими их уставные капиталы, утвержденного распоряжением Президента Российской Федерации от 26 октября 2022 г. № 357-рп\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180001",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "eb8ba117ef902f3ec86886b0257abc93a59795ca526c9d5bedf5c40e8527fbce",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612170014",
       "title": "Указ Президента Российской Федерации от 17.12.2026 № 968 \"О Терехине Е.Е.\"",

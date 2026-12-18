@@ -2,6 +2,10 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612180004": "f196114de1a3e33e2142eb9334fdedb69005634eaaa839890ca478714fe92ee0",
+        "0001202612180003": "f3697da48a3b13bc99dc17b4f6ef0b54906989146dee0868acbdc3399d47a356",
+        "0001202612180002": "73e30ae800b687a530e69cabba91425e441419b57876a494d9e0831135a93abe",
+        "0001202612180001": "eb8ba117ef902f3ec86886b0257abc93a59795ca526c9d5bedf5c40e8527fbce",
         "0001202612170014": "dfed5bcb2b4231b131078880fdf96386f669773e13c58ec09a382f9038ca0094",
         "0001202612170002": "48936591cfcc9489e9d6781e2f5d3f102cbbd19d9c304dad404e507ea301c21a",
         "0001202612160018": "fef13666f29c9ba7d76d215662bcd431ec966a165b77615d1a070f622cccfe07",
@@ -197,11 +201,7 @@
         "0001202610300001": "a74160763b99eb623d0335d5a0bf3f2f2ef2a5eeff1e3e07a40ba5967fe98cc5",
         "0001202610230019": "d9fb6cb5651454aabf9a932265cc144623c83fafbee740f9cdc84bd088d61aa9",
         "0001202610230018": "52079ea35e4818b2b93825b9f82d1917d50f1ce30fc9e68277a653331f1c595b",
-        "0001202610230017": "2e4df068c7a36a6f2985a9660183190086ae3b526d97b732c55d9e20ac11aa28",
-        "0001202610230016": "4d19f2a25a2029b49eb19115f1150cba6419b530e10bd91b6c9b7cb1d740e696",
-        "0001202610230015": "df79a9ef47ef31f182959c14d27019701268018ce00f119819eec7c1b7af6aaa",
-        "0001202610230014": "730f4eced6f5fec7c6cfcba2b038fbb6b0837c55e0a880d8b6294abfec3d23e9",
-        "0001202610230013": "eb20e3ab1fc02d696d9f07f21594b70a70c547abe79070c3cb5bdc539d1d7dbc"
+        "0001202610230017": "2e4df068c7a36a6f2985a9660183190086ae3b526d97b732c55d9e20ac11aa28"
       }
     },
     "court": {
@@ -2096,6 +2096,46 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612170002",
       "publishedAt": "2026-12-16T21:00:00+00:00",
       "metadataHash": "48936591cfcc9489e9d6781e2f5d3f102cbbd19d9c304dad404e507ea301c21a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612180004": {
+      "id": "0001202612180004",
+      "title": "Указ Президента Российской Федерации от 18.12.2026 № 972 \"Об установлении штатной численности Вооруженных Сил Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180004",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "f196114de1a3e33e2142eb9334fdedb69005634eaaa839890ca478714fe92ee0",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612180003": {
+      "id": "0001202612180003",
+      "title": "Указ Президента Российской Федерации от 18.12.2026 № 971 \"О присвоении 88 саперному полку почетного наименования\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180003",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "f3697da48a3b13bc99dc17b4f6ef0b54906989146dee0868acbdc3399d47a356",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612180002": {
+      "id": "0001202612180002",
+      "title": "Указ Президента Российской Федерации от 18.12.2026 № 970 \"О присвоении 36 инженерно-саперному полку почетного наименования\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180002",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "73e30ae800b687a530e69cabba91425e441419b57876a494d9e0831135a93abe",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612180001": {
+      "id": "0001202612180001",
+      "title": "Распоряжение Президента Российской Федерации от 18.12.2026 № 487-рп \"О признании утратившим силу пункта 30 перечня российских кредитных организаций, в отношении которых установлен запрет на сделки (операции) с акциями, долями (вкладами), составляющими их уставные капиталы, утвержденного распоряжением Президента Российской Федерации от 26 октября 2022 г. № 357-рп\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612180001",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "metadataHash": "eb8ba117ef902f3ec86886b0257abc93a59795ca526c9d5bedf5c40e8527fbce",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
