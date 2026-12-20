@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T04:55:28.944109+00:00",
+  "checkedAt": "2026-12-20T12:08:23.304720+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
