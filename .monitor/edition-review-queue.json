@@ -1,8 +1,53 @@
 {
-  "checkedAt": "2026-12-21T15:09:20.398144+00:00",
+  "checkedAt": "2026-12-22T00:31:50.038707+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
-  "errors": [],
+  "errors": [
+    {
+      "document": "labour",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "inland-water",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-3",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-procedure",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "tax-2",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-1",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-2",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "criminal-procedure",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "administrative-offences",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "tax-1",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "constitution",
+      "error": "<urlopen error timed out>"
+    }
+  ],
   "pending": {
     "land:new-deferred-edition:486035:496107,498750": {
       "document": "land",
@@ -523,7 +568,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "police:active-body-status-changed:501217:501218,501219": {
       "document": "police",
@@ -551,7 +596,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "police:new-deferred-edition:501217:501218,501219": {
       "document": "police",
@@ -883,7 +928,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "tax-2:active-edition-changed:501259:483515,501262,501263,501264,501265,501266,501267,501268,501269,501270": {
       "document": "tax-2",
@@ -1375,7 +1420,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "administrative-offences:new-deferred-edition:496101:495401,496102,501253": {
       "document": "administrative-offences",
@@ -4576,7 +4621,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     }
   },
   "observed": {
@@ -4591,17 +4636,6 @@
         },
         {
           "editionId": 501219,
-          "editionDate": "20270301"
-        }
-      ]
-    },
-    "labour": {
-      "editionId": 492286,
-      "editionDate": "20260901",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 495396,
           "editionDate": "20270301"
         }
       ]
@@ -4713,34 +4747,9 @@
         }
       ]
     },
-    "inland-water": {
-      "editionId": 477761,
-      "editionDate": "20260301",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 495404,
-          "editionDate": "20270301"
-        },
-        {
-          "editionId": 496108,
-          "editionDate": "20270901"
-        },
-        {
-          "editionId": 496109,
-          "editionDate": "20280301"
-        }
-      ]
-    },
     "penal-enforcement": {
       "editionId": 500816,
       "editionDate": "20261125",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
-    "civil-3": {
-      "editionId": 498859,
-      "editionDate": "20261102",
       "officialBodyReady": true,
       "futureEditions": []
     },
@@ -4809,129 +4818,6 @@
           "editionDate": "20270901"
         }
       ]
-    },
-    "civil-procedure": {
-      "editionId": 496093,
-      "editionDate": "20260901",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
-    "tax-2": {
-      "editionId": 501259,
-      "editionDate": "20261130",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 483515,
-          "editionDate": "20271001"
-        },
-        {
-          "editionId": 501262,
-          "editionDate": "20270101"
-        },
-        {
-          "editionId": 501263,
-          "editionDate": "20270301"
-        },
-        {
-          "editionId": 501264,
-          "editionDate": "20270401"
-        },
-        {
-          "editionId": 501265,
-          "editionDate": "20270701"
-        },
-        {
-          "editionId": 501266,
-          "editionDate": "20270727"
-        },
-        {
-          "editionId": 501267,
-          "editionDate": "20270901"
-        },
-        {
-          "editionId": 501268,
-          "editionDate": "20280101"
-        },
-        {
-          "editionId": 501269,
-          "editionDate": "20300101"
-        },
-        {
-          "editionId": 501270,
-          "editionDate": "20990101"
-        }
-      ]
-    },
-    "civil-1": {
-      "editionId": 498756,
-      "editionDate": "20261023",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
-    "civil-2": {
-      "editionId": 493400,
-      "editionDate": "20260610",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
-    "criminal-procedure": {
-      "editionId": 501681,
-      "editionDate": "20261213",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
-    "administrative-offences": {
-      "editionId": 501253,
-      "editionDate": "20261211",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 495401,
-          "editionDate": "20270123"
-        },
-        {
-          "editionId": 496102,
-          "editionDate": "20270101"
-        }
-      ]
-    },
-    "tax-1": {
-      "editionId": 501276,
-      "editionDate": "20261130",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 483526,
-          "editionDate": "20270401"
-        },
-        {
-          "editionId": 501277,
-          "editionDate": "20270101"
-        },
-        {
-          "editionId": 501278,
-          "editionDate": "20270701"
-        },
-        {
-          "editionId": 501279,
-          "editionDate": "20270901"
-        },
-        {
-          "editionId": 501280,
-          "editionDate": "20280101"
-        },
-        {
-          "editionId": 501281,
-          "editionDate": "20280701"
-        }
-      ]
-    },
-    "constitution": {
-      "editionId": 406785,
-      "editionDate": "20221005",
-      "officialBodyReady": false,
-      "futureEditions": []
     }
   },
   "contentRevision": 20
