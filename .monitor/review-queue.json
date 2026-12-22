@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T00:30:29.938334+00:00",
+  "checkedAt": "2026-12-22T13:56:57.614588+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,46 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612220004",
+      "title": "Указ Президента Российской Федерации от 22.12.2026 № 981 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612220004",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "metadataHash": "8dbb70bebe335902d7dd00b6e6f5cda17e7cef612e36b2b69e771277e74bebee",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612220002",
+      "title": "Указ Президента Российской Федерации от 22.12.2026 № 980 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612220002",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "metadataHash": "f14f47b24dba99ae3d34da110c6756a34dbf9c74af6ea7bcd18dfe91d5942070",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612220003",
+      "title": "Указ Президента Российской Федерации от 21.12.2026 № 979 \"О награждении орденом Почета Президента Туркменистана Бердымухамедова С.Г.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612220003",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "metadataHash": "9927f9f7d5bca7643b311bfb42961bd84d96724431be64db64df8acea8637940",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612220001",
+      "title": "Распоряжение Президента Российской Федерации от 22.12.2026 № 490-рп \"О поощрении\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612220001",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "metadataHash": "d0d6882ee12202194ce178ef8022447f5ad099bf37c45744fa7bdc00c90fae15",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612210001",
       "title": "Указ Президента Российской Федерации от 21.12.2026 № 978 \"О внесении изменений в состав Координационного совета при Правительстве Российской Федерации по обеспечению потребностей Вооруженных Сил Российской Федерации, других войск, воинских формирований и органов, утвержденный Указом Президента Российской Федерации от 21 октября 2022 г. № 763\"",

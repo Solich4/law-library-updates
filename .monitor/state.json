@@ -2,6 +2,10 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612220004": "8dbb70bebe335902d7dd00b6e6f5cda17e7cef612e36b2b69e771277e74bebee",
+        "0001202612220002": "f14f47b24dba99ae3d34da110c6756a34dbf9c74af6ea7bcd18dfe91d5942070",
+        "0001202612220003": "9927f9f7d5bca7643b311bfb42961bd84d96724431be64db64df8acea8637940",
+        "0001202612220001": "d0d6882ee12202194ce178ef8022447f5ad099bf37c45744fa7bdc00c90fae15",
         "0001202612210001": "1a896014e4f5f6ee03fcfe66f50ed977618d60815b3b7403f06352ad0c452452",
         "0001202612180004": "f196114de1a3e33e2142eb9334fdedb69005634eaaa839890ca478714fe92ee0",
         "0001202612180003": "f3697da48a3b13bc99dc17b4f6ef0b54906989146dee0868acbdc3399d47a356",
@@ -197,11 +201,7 @@
         "0001202611020041": "7260bd94fd987e85a8297270d3b3e9d9b11bcc7840872dec994e9a4e367f1f10",
         "0001202611020040": "f5f2d0e78aea8ef6e9fa2e9f507e36a0686ab79d788a769b611190ab4019f4e9",
         "0001202611020039": "4893a494d75ff31a7f337957b22a4078d020b2b0ab12f1ec011b3093280375a6",
-        "0001202611020031": "554fe9334e02522c95ba82b9bb74fb5ad266035eabd95be6891c3b3c3cadde3a",
-        "0001202611020030": "aee11e457652a895efa920fe0c33617f502a272de257b80c6f415e083348a7f0",
-        "0001202611020028": "aa8a4355f7af313531c2e5a11804e5944ed7dc13980fbfb4ede49d4dfb1951e6",
-        "0001202610300001": "a74160763b99eb623d0335d5a0bf3f2f2ef2a5eeff1e3e07a40ba5967fe98cc5",
-        "0001202610230019": "d9fb6cb5651454aabf9a932265cc144623c83fafbee740f9cdc84bd088d61aa9"
+        "0001202611020031": "554fe9334e02522c95ba82b9bb74fb5ad266035eabd95be6891c3b3c3cadde3a"
       }
     },
     "court": {
@@ -2156,6 +2156,46 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612210001",
       "publishedAt": "2026-12-20T21:00:00+00:00",
       "metadataHash": "1a896014e4f5f6ee03fcfe66f50ed977618d60815b3b7403f06352ad0c452452",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612220004": {
+      "id": "0001202612220004",
+      "title": "Указ Президента Российской Федерации от 22.12.2026 № 981 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612220004",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "metadataHash": "8dbb70bebe335902d7dd00b6e6f5cda17e7cef612e36b2b69e771277e74bebee",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612220002": {
+      "id": "0001202612220002",
+      "title": "Указ Президента Российской Федерации от 22.12.2026 № 980 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612220002",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "metadataHash": "f14f47b24dba99ae3d34da110c6756a34dbf9c74af6ea7bcd18dfe91d5942070",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612220003": {
+      "id": "0001202612220003",
+      "title": "Указ Президента Российской Федерации от 21.12.2026 № 979 \"О награждении орденом Почета Президента Туркменистана Бердымухамедова С.Г.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612220003",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "metadataHash": "9927f9f7d5bca7643b311bfb42961bd84d96724431be64db64df8acea8637940",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612220001": {
+      "id": "0001202612220001",
+      "title": "Распоряжение Президента Российской Федерации от 22.12.2026 № 490-рп \"О поощрении\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612220001",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "metadataHash": "d0d6882ee12202194ce178ef8022447f5ad099bf37c45744fa7bdc00c90fae15",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
