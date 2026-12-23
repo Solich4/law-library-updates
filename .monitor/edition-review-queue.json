@@ -1,14 +1,10 @@
 {
-  "checkedAt": "2026-12-23T05:58:16.061962+00:00",
+  "checkedAt": "2026-12-23T13:44:12.103116+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
   "errors": [
     {
-      "document": "land",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "penal-enforcement",
+      "document": "arbitration",
       "error": "<urlopen error timed out>"
     }
   ],
@@ -560,7 +556,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "police:new-deferred-edition:501217:501218,501219": {
       "document": "police",
@@ -5908,6 +5904,17 @@
         }
       ]
     },
+    "land": {
+      "editionId": 501418,
+      "editionDate": "20261213",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 502170,
+          "editionDate": "20270901"
+        }
+      ]
+    },
     "criminal": {
       "editionId": 501424,
       "editionDate": "20261213",
@@ -5987,6 +5994,12 @@
         }
       ]
     },
+    "penal-enforcement": {
+      "editionId": 500816,
+      "editionDate": "20261125",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
     "civil-3": {
       "editionId": 498859,
       "editionDate": "20261102",
@@ -6028,17 +6041,6 @@
         {
           "editionId": 501365,
           "editionDate": "20270401"
-        }
-      ]
-    },
-    "arbitration": {
-      "editionId": 483504,
-      "editionDate": "20260101",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 495393,
-          "editionDate": "20270727"
         }
       ]
     },
