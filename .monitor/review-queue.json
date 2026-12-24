@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T05:59:33.685989+00:00",
+  "checkedAt": "2026-12-24T13:48:47.787015+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,96 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612240008",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 989 \"О присвоении воинского звания Куренкову А.В.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240008",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "6b290dc18899208370bebb1f925ef5f3387c11f969e39908ad05dbc16a693424",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612240007",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 986 \"О приеме в гражданство Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240007",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "a9883282f64f3196710931e40b9031998259784b8354928b70167ded250c9ff9",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612240004",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 985 \"О внесении изменений в Указ Президента Российской Федерации от 22 июня 2016 г. № 293 \"Вопросы Федерального архивного агентства\" и в Положение, утвержденное этим Указом\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240004",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "894d86ebffbc94b531683b844885a6602ce1b170e0bc413e4307518b94a2886b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612240006",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 984 \"О присвоении классных чинов работникам органов прокуратуры Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240006",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "03b096fe02b3378519b5259afdf1d8eb2f863a4522cff80d2c60201f3db20a37",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612240003",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 983 \"О внесении изменений в состав Государственного Совета Российской Федерации, утвержденный Указом Президента Российской Федерации от 21 декабря 2020 г. № 799\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240003",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "ca3bc5585bebbfe060054e37f00b5639104045e507713648a31d2803fcf2fdf9",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612240009",
+      "title": "Распоряжение Президента Российской Федерации от 24.12.2026 № 493-рп \"О внесении изменения в распоряжение Президента Российской Федерации от 18 июня 2007 г. № 326-рп \"О создании Президентской библиотеки имени Б.Н.Ельцина\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240009",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "3e8cc8106779f17170f7e7af7d6bd6d602b41ff69534ca7a2d4a81c916ddb36f",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612240005",
+      "title": "Распоряжение Президента Российской Федерации от 24.12.2026 № 492-рп \"О специальном решении о совершении сделок (операций) публичным акционерным обществом \"Федеральная гидрогенерирующая компания - РусГидро\" и лицами, находящимися под его контролем\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240005",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "6cdcdf07b2a7f12756b59fea4ded8c4b218a58e8550a7c59848d9bc87b102630",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612240002",
+      "title": "Распоряжение Президента Российской Федерации от 24.12.2026 № 491-рп \"О внесении изменений в состав Президиума Государственного Совета Российской Федерации, утвержденный распоряжением Президента Российской Федерации от 5 февраля 2025 г. № 34-рп\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240002",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "5578202316f78b367ee1832a9955352f58cbc25483ad2c63655a167a7fb37a65",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612240001",
+      "title": "Постановление Конституционного Суда Российской Федерации от 23.12.2026 № 73-П по делу о проверке конституционности статей 2 и 15 Федерального закона \"О ветеранах\", а также пункта 1 части 2 статьи 1 Закона Пензенской области \"Об обеспечении жильем отдельных категорий ветеранов, нуждающихся в улучшении жилищных условий, на территории Пензенской области\" в связи с жалобой гражданки Бурхановой Гульшат Искяндяровны",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240001",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "468de783b52df005725d95f17afb5c44febbd6ed053ee11ad45686a2e90329e8",
+      "reason": "new-publication",
+      "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612230001",
       "title": "Постановление Конституционного Суда Российской Федерации от 22.12.2026 № 72-П по делу о проверке конституционности положений статьи 32, пункта 1 части первой статьи 134 и пункта 2 части первой статьи 135 Гражданского процессуального кодекса Российской Федерации, статей 13 и 59 Трудового кодекса Российской Федерации в связи с жалобами граждан Карпенко Петра Игоревича и Непомилуева Дмитрия Александровича",

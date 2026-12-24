@@ -2,6 +2,14 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612240008": "6b290dc18899208370bebb1f925ef5f3387c11f969e39908ad05dbc16a693424",
+        "0001202612240007": "a9883282f64f3196710931e40b9031998259784b8354928b70167ded250c9ff9",
+        "0001202612240004": "894d86ebffbc94b531683b844885a6602ce1b170e0bc413e4307518b94a2886b",
+        "0001202612240006": "03b096fe02b3378519b5259afdf1d8eb2f863a4522cff80d2c60201f3db20a37",
+        "0001202612240003": "ca3bc5585bebbfe060054e37f00b5639104045e507713648a31d2803fcf2fdf9",
+        "0001202612240009": "3e8cc8106779f17170f7e7af7d6bd6d602b41ff69534ca7a2d4a81c916ddb36f",
+        "0001202612240005": "6cdcdf07b2a7f12756b59fea4ded8c4b218a58e8550a7c59848d9bc87b102630",
+        "0001202612240002": "5578202316f78b367ee1832a9955352f58cbc25483ad2c63655a167a7fb37a65",
         "0001202612220004": "8dbb70bebe335902d7dd00b6e6f5cda17e7cef612e36b2b69e771277e74bebee",
         "0001202612220002": "f14f47b24dba99ae3d34da110c6756a34dbf9c74af6ea7bcd18dfe91d5942070",
         "0001202612220003": "9927f9f7d5bca7643b311bfb42961bd84d96724431be64db64df8acea8637940",
@@ -193,19 +201,12 @@
         "0001202611020035": "64c014739c16d987e857b8f3d3fe7e5378fa650cb36b5f811d3a106d703fca5d",
         "0001202611020034": "3a0b297def9cd2a816004d44e7d7c3fb8a00addbf72801619c8fad9f462194e6",
         "0001202611020033": "563c72de64eed6cf7ec0e43b4b26ec4bfa0c4e22451b7ce990c3d5a4bd28fba3",
-        "0001202611020053": "875dbaa69ea96ce7b7003fa7070578d6c81cc824c9d6a109dd46841fd75a295f",
-        "0001202611020021": "5d5a923c258797936f13599f8ee873903f30f8baa468610a5b353744f8a03dbc",
-        "0001202611020009": "67cdb6f9e315bb4d5db536d5f8460f272affb624f7c2f8e626140360ee34838b",
-        "0001202611020032": "106dd0c219b1fc9f4f4ce41a5e1cb287ec5d68a27f1142c57f2d460d990bc709",
-        "0001202611020054": "be875dad6289a209694704f7c6c10c759f8703aeea729aeac95f6a38917dc198",
-        "0001202611020041": "7260bd94fd987e85a8297270d3b3e9d9b11bcc7840872dec994e9a4e367f1f10",
-        "0001202611020040": "f5f2d0e78aea8ef6e9fa2e9f507e36a0686ab79d788a769b611190ab4019f4e9",
-        "0001202611020039": "4893a494d75ff31a7f337957b22a4078d020b2b0ab12f1ec011b3093280375a6",
-        "0001202611020031": "554fe9334e02522c95ba82b9bb74fb5ad266035eabd95be6891c3b3c3cadde3a"
+        "0001202611020053": "875dbaa69ea96ce7b7003fa7070578d6c81cc824c9d6a109dd46841fd75a295f"
       }
     },
     "court": {
       "known": {
+        "0001202612240001": "468de783b52df005725d95f17afb5c44febbd6ed053ee11ad45686a2e90329e8",
         "0001202612230001": "cc10084fcdd00ac99890862872293b3bbf7c3f3476f882a11136f3b426051b23",
         "0001202612160001": "83b1d19dd9df4985992eb639d5bba9c3f48a01e6cc811f2bf9000759d03056ff",
         "0001202612090001": "2ce247df45228c043ce8d1c70ec0d8df5a822cf0e56ee4a2ecc9b7ccc98c83b2",
@@ -404,8 +405,7 @@
         "0001202311090001": "fdde43b68ddb5e375893598ef1a1033a2d3e6b47c831acf33bd82471441ebbdc",
         "0001202311010001": "5adca81277563442d8148bf8eae454cea6d0bee54fb12afd8d4f93291020f0ca",
         "0001202310260001": "b4eb95439f73fd1d90131778346a886571fb8202fb48c6352514a47c3be017cf",
-        "0001202310200001": "0743e0815d873e94960e1c25416b1bab1ff1961437a6d3837d70baf3a91ec25c",
-        "0001202310160002": "71cd0c2849aa279d82e703258a36bb61310c2ae68640b8129846a9a311c67e74"
+        "0001202310200001": "0743e0815d873e94960e1c25416b1bab1ff1961437a6d3837d70baf3a91ec25c"
       }
     }
   },
@@ -2206,6 +2206,96 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612230001",
       "publishedAt": "2026-12-22T21:00:00+00:00",
       "metadataHash": "cc10084fcdd00ac99890862872293b3bbf7c3f3476f882a11136f3b426051b23",
+      "reason": "new-publication",
+      "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240008": {
+      "id": "0001202612240008",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 989 \"О присвоении воинского звания Куренкову А.В.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240008",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "6b290dc18899208370bebb1f925ef5f3387c11f969e39908ad05dbc16a693424",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240007": {
+      "id": "0001202612240007",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 986 \"О приеме в гражданство Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240007",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "a9883282f64f3196710931e40b9031998259784b8354928b70167ded250c9ff9",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240004": {
+      "id": "0001202612240004",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 985 \"О внесении изменений в Указ Президента Российской Федерации от 22 июня 2016 г. № 293 \"Вопросы Федерального архивного агентства\" и в Положение, утвержденное этим Указом\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240004",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "894d86ebffbc94b531683b844885a6602ce1b170e0bc413e4307518b94a2886b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240006": {
+      "id": "0001202612240006",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 984 \"О присвоении классных чинов работникам органов прокуратуры Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240006",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "03b096fe02b3378519b5259afdf1d8eb2f863a4522cff80d2c60201f3db20a37",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240003": {
+      "id": "0001202612240003",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 983 \"О внесении изменений в состав Государственного Совета Российской Федерации, утвержденный Указом Президента Российской Федерации от 21 декабря 2020 г. № 799\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240003",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "ca3bc5585bebbfe060054e37f00b5639104045e507713648a31d2803fcf2fdf9",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240009": {
+      "id": "0001202612240009",
+      "title": "Распоряжение Президента Российской Федерации от 24.12.2026 № 493-рп \"О внесении изменения в распоряжение Президента Российской Федерации от 18 июня 2007 г. № 326-рп \"О создании Президентской библиотеки имени Б.Н.Ельцина\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240009",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "3e8cc8106779f17170f7e7af7d6bd6d602b41ff69534ca7a2d4a81c916ddb36f",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240005": {
+      "id": "0001202612240005",
+      "title": "Распоряжение Президента Российской Федерации от 24.12.2026 № 492-рп \"О специальном решении о совершении сделок (операций) публичным акционерным обществом \"Федеральная гидрогенерирующая компания - РусГидро\" и лицами, находящимися под его контролем\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240005",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "6cdcdf07b2a7f12756b59fea4ded8c4b218a58e8550a7c59848d9bc87b102630",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240002": {
+      "id": "0001202612240002",
+      "title": "Распоряжение Президента Российской Федерации от 24.12.2026 № 491-рп \"О внесении изменений в состав Президиума Государственного Совета Российской Федерации, утвержденный распоряжением Президента Российской Федерации от 5 февраля 2025 г. № 34-рп\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240002",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "5578202316f78b367ee1832a9955352f58cbc25483ad2c63655a167a7fb37a65",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240001": {
+      "id": "0001202612240001",
+      "title": "Постановление Конституционного Суда Российской Федерации от 23.12.2026 № 73-П по делу о проверке конституционности статей 2 и 15 Федерального закона \"О ветеранах\", а также пункта 1 части 2 статьи 1 Закона Пензенской области \"Об обеспечении жильем отдельных категорий ветеранов, нуждающихся в улучшении жилищных условий, на территории Пензенской области\" в связи с жалобой гражданки Бурхановой Гульшат Искяндяровны",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240001",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "468de783b52df005725d95f17afb5c44febbd6ed053ee11ad45686a2e90329e8",
       "reason": "new-publication",
       "sourceGroup": "court",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
