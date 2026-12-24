@@ -2,6 +2,7 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612240027": "930e1063ddf5a6c882fa4099608a2614126260e5e701c2bef538705f70a2bbad",
         "0001202612240008": "6b290dc18899208370bebb1f925ef5f3387c11f969e39908ad05dbc16a693424",
         "0001202612240007": "a9883282f64f3196710931e40b9031998259784b8354928b70167ded250c9ff9",
         "0001202612240004": "894d86ebffbc94b531683b844885a6602ce1b170e0bc413e4307518b94a2886b",
@@ -200,8 +201,7 @@
         "0001202611020036": "424d2eb2276d4c8831b5ec63e1df08c9aa5dc7729c955fc696f52f84e3dab4b8",
         "0001202611020035": "64c014739c16d987e857b8f3d3fe7e5378fa650cb36b5f811d3a106d703fca5d",
         "0001202611020034": "3a0b297def9cd2a816004d44e7d7c3fb8a00addbf72801619c8fad9f462194e6",
-        "0001202611020033": "563c72de64eed6cf7ec0e43b4b26ec4bfa0c4e22451b7ce990c3d5a4bd28fba3",
-        "0001202611020053": "875dbaa69ea96ce7b7003fa7070578d6c81cc824c9d6a109dd46841fd75a295f"
+        "0001202611020033": "563c72de64eed6cf7ec0e43b4b26ec4bfa0c4e22451b7ce990c3d5a4bd28fba3"
       }
     },
     "court": {
@@ -2298,6 +2298,16 @@
       "metadataHash": "468de783b52df005725d95f17afb5c44febbd6ed053ee11ad45686a2e90329e8",
       "reason": "new-publication",
       "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612240027": {
+      "id": "0001202612240027",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 990 \"Об установлении почетного звания \"Заслуженный реставратор Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240027",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "930e1063ddf5a6c882fa4099608a2614126260e5e701c2bef538705f70a2bbad",
+      "reason": "new-publication",
+      "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
     }
   }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T13:48:47.787015+00:00",
+  "checkedAt": "2026-12-24T22:50:40.156066+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -98,6 +98,16 @@
       "metadataHash": "468de783b52df005725d95f17afb5c44febbd6ed053ee11ad45686a2e90329e8",
       "reason": "new-publication",
       "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612240027",
+      "title": "Указ Президента Российской Федерации от 24.12.2026 № 990 \"Об установлении почетного звания \"Заслуженный реставратор Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612240027",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "metadataHash": "930e1063ddf5a6c882fa4099608a2614126260e5e701c2bef538705f70a2bbad",
+      "reason": "new-publication",
+      "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
     },
     {
