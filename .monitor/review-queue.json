@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T05:56:27.546027+00:00",
+  "checkedAt": "2026-12-25T13:41:28.426392+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,46 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612250004",
+      "title": "Указ Президента Российской Федерации от 25.12.2026 № 995 \"О призыве в 2027 году граждан Российской Федерации на военную службу и об увольнении с военной службы граждан, проходящих военную службу по призыву\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612250004",
+      "publishedAt": "2026-12-24T21:00:00+00:00",
+      "metadataHash": "914c30a7a229ad7930020d04716eb0376e373273370dbd517271b788d9b763db",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612250002",
+      "title": "Указ Президента Российской Федерации от 25.12.2026 № 992 \"О Чрезвычайном и Полномочном После Российской Федерации в Республике Замбии\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612250002",
+      "publishedAt": "2026-12-24T21:00:00+00:00",
+      "metadataHash": "2a9ee478b7826e6c9f17c5e671c097a0c941abc692a46354d4656e86dcc8c114",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612250001",
+      "title": "Указ Президента Российской Федерации от 25.12.2026 № 991 \"О Ярахмедове А.А.\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612250001",
+      "publishedAt": "2026-12-24T21:00:00+00:00",
+      "metadataHash": "2f3a72733eebb5fb9a8d8f118cbfd5241d294340b43683f7cc9b498561f3df15",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612250003",
+      "title": "Постановление Конституционного Суда Российской Федерации от 24.12.2026 № 74-П по делу о проверке конституционности частей 6, 10 и 13 статьи 22 Федерального закона \"Об автомобильных дорогах и о дорожной деятельности в Российской Федерации и о внесении изменений в отдельные законодательные акты Российской Федерации\" в связи с жалобой Уполномоченного по защите прав предпринимателей в Ярославской области",
+      "url": "https://publication.pravo.gov.ru/document/0001202612250003",
+      "publishedAt": "2026-12-24T21:00:00+00:00",
+      "metadataHash": "15ed0d4c5287f184458bba097505886507346f23da81a10d083daf294a12410a",
+      "reason": "new-publication",
+      "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612240008",
       "title": "Указ Президента Российской Федерации от 24.12.2026 № 989 \"О присвоении воинского звания Куренкову А.В.\"",
