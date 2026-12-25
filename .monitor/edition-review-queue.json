@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-24T22:51:11.917989+00:00",
+  "checkedAt": "2026-12-25T05:57:01.418638+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
   "errors": [
     {
-      "document": "land",
+      "document": "labour",
       "error": "<urlopen error timed out>"
     },
     {
-      "document": "criminal",
+      "document": "family",
       "error": "<urlopen error timed out>"
     },
     {
-      "document": "civil-1",
+      "document": "tax-2",
       "error": "<urlopen error timed out>"
     }
   ],
@@ -11580,23 +11580,6 @@
         }
       ]
     },
-    "labour": {
-      "editionId": 492286,
-      "editionDate": "20260901",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 495396,
-          "editionDate": "20270301"
-        }
-      ]
-    },
-    "family": {
-      "editionId": 495926,
-      "editionDate": "20261201",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
     "water": {
       "editionId": 496074,
       "editionDate": "20260804",
@@ -11624,6 +11607,28 @@
         {
           "editionId": 495376,
           "editionDate": "20270901"
+        }
+      ]
+    },
+    "land": {
+      "editionId": 501418,
+      "editionDate": "20261213",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 502170,
+          "editionDate": "20270901"
+        }
+      ]
+    },
+    "criminal": {
+      "editionId": 501424,
+      "editionDate": "20261213",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 494253,
+          "editionDate": "20270301"
         }
       ]
     },
@@ -11779,52 +11784,11 @@
       "officialBodyReady": true,
       "futureEditions": []
     },
-    "tax-2": {
-      "editionId": 501259,
-      "editionDate": "20261130",
+    "civil-1": {
+      "editionId": 498756,
+      "editionDate": "20261023",
       "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 483515,
-          "editionDate": "20271001"
-        },
-        {
-          "editionId": 501262,
-          "editionDate": "20270101"
-        },
-        {
-          "editionId": 501263,
-          "editionDate": "20270301"
-        },
-        {
-          "editionId": 501264,
-          "editionDate": "20270401"
-        },
-        {
-          "editionId": 501265,
-          "editionDate": "20270701"
-        },
-        {
-          "editionId": 501266,
-          "editionDate": "20270727"
-        },
-        {
-          "editionId": 501267,
-          "editionDate": "20270901"
-        },
-        {
-          "editionId": 501268,
-          "editionDate": "20280101"
-        },
-        {
-          "editionId": 501269,
-          "editionDate": "20300101"
-        },
-        {
-          "editionId": 501270,
-          "editionDate": "20990101"
-        }
-      ]
+      "futureEditions": []
     },
     "civil-2": {
       "editionId": 493400,
