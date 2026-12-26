@@ -1,14 +1,34 @@
 {
-  "checkedAt": "2026-12-25T22:52:35.580589+00:00",
+  "checkedAt": "2026-12-26T05:51:27.432503+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
   "errors": [
     {
-      "document": "housing",
+      "document": "police",
       "error": "<urlopen error timed out>"
     },
     {
-      "document": "forest",
+      "document": "family",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "water",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "inland-water",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "penal-enforcement",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-3",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-4",
       "error": "<urlopen error timed out>"
     },
     {
@@ -11609,21 +11629,6 @@
     }
   },
   "observed": {
-    "police": {
-      "editionId": 496043,
-      "editionDate": "20260804",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 501218,
-          "editionDate": "20270101"
-        },
-        {
-          "editionId": 501219,
-          "editionDate": "20270301"
-        }
-      ]
-    },
     "labour": {
       "editionId": 492286,
       "editionDate": "20260901",
@@ -11635,20 +11640,22 @@
         }
       ]
     },
-    "family": {
-      "editionId": 495926,
-      "editionDate": "20261201",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
-    "water": {
-      "editionId": 496074,
-      "editionDate": "20260804",
+    "housing": {
+      "editionId": 501232,
+      "editionDate": "20261130",
       "officialBodyReady": true,
       "futureEditions": [
         {
-          "editionId": 496075,
-          "editionDate": "20270101"
+          "editionId": 485998,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 485999,
+          "editionDate": "20280301"
+        },
+        {
+          "editionId": 495376,
+          "editionDate": "20270901"
         }
       ]
     },
@@ -11671,6 +11678,25 @@
         {
           "editionId": 494253,
           "editionDate": "20270301"
+        }
+      ]
+    },
+    "forest": {
+      "editionId": 496070,
+      "editionDate": "20260901",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 496071,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 496072,
+          "editionDate": "20270901"
+        },
+        {
+          "editionId": 496073,
+          "editionDate": "20280301"
         }
       ]
     },
@@ -11701,48 +11727,6 @@
         {
           "editionId": 492301,
           "editionDate": "20280301"
-        }
-      ]
-    },
-    "inland-water": {
-      "editionId": 477761,
-      "editionDate": "20260301",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 495404,
-          "editionDate": "20270301"
-        },
-        {
-          "editionId": 496108,
-          "editionDate": "20270901"
-        },
-        {
-          "editionId": 496109,
-          "editionDate": "20280301"
-        }
-      ]
-    },
-    "penal-enforcement": {
-      "editionId": 500816,
-      "editionDate": "20261125",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
-    "civil-3": {
-      "editionId": 498859,
-      "editionDate": "20261102",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
-    "civil-4": {
-      "editionId": 475868,
-      "editionDate": "20260104",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 496067,
-          "editionDate": "20270101"
         }
       ]
     }
