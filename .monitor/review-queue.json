@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T05:49:20.014835+00:00",
+  "checkedAt": "2026-12-26T12:58:00.193887+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,16 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612260001",
+      "title": "Указ Президента Российской Федерации от 26.12.2026 № 998 \"Об исполняющем обязанности Губернатора Мурманской области\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612260001",
+      "publishedAt": "2026-12-25T21:00:00+00:00",
+      "metadataHash": "9f6eeec0c90bf2d49d07ab845abad1fd2ff822b3db750c7ace75c9b7f461349b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612250004",
       "title": "Указ Президента Российской Федерации от 25.12.2026 № 995 \"О призыве в 2027 году граждан Российской Федерации на военную службу и об увольнении с военной службы граждан, проходящих военную службу по призыву\"",

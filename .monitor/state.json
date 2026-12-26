@@ -2,6 +2,7 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612260001": "9f6eeec0c90bf2d49d07ab845abad1fd2ff822b3db750c7ace75c9b7f461349b",
         "0001202612250004": "914c30a7a229ad7930020d04716eb0376e373273370dbd517271b788d9b763db",
         "0001202612250002": "2a9ee478b7826e6c9f17c5e671c097a0c941abc692a46354d4656e86dcc8c114",
         "0001202612250001": "2f3a72733eebb5fb9a8d8f118cbfd5241d294340b43683f7cc9b498561f3df15",
@@ -200,8 +201,7 @@
         "0001202611020043": "2f0b29bb14cb241b2f95803170492b6375bcfc3321ad218b6e52f5be8e2cfca0",
         "0001202611020042": "6f403274330a152679c13c3972bbe18ffd0613cc550db65710c9d12a1cad6360",
         "0001202611020037": "3f897f7f81eda7867a95d03ce0c232481aa1a3b7bc26302bdcbb95bec147366b",
-        "0001202611020038": "1b58504aa217b9e3c468865e4102fdb7a288453b3349ec89689af36dc6d1580e",
-        "0001202611020036": "424d2eb2276d4c8831b5ec63e1df08c9aa5dc7729c955fc696f52f84e3dab4b8"
+        "0001202611020038": "1b58504aa217b9e3c468865e4102fdb7a288453b3349ec89689af36dc6d1580e"
       }
     },
     "court": {
@@ -2348,6 +2348,16 @@
       "metadataHash": "15ed0d4c5287f184458bba097505886507346f23da81a10d083daf294a12410a",
       "reason": "new-publication",
       "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612260001": {
+      "id": "0001202612260001",
+      "title": "Указ Президента Российской Федерации от 26.12.2026 № 998 \"Об исполняющем обязанности Губернатора Мурманской области\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612260001",
+      "publishedAt": "2026-12-25T21:00:00+00:00",
+      "metadataHash": "9f6eeec0c90bf2d49d07ab845abad1fd2ff822b3db750c7ace75c9b7f461349b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
     }
   }
