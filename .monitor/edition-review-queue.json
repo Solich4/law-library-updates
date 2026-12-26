@@ -1,8 +1,21 @@
 {
-  "checkedAt": "2026-12-26T12:58:11.729480+00:00",
+  "checkedAt": "2026-12-26T21:47:10.490983+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
-  "errors": [],
+  "errors": [
+    {
+      "document": "housing",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "criminal",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "urban",
+      "error": "<urlopen error timed out>"
+    }
+  ],
   "pending": {
     "land:new-deferred-edition:486035:496107,498750": {
       "document": "land",
@@ -11595,25 +11608,6 @@
         }
       ]
     },
-    "housing": {
-      "editionId": 501232,
-      "editionDate": "20261130",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 485998,
-          "editionDate": "20270301"
-        },
-        {
-          "editionId": 485999,
-          "editionDate": "20280301"
-        },
-        {
-          "editionId": 495376,
-          "editionDate": "20270901"
-        }
-      ]
-    },
     "land": {
       "editionId": 501418,
       "editionDate": "20261213",
@@ -11622,17 +11616,6 @@
         {
           "editionId": 502170,
           "editionDate": "20270901"
-        }
-      ]
-    },
-    "criminal": {
-      "editionId": 501424,
-      "editionDate": "20261213",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 494253,
-          "editionDate": "20270301"
         }
       ]
     },
@@ -11652,25 +11635,6 @@
         {
           "editionId": 496073,
           "editionDate": "20280301"
-        }
-      ]
-    },
-    "urban": {
-      "editionId": 477703,
-      "editionDate": "20260901",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 337133,
-          "editionDate": "20270101"
-        },
-        {
-          "editionId": 493299,
-          "editionDate": "20270301"
-        },
-        {
-          "editionId": 496081,
-          "editionDate": "20270901"
         }
       ]
     },
