@@ -1,18 +1,22 @@
 {
-  "checkedAt": "2026-12-26T21:47:10.490983+00:00",
+  "checkedAt": "2026-12-27T05:41:23.803548+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
   "errors": [
     {
-      "document": "housing",
+      "document": "family",
       "error": "<urlopen error timed out>"
     },
     {
-      "document": "criminal",
+      "document": "civil-1",
       "error": "<urlopen error timed out>"
     },
     {
-      "document": "urban",
+      "document": "administrative-offences",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "tax-1",
       "error": "<urlopen error timed out>"
     }
   ],
@@ -536,7 +540,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "police:active-body-status-changed:501217:501218,501219": {
       "document": "police",
@@ -564,7 +568,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "police:new-deferred-edition:501217:501218,501219": {
       "document": "police",
@@ -11591,12 +11595,6 @@
         }
       ]
     },
-    "family": {
-      "editionId": 495926,
-      "editionDate": "20261201",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
     "water": {
       "editionId": 496074,
       "editionDate": "20260804",
@@ -11608,6 +11606,25 @@
         }
       ]
     },
+    "housing": {
+      "editionId": 501232,
+      "editionDate": "20261130",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 485998,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 485999,
+          "editionDate": "20280301"
+        },
+        {
+          "editionId": 495376,
+          "editionDate": "20270901"
+        }
+      ]
+    },
     "land": {
       "editionId": 501418,
       "editionDate": "20261213",
@@ -11616,6 +11633,17 @@
         {
           "editionId": 502170,
           "editionDate": "20270901"
+        }
+      ]
+    },
+    "criminal": {
+      "editionId": 501424,
+      "editionDate": "20261213",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 494253,
+          "editionDate": "20270301"
         }
       ]
     },
@@ -11635,6 +11663,25 @@
         {
           "editionId": 496073,
           "editionDate": "20280301"
+        }
+      ]
+    },
+    "urban": {
+      "editionId": 477703,
+      "editionDate": "20260901",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 337133,
+          "editionDate": "20270101"
+        },
+        {
+          "editionId": 493299,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 496081,
+          "editionDate": "20270901"
         }
       ]
     },
@@ -11799,12 +11846,6 @@
         }
       ]
     },
-    "civil-1": {
-      "editionId": 498756,
-      "editionDate": "20261023",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
     "civil-2": {
       "editionId": 493400,
       "editionDate": "20260610",
@@ -11816,52 +11857,6 @@
       "editionDate": "20261213",
       "officialBodyReady": true,
       "futureEditions": []
-    },
-    "administrative-offences": {
-      "editionId": 501253,
-      "editionDate": "20261211",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 495401,
-          "editionDate": "20270123"
-        },
-        {
-          "editionId": 496102,
-          "editionDate": "20270101"
-        }
-      ]
-    },
-    "tax-1": {
-      "editionId": 501276,
-      "editionDate": "20261130",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 483526,
-          "editionDate": "20270401"
-        },
-        {
-          "editionId": 501277,
-          "editionDate": "20270101"
-        },
-        {
-          "editionId": 501278,
-          "editionDate": "20270701"
-        },
-        {
-          "editionId": 501279,
-          "editionDate": "20270901"
-        },
-        {
-          "editionId": 501280,
-          "editionDate": "20280101"
-        },
-        {
-          "editionId": 501281,
-          "editionDate": "20280701"
-        }
-      ]
     },
     "constitution": {
       "editionId": 406785,
