@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T06:20:32.986599+00:00",
+  "checkedAt": "2026-12-28T22:24:46.074389+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,886 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202612280025",
+      "title": "Федеральный конституционный закон от 28.12.2026 № 9-ФКЗ \"О внесении изменений в отдельные федеральные конституционные законы\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280025",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "10721a63387443446658b8f1ca9011c9d074f973f13fbcd4ca56d1fc816c5211",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280024",
+      "title": "Федеральный конституционный закон от 28.12.2026 № 8-ФКЗ \"О внесении изменения в Федеральный конституционный закон \"О принятии в Российскую Федерацию Республики Крым и образовании в составе Российской Федерации новых субъектов - Республики Крым и города федерального значения Севастополя\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280024",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "126bda79bfb7ef7d1012a01047196e1cb10fc86a1aef267790b1c1d7c1804f32",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280023",
+      "title": "Федеральный конституционный закон от 28.12.2026 № 7-ФКЗ \"О внесении изменения в статью 43-4 Федерального конституционного закона \"Об арбитражных судах в Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280023",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "8f3c6a31a83a9833bb0b434a91c7092359c7e068d6adb9a7afef0cf4c1f7d662",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280018",
+      "title": "Федеральный конституционный закон от 28.12.2026 № 6-ФКЗ \"О внесении изменения в статью 12-1 Федерального конституционного закона \"О принятии в Российскую Федерацию Республики Крым и образовании в составе Российской Федерации новых субъектов - Республики Крым и города федерального значения Севастополя\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280018",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "6d947654e19b9cd392a55817417286fb7592edbef0face7bc6bcd0421a819486",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280026",
+      "title": "Федеральный конституционный закон от 28.12.2026 № 10-ФКЗ \"О внесении изменений в отдельные федеральные конституционные законы\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280026",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "1e86900683e5e87127c4b861f9feecfbed24a1a0d7786cb7686447188b7bf827",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280143",
+      "title": "Федеральный закон от 28.12.2026 № 492-ФЗ \"О внесении изменений в Федеральный закон \"Об электроэнергетике\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280143",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "58e512e88d93080683c9003b1f82e7e32013936559586f03f92ea60e946e45ad",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280144",
+      "title": "Федеральный закон от 28.12.2026 № 491-ФЗ \"О внесении изменений в статьи 1 и 8 Федерального закона \"Об оружии\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280144",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "93c31cb773ba10865382c0c6235adaec8679e05253b07a2e88f0a34488a0d89d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280141",
+      "title": "Федеральный закон от 28.12.2026 № 490-ФЗ \"О внесении изменения в статью 8 Федерального закона \"О социальных гарантиях сотрудникам некоторых федеральных органов исполнительной власти и внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280141",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "d132a515e0dd5b5207191ce4b1a8ea3e95d4c30a303d0a684d2962383f80d0b7",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280135",
+      "title": "Федеральный закон от 28.12.2026 № 489-ФЗ \"О внесении изменения в статью 1 Федерального закона \"Об общем числе мировых судей и количестве судебных участков в субъектах Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280135",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "a6bf3482fc57a4c978bae21787c450b75c5eb9233c104ba2045dfeb78913a4af",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280136",
+      "title": "Федеральный закон от 28.12.2026 № 488-ФЗ \"О внесении изменений в статьи 53 и 54 Федерального закона \"О рыболовстве и сохранении водных биологических ресурсов\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280136",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "94eb72b0180a94677e4265150f064ef507f19cdd2d9f44e50c617c836ea7e2e5",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280142",
+      "title": "Федеральный закон от 28.12.2026 № 487-ФЗ \"О внесении изменения в статью 16 Федерального закона \"Об индивидуальном (персонифицированном) учете в системах обязательного пенсионного страхования и обязательного социального страхования\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280142",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "7d9b18ae34158cbde9cea63be567d8a1c04b4bfc5a6643c70938c1693249842e",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280140",
+      "title": "Федеральный закон от 28.12.2026 № 486-ФЗ \"О внесении изменений в Федеральный закон \"О федеральной территории \"Сириус\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280140",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "8f4b8e0b46f9df59287eb559d42cb9599b23df81e7dc75e7edd8161ade78b85c",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280139",
+      "title": "Федеральный закон от 28.12.2026 № 485-ФЗ \"О внесении изменения в статью 44 Федерального закона \"Об объектах культурного наследия (памятниках истории и культуры) народов Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280139",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "8d08d8f5ccb6f8a947bef3391921d16386fed30db9f0d4dfcb90ce1037a0159a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280137",
+      "title": "Федеральный закон от 28.12.2026 № 484-ФЗ \"О внесении изменений в статью 55 Градостроительного кодекса Российской Федерации и Федеральный закон \"О государственной регистрации недвижимости\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280137",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "d678f7f27bd10e30c5abedb19942b859ccede8d8c9404085b3dd98b5a1696784",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280132",
+      "title": "Федеральный закон от 28.12.2026 № 483-ФЗ \"О внесении изменений в статью 36 Федерального закона \"О санитарно-эпидемиологическом благополучии населения\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280132",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "cb4e684627779e9d131cf2043d907cc16450529ded6c4c089c2b44e2e13be353",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280134",
+      "title": "Федеральный закон от 28.12.2026 № 482-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280134",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "63ccff112d56f96b0d8d93d551a2a73365ff3511c25648d18167deabccc9d2a3",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280127",
+      "title": "Федеральный закон от 28.12.2026 № 481-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280127",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "e47598b6e0b51da6d050febcca45d83e453b67a5830aa5ca15548f7c3e3b063e",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280138",
+      "title": "Федеральный закон от 28.12.2026 № 480-ФЗ \"О внесении изменений в Федеральный закон \"Об объектах культурного наследия (памятниках истории и культуры) народов Российской Федерации\" и статью 48 Градостроительного кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280138",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "185d45edf6441bcb6c86c4f308fb3242fea40daa22659d21655c188636540f93",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280126",
+      "title": "Федеральный закон от 28.12.2026 № 479-ФЗ \"О внесении изменений в Федеральный закон \"О мелиорации земель\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280126",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "c120fd8a72ff90fdacefd759378631d422238ca24d4c9d2c7569961811c5ec9d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280130",
+      "title": "Федеральный закон от 28.12.2026 № 478-ФЗ \"О внесении изменений в Федеральный закон \"О Государственной корпорации по атомной энергии \"Росатом\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280130",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "2c6b58e23d8bd5b63b7c29bd3fafa6c899b26544e83b2cb88458a17cd94334de",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280125",
+      "title": "Федеральный закон от 28.12.2026 № 477-ФЗ \"О внесении изменений в статьи 5 и 10 Федерального закона \"О рекламе\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280125",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "9becec621dc6f4dd3daf15211cfb7165f8b794a066a9ef980f27417497c7592f",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280131",
+      "title": "Федеральный закон от 28.12.2026 № 476-ФЗ \"О внесении изменений в Федеральный закон \"Об основах охраны здоровья граждан в Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280131",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "6b78924c5713381c1eea5710151f0886633790e6cfafee6652edbdbd1a8ec958",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280124",
+      "title": "Федеральный закон от 28.12.2026 № 475-ФЗ \"О внесении изменения в статью 9 Федерального закона \"Об иммунопрофилактике инфекционных болезней\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280124",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "5b0803f93a63a38f7c1cb7cd4d3f19f873a65c2f7f82b7fa19f01cd453ebc7b4",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280129",
+      "title": "Федеральный закон от 28.12.2026 № 474-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280129",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "802d4d31cd63553a33deda9975b71bf18e30b4227bedc129e2d5611d2a35901c",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280128",
+      "title": "Федеральный закон от 28.12.2026 № 473-ФЗ \"О внесении изменений в Федеральный закон \"Об обращении лекарственных средств\" и Федеральный закон \"Об основах охраны здоровья граждан в Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280128",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "c6111e6eb1bf0698c69daf0602bf2d47e9292a291751df6608934d79bd781063",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280122",
+      "title": "Федеральный закон от 28.12.2026 № 472-ФЗ \"О внесении изменений в Федеральный закон \"О государственном контроле за осуществлением международных автомобильных перевозок и отдельных каботажных автомобильных перевозок и об ответственности за нарушение порядка их выполнения\" и Федеральный закон \"Устав железнодорожного транспорта Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280122",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "2edb3d7926babe1968007e596be119053cf20615dad11723c8a31357a0592701",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280123",
+      "title": "Федеральный закон от 28.12.2026 № 471-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280123",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "c19e4d1be934461053711788d1865bf369f6ba7a23e4567dc42b38d23f407b9a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280120",
+      "title": "Федеральный закон от 28.12.2026 № 470-ФЗ \"О внесении изменения в статью 12 Федерального закона \"О государственном оборонном заказе\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280120",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "2795db751a85411dffe8cc0c77ffa25bd6afc340548cb40a8460188a3a09e5a0",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280117",
+      "title": "Федеральный закон от 28.12.2026 № 469-ФЗ \"О внесении изменений в Федеральный закон \"О промышленной политике в Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280117",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "d2f9199fe32e6902086f310b19dd26f28193d6d004a761bb630c961b88c218d1",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280118",
+      "title": "Федеральный закон от 28.12.2026 № 468-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280118",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "aa6157295f5101d85d0e061949f3861cb790831bd5bb6c3a171588135d57aab5",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280121",
+      "title": "Федеральный закон от 28.12.2026 № 467-ФЗ \"О внесении изменений в Федеральный закон \"Об особых экономических зонах в Российской Федерации\" и статью 7 Федерального закона \"О внесении изменений в Федеральный закон \"Об особых экономических зонах в Российской Федерации\" и отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280121",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "cd960057d0aa63ec2e3db2d9191e70d8a32ff7cf1ea0cf45c7df3c2c8b26258d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280119",
+      "title": "Федеральный закон от 28.12.2026 № 466-ФЗ \"О внесении изменений в статью 16 Федерального закона \"О Следственном комитете Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280119",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "fe03e05fcbf5eee96d5d27db1bd07d09975629303e57a4a51bcf7a0f89cc000d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280109",
+      "title": "Федеральный закон от 28.12.2026 № 465-ФЗ \"О внесении изменений в Федеральный закон \"Об отходах производства и потребления\" и отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280109",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "0ad91dd0ddaedce7b39af0a8c8ec90582c6d36c4fddedd4a47334f13af974777",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280105",
+      "title": "Федеральный закон от 28.12.2026 № 464-ФЗ \"О внесении изменений в статью 43 Федерального закона \"О Следственном комитете Российской Федерации\" и статью 26 Федерального закона \"О контрактной системе в сфере закупок товаров, работ, услуг для обеспечения государственных и муниципальных нужд\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280105",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "1421d5b4bf281297cd6b989b51a513f7c0590de8d4ddbdf02235efbb71d4b3da",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280111",
+      "title": "Федеральный закон от 28.12.2026 № 463-ФЗ \"О внесении изменений в статью 15-1 Федерального закона \"Об информации, информационных технологиях и о защите информации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280111",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "be15a6dd2bb92bd38b2828dabde9e01783be90bb5d6fab1eb701b8275733e3c0",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280108",
+      "title": "Федеральный закон от 28.12.2026 № 462-ФЗ \"О внесении изменений в Федеральный закон \"Об организованных торгах\" и Федеральный закон \"О клиринге, клиринговой деятельности и центральном контрагенте\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280108",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "f58b503c061bf0797b247b75d1820e2ce485a34e387623f845eee55645e59047",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280104",
+      "title": "Федеральный закон от 28.12.2026 № 461-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280104",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "c2c0d3d0d1a1a0b5e9038abe952e790d59699ed48b67f0b3110e39f929a04892",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280103",
+      "title": "Федеральный закон от 28.12.2026 № 460-ФЗ \"О внесении изменений в Федеральный закон \"Об образовании в Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280103",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "805742de6862c45a902ffaa90a80527294662b600003f7d449d89f988993d063",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280133",
+      "title": "Федеральный закон от 28.12.2026 № 459-ФЗ \"О внесении изменений в Федеральный закон \"Об инвестиционном товариществе\" и отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280133",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "31a5ed4d038877a6fc7444392890c8952e91bd10b38c9a22d043ae9ed2034c00",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280114",
+      "title": "Федеральный закон от 28.12.2026 № 458-ФЗ \"О внесении изменений в статью 15 Закона Российской Федерации \"О космической деятельности\" и статьи 7 и 28 Федерального закона \"О Государственной корпорации по космической деятельности \"Роскосмос\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280114",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "b3b3396e084b416575e827c87aa61b85bf61f0714ad06cdeae1ecd776e8a4d83",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280100",
+      "title": "Федеральный закон от 28.12.2026 № 457-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280100",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "427a1ebdf3a40b246690de3873e7a0fb9b64394ebd4a91bba1c83fdefbced4af",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280106",
+      "title": "Федеральный закон от 28.12.2026 № 456-ФЗ \"Об особенностях формирования имущества закрытого паевого инвестиционного фонда, используемого для оказания финансовой поддержки субъектам деятельности в сфере промышленности, и о внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280106",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "6d849eee66998c914a8d5aaa56ba9a763fab43a8dede6e7373594bc108648d0d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280110",
+      "title": "Федеральный закон от 28.12.2026 № 455-ФЗ \"Об управлении имуществом общего назначения в границах территории жилого комплекса и о внесении изменений в статьи 7 и 42 Федерального закона \"О государственной регистрации недвижимости\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280110",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "82ecf496232f9b05d7be0ba68431c81aacb5b0056810a9bd8e737e01a63070f8",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280115",
+      "title": "Федеральный закон от 28.12.2026 № 454-ФЗ \"О внесении изменений в Кодекс Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280115",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "0a1a9ceac899acdea444039c360701c8b6793c744f006114eff29532afb0ac65",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280102",
+      "title": "Федеральный закон от 28.12.2026 № 453-ФЗ \"О внесении изменений в Кодекс Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280102",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "d67655932805263b9f5d3d2b4f009d6df1ac0c10ff829a81dc1c0cee4eed7da8",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280116",
+      "title": "Федеральный закон от 28.12.2026 № 452-ФЗ \"О внесении изменений в статью 349-2 Трудового кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280116",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "6a4326cc73f7fc5f3c55101b009e0d4fe99f85668e61e3439739c6ca90cf2c80",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280069",
+      "title": "Федеральный закон от 28.12.2026 № 451-ФЗ \"О внесении изменения в статью 4.1-1 Кодекса Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280069",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "f13a3070c3f5d75e3c15f84f6b9b0ccd1c1603d2efddb93a801e8d72df752984",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280073",
+      "title": "Федеральный закон от 28.12.2026 № 450-ФЗ \"О внесении изменений в Кодекс Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280073",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "792611a5df028f2320b56be8393b94de32c63a0746189e4f5bc4c4c2d14d6439",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280113",
+      "title": "Федеральный закон от 28.12.2026 № 449-ФЗ \"О внесении изменений в статьи 333-36 и 333-37 части второй Налогового кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280113",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "7280e57b81c60ceda2d3def1d8deb28dcbdfd988660dd5c8ea53b1ed73064762",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280070",
+      "title": "Федеральный закон от 28.12.2026 № 448-ФЗ \"О внесении изменений в Кодекс Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280070",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "504bbe17867dba766006499a10d1fcb4e5c7a00a9915c2be48c67a069a38f5a2",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280071",
+      "title": "Федеральный закон от 28.12.2026 № 447-ФЗ \"О внесении изменения в статью 14.56 Кодекса Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280071",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "b347eb1bdd54a2cce152f3ab82d814abbcf93ca6ed61db8493077d737eacf0bc",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280074",
+      "title": "Федеральный закон от 28.12.2026 № 446-ФЗ \"О внесении изменения в статью 171-5 Уголовного кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280074",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "b473bc890b2e6554e5784d38366bfa48d2e427a5a71353856128574fa8d3ec4d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280068",
+      "title": "Федеральный закон от 28.12.2026 № 445-ФЗ \"О внесении изменений в Уголовный кодекс Российской Федерации и Уголовно-процессуальный кодекс Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280068",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "1cc67dba196eff61fceaa07a6a397fac3f1f2522490cca6a2af4a4596da60510",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280112",
+      "title": "Федеральный закон от 28.12.2026 № 444-ФЗ \"О внесении изменений в статьи 83 и 98-3 Лесного кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280112",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "ab6b78cd35815256629565354107b9a412f5ffe8d10024203e7b4e4f55c5a929",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280107",
+      "title": "Федеральный закон от 28.12.2026 № 443-ФЗ \"О внесении изменений в Кодекс административного судопроизводства Российской Федерации и статью 52 Федерального закона \"Об исполнительном производстве\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280107",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "8e087bf5600f79b3f60d2e021d9db8dcf98a02865d1be40b3791595f5298f981",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280072",
+      "title": "Федеральный закон от 28.12.2026 № 442-ФЗ \"О внесении изменения в статью 151 Уголовно-процессуального кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280072",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "b1a486832963fb7a1b3f8267d96e6e5d4cf9a67e613f25c8ccf6c121d6643a7a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280064",
+      "title": "Федеральный закон от 28.12.2026 № 441-ФЗ \"О внесении изменений в Кодекс Российской Федерации об административных правонарушениях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280064",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "1f0d6a8429dd3e9acb866c970a7e97440c1ac573a91dc3d183355df8d8a31510",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280065",
+      "title": "Федеральный закон от 28.12.2026 № 440-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280065",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "27152919bef47a842a797a5b0b26649530126da214924e0350990eac36a4dd46",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280060",
+      "title": "Федеральный закон от 28.12.2026 № 439-ФЗ \"О внесении изменения в статью 2 Федерального закона \"Об особенностях правового регулирования в сфере оборота оружия и в сфере охранной деятельности, а также о мерах по усилению охраны общественного порядка и обеспечению общественной безопасности в отдельных субъектах Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280060",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "a7acc7424bcba2f992d7fc9f0d6435cfe17790dd8c71971bdee99879b4bf8d27",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280066",
+      "title": "Федеральный закон от 28.12.2026 № 438-ФЗ \"О внесении изменений в статьи 1 и 11 Федерального закона \"О внесении изменений в Федеральный закон \"О несостоятельности (банкротстве)\" и отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280066",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "95b6187ee45ee683c8fbebe7660f3703b1895212e70a5ad36101211ad8fbff52",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280062",
+      "title": "Федеральный закон от 28.12.2026 № 437-ФЗ \"О внесении изменений в статьи 31-1 и 32 Федерального закона \"О семеноводстве\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280062",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "19d165923becb2ddf5575abc084b5547b95c199ca2e4b808de6c45c536e14c39",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280063",
+      "title": "Федеральный закон от 28.12.2026 № 436-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280063",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "f5e1cd3741720fdac408de2953f6119c34939f533e5dcb3fa49ad30fb5d211eb",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280058",
+      "title": "Федеральный закон от 28.12.2026 № 435-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации и признании утратившей силу статьи 4 Федерального закона \"О финансировании судов Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280058",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "5493850cebf4f735c3838f885e45693c71d0696ba89d0e65e33317a018ccebe0",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280059",
+      "title": "Федеральный закон от 28.12.2026 № 434-ФЗ \"О внесении изменений в Федеральный закон \"О Судебном департаменте при Верховном Суде Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280059",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "0b86b6e3bed575ed93c6b367fb6fa70ece2cdb7679430398341eebbdfc39e74e",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280040",
+      "title": "Федеральный закон от 28.12.2026 № 433-ФЗ \"О внесении изменений в статью 19 Закона Российской Федерации \"О статусе судей в Российской Федерации\" и Федеральный закон \"О дополнительных гарантиях социальной защиты судей и работников аппаратов судов Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280040",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "ac7bfa52fa6a76c9bdeace1f4ad465ef3ac8f194ad9ae509bb4bd5f41b169e61",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280042",
+      "title": "Федеральный закон от 28.12.2026 № 432-ФЗ \"О внесении изменения в статью 63 Федерального закона \"О государственной регистрации недвижимости\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280042",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "9a40c87a1c3ff941ec0e1bedd198e3bce3253a3a0d6fa82056863411f462f06e",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280039",
+      "title": "Федеральный закон от 28.12.2026 № 431-ФЗ \"О внесении изменения в статью 61-1 Бюджетного кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280039",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "12f8a5cf719803aab9d16d90451bbcf97b2d738c3b312c2a09ceca5456d9f11f",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280038",
+      "title": "Федеральный закон от 28.12.2026 № 430-ФЗ \"О внесении изменений в статью 12 Федерального закона \"О государственной гражданской службе Российской Федерации\" и статью 2 Федерального закона \"О внесении изменений в статьи 22 и 25-1 Федерального закона \"О государственной гражданской службе Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280038",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "6a3f255325edeba127285ffd45916a38b6032dc1e4a3f99993eb21dc47088538",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280041",
+      "title": "Федеральный закон от 28.12.2026 № 429-ФЗ \"О внесении изменений в Федеральный закон \"Об Особой экономической зоне в Калининградской области и о внесении изменений в некоторые законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280041",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "180cbe39b3f6c7aba2fa6ae29f28091bb466de1c5d4693c5ad9c77de6f400263",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280101",
+      "title": "Федеральный закон от 28.12.2026 № 428-ФЗ \"О внесении изменений в Федеральный закон \"О негосударственных пенсионных фондах\", отдельные законодательные акты Российской Федерации и признании утратившими силу отдельных законодательных актов (положений законодательных актов) Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280101",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "67d7d5b1da3308b57a665ca5b66433fa02ebc6900a1a6947eb3a45836d6577ed",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280061",
+      "title": "Федеральный закон от 28.12.2026 № 427-ФЗ \"О внесении изменений в статьи 3 и 6 Федерального закона \"Об обязательном социальном страховании на случай временной нетрудоспособности и в связи с материнством\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280061",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "1526cebf9ae215df0d6d73aeea69f40be504a55985f034d918c6dd0472031d1c",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280067",
+      "title": "Федеральный закон от 28.12.2026 № 426-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280067",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "16ad151c109e3541abc8357adfcccb72ea27d74b159d9c723444d9eb8be83862",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280037",
+      "title": "Федеральный закон от 28.12.2026 № 425-ФЗ \"О внесении изменений в статьи 6-1 и 10 Федерального закона \"Об особенностях пенсионного и дополнительного социального обеспечения граждан, проживающих на территориях Донецкой Народной Республики, Луганской Народной Республики, Запорожской области и Херсонской области\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280037",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "15538c1fadf3a9edb7ec2743d8c93b2971789fad7cc7ad319e109319a39953eb",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280036",
+      "title": "Федеральный закон от 28.12.2026 № 424-ФЗ \"О внесении изменений в статьи 5 и 8 Федерального закона \"Об особенностях пенсионного и дополнительного социального обеспечения граждан, проживающих на территориях Донецкой Народной Республики, Луганской Народной Республики, Запорожской области и Херсонской области” и статью 3 Федерального закона \"Об особенностях правового регулирования отношений по обязательному социальному страхованию граждан, проживающих на территориях Донецкой Народной Республики, Луганской Народной Республики, Запорожской области и Херсонской области\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280036",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "e6fb183650c0d70ca7e0b3951fb1ca043834d4ccd94759750aadef6c01c78147",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280035",
+      "title": "Федеральный закон от 28.12.2026 № 423-ФЗ \"О внесении изменений в Федеральный закон \"Об осуществлении идентификации и (или) аутентификации физических лиц с использованием биометрических персональных данных, о внесении изменений в отдельные законодательные акты Российской Федерации и признании утратившими силу отдельных положений законодательных актов Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280035",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "a85314dac27cd8a076f3dbca7586a2bff4278aa7b0a89e2778df23af40945f00",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280034",
+      "title": "Федеральный закон от 28.12.2026 № 422-ФЗ \"О внесении изменения в статью 34 Арбитражного процессуального кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280034",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "b499e02e6dda3cf9d0dfdfbcf665dd1afb688f3ad6610d7548287bc0fd9dbb03",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280033",
+      "title": "Федеральный закон от 28.12.2026 № 421-ФЗ \"О внесении изменений в часть вторую Налогового кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280033",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "ba31c66ebfd1459e8d143b6ee0770e602bfdd94674a6f9fe50ec09bec1307b3a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280032",
+      "title": "Федеральный закон от 28.12.2026 № 420-ФЗ \"О внесении изменений в Бюджетный кодекс Российской Федерации и статьи 47 и 48 Федерального закона \"О внесении изменений в отдельные законодательные акты Российской Федерации, приостановлении действия отдельных положений законодательных актов Российской Федерации, признании утратившими силу отдельных положений законодательных актов Российской Федерации и об установлении особенностей исполнения бюджетов бюджетной системы Российской Федерации в 2027 году\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280032",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "e8d8980bdf121c1299b6d59226b60dc3c2990a93f46cbf43a544bc3edd2e6209",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280031",
+      "title": "Федеральный закон от 28.12.2026 № 419-ФЗ \"О внесении изменений в статью 241 Бюджетного кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280031",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "083869b876b48558f129a5cefd662c736857e62cc402fd56ca253ec7eda9a0ca",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280030",
+      "title": "Федеральный закон от 28.12.2026 № 418-ФЗ \"О внесении изменений в статьи 284 и 427 части второй Налогового кодекса Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280030",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "68eb834ea116cbd21c29d5d98b7264cb555bf92fcfe96027bdc494fe4d349868",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280029",
+      "title": "Федеральный закон от 28.12.2026 № 417-ФЗ \"О внесении изменений в Уголовный кодекс Российской Федерации и Уголовно-процессуальный кодекс Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280029",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "03ef93a91f9db984af887afb8c9b16b69abe620fbb0eb58293df105c8a1bbc93",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280028",
+      "title": "Федеральный закон от 28.12.2026 № 416-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280028",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "8a423f76cec2dcc3602f743f766f1230ad940d2ff7b68d7418fce7dd1e126437",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280027",
+      "title": "Федеральный закон от 28.12.2026 № 415-ФЗ \"О внесении изменения в статью 18 Федерального закона \"О развитии сельского хозяйства\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280027",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "8325bcec94ad206eb249ab9890c86f0ad260d4c4bb3f21c973720e914812d4ca",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280022",
+      "title": "Федеральный закон от 28.12.2026 № 414-ФЗ \"О внесении изменений в части первую и вторую Налогового кодекса Российской Федерации и отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280022",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "f1b1fedfaa6fed2bd3b353867730a408d286646862b98205b48eb78e50ff8a29",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280021",
+      "title": "Федеральный закон от 28.12.2026 № 413-ФЗ \"О внесении изменений в отдельные законодательные акты Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280021",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "a06404a4decbdaf47452b52ad422a427a00f7b695e59f5f684e928a2cf7e9de0",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280020",
+      "title": "Федеральный закон от 28.12.2026 № 412-ФЗ \"О территории опережающего развития Арктической зоны Российской Федерации и других территорий Севера, Сибири и Дальнего Востока Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280020",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "2a88d28f47b4a6a3a530be8e5acae097fd0bc7c5c465c21efc0d342fe02d9e4d",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280019",
+      "title": "Федеральный закон от 28.12.2026 № 411-ФЗ \"О внесении изменений в статью 112 Федерального закона \"О контрактной системе в сфере закупок товаров, работ, услуг для обеспечения государственных и муниципальных нужд\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280019",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "6bed6f838d37555569e695f8cb9f58c4b21e895b2d0d801dbe1f3aa41d88b122",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612280001",
+      "title": "Постановление Конституционного Суда Российской Федерации от 25.12.2026 № 75-П по делу о проверке конституционности пунктов 1, 2 и 3 статьи 222, статьи 301 и пункта 1 статьи 302 Гражданского кодекса Российской Федерации в связи с жалобами граждан Дзарданова Алексея Михайловича, Кравченко Данила Юрьевича и Маслякова Евгения Владимировича",
+      "url": "https://publication.pravo.gov.ru/document/0001202612280001",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "metadataHash": "a3e80f0c8b4c475f3b0a4774ef07e16421ab0a647d59494430cbbe11063d7062",
+      "reason": "new-publication",
+      "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612260001",
       "title": "Указ Президента Российской Федерации от 26.12.2026 № 998 \"Об исполняющем обязанности Губернатора Мурманской области\"",
