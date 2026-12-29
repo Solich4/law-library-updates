@@ -2,6 +2,8 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202612290028": "40d7eb7d866eb84b4297f21b34f13ebb3e2575fffb5026b131d892241cea24bc",
+        "0001202612290001": "2ca65c7615da98a5595598eb32d65ec1ff3d09a0a8723dc639d5ed57ef02906a",
         "0001202612280025": "10721a63387443446658b8f1ca9011c9d074f973f13fbcd4ca56d1fc816c5211",
         "0001202612280024": "126bda79bfb7ef7d1012a01047196e1cb10fc86a1aef267790b1c1d7c1804f32",
         "0001202612280023": "8f3c6a31a83a9833bb0b434a91c7092359c7e068d6adb9a7afef0cf4c1f7d662",
@@ -199,9 +201,7 @@
         "0001202611300085": "aa54ad03202d7dd00d42f9b9dd3c96c02bb7222f11ca6f2c94caf679c8bbd67e",
         "0001202611300044": "8c4290bf89fe576f63e2d849cbc4070a7b5f77c7a74f33dc2d9d26890d3088e0",
         "0001202611300043": "e56c549aa785bd81b4b146c08471827b2d41bcb5b71e60c8541ee03937b6dc5b",
-        "0001202611300042": "016ee3d0ae23c89fcb338ff16d33ae82680f2c9878db6274e4c8d01d15c3c0cf",
-        "0001202611300041": "d7542d8d0e9bc729de612005b40c5b3bb6940a359d8302d162e7c6fc86a08691",
-        "0001202611300040": "0aa8de18bfb186fa71ee0ec1753e5ba90f2689a2238771d71a822ff4f1a52b7e"
+        "0001202611300042": "016ee3d0ae23c89fcb338ff16d33ae82680f2c9878db6274e4c8d01d15c3c0cf"
       }
     },
     "court": {
@@ -3238,6 +3238,26 @@
       "metadataHash": "a3e80f0c8b4c475f3b0a4774ef07e16421ab0a647d59494430cbbe11063d7062",
       "reason": "new-publication",
       "sourceGroup": "court",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612290028": {
+      "id": "0001202612290028",
+      "title": "Указ Президента Российской Федерации от 29.12.2026 № 1005 \"О внесении изменений в перечень категорий лиц, имеющих право на получение стипендии Президента Российской Федерации гражданам Российской Федерации, имеющим высокие спортивные результаты или способствовавшим их достижению, периодов выплаты и размеров такой стипендии, утвержденный Указом Президента Российской Федерации от 30 декабря 2024 г. № 1128\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612290028",
+      "publishedAt": "2026-12-28T21:00:00+00:00",
+      "metadataHash": "40d7eb7d866eb84b4297f21b34f13ebb3e2575fffb5026b131d892241cea24bc",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202612290001": {
+      "id": "0001202612290001",
+      "title": "Указ Президента Российской Федерации от 29.12.2026 № 1004 \"О Чрезвычайном и Полномочном После Российской Федерации в Княжестве Лихтенштейн по совместительству\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612290001",
+      "publishedAt": "2026-12-28T21:00:00+00:00",
+      "metadataHash": "2ca65c7615da98a5595598eb32d65ec1ff3d09a0a8723dc639d5ed57ef02906a",
+      "reason": "new-publication",
+      "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
     }
   }
