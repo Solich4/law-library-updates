@@ -1,22 +1,10 @@
 {
-  "checkedAt": "2026-12-28T22:25:20.219954+00:00",
+  "checkedAt": "2026-12-29T07:01:14.408667+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
   "errors": [
     {
-      "document": "criminal",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "document": "forest",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "civil-1",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "administrative-offences",
       "error": "<urlopen error timed out>"
     }
   ],
@@ -568,7 +556,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "police:new-deferred-edition:501217:501218,501219": {
       "document": "police",
@@ -11642,6 +11630,17 @@
         }
       ]
     },
+    "criminal": {
+      "editionId": 501424,
+      "editionDate": "20261213",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 494253,
+          "editionDate": "20270301"
+        }
+      ]
+    },
     "urban": {
       "editionId": 477703,
       "editionDate": "20260901",
@@ -11822,6 +11821,12 @@
         }
       ]
     },
+    "civil-1": {
+      "editionId": 498756,
+      "editionDate": "20261023",
+      "officialBodyReady": true,
+      "futureEditions": []
+    },
     "civil-2": {
       "editionId": 493400,
       "editionDate": "20260610",
@@ -11833,6 +11838,21 @@
       "editionDate": "20261213",
       "officialBodyReady": true,
       "futureEditions": []
+    },
+    "administrative-offences": {
+      "editionId": 501253,
+      "editionDate": "20261211",
+      "officialBodyReady": true,
+      "futureEditions": [
+        {
+          "editionId": 495401,
+          "editionDate": "20270123"
+        },
+        {
+          "editionId": 496102,
+          "editionDate": "20270101"
+        }
+      ]
     },
     "tax-1": {
       "editionId": 501276,
