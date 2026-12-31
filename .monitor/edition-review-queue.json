@@ -1,10 +1,50 @@
 {
-  "checkedAt": "2026-12-30T23:37:28.449688+00:00",
+  "checkedAt": "2026-12-31T06:15:24.696528+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
   "errors": [
     {
+      "document": "land",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "urban",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-4",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "budget",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "arbitration",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-1",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-2",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "criminal-procedure",
+      "error": "<urlopen error timed out>"
+    },
+    {
       "document": "administrative-offences",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "tax-1",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "constitution",
       "error": "<urlopen error timed out>"
     }
   ],
@@ -528,7 +568,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "police:active-body-status-changed:501217:501218,501219": {
       "document": "police",
@@ -11590,7 +11630,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "police:active-body-status-changed:503529:501218,501219": {
       "document": "police",
@@ -11627,7 +11667,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "labour:new-deferred-edition:492286:495396,503379": {
       "document": "labour",
@@ -11660,7 +11700,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "water:active-edition-changed:503096:496075": {
       "document": "water",
@@ -11689,7 +11729,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "water:active-body-status-changed:503096:496075": {
       "document": "water",
@@ -11718,7 +11758,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "housing:new-deferred-edition:501232:485999,495376,503107": {
       "document": "housing",
@@ -11800,7 +11840,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "forest:new-deferred-edition:496070:496071,496073,503349": {
       "document": "forest",
@@ -11845,153 +11885,6 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
-    },
-    "urban:active-edition-changed:503101:337133,503102,503103,503104": {
-      "document": "urban",
-      "reason": "active-edition-changed",
-      "baseline": {
-        "editionId": 477703,
-        "editionDate": "20260901",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 337133,
-            "editionDate": "20270101"
-          },
-          {
-            "editionId": 493299,
-            "editionDate": "20270301"
-          },
-          {
-            "editionId": 496081,
-            "editionDate": "20270901"
-          }
-        ]
-      },
-      "observed": {
-        "editionId": 503101,
-        "editionDate": "20261228",
-        "officialBodyReady": false,
-        "futureEditions": [
-          {
-            "editionId": 337133,
-            "editionDate": "20270101"
-          },
-          {
-            "editionId": 503102,
-            "editionDate": "20270108"
-          },
-          {
-            "editionId": 503103,
-            "editionDate": "20270301"
-          },
-          {
-            "editionId": 503104,
-            "editionDate": "20270901"
-          }
-        ]
-      },
-      "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
-    },
-    "urban:active-body-status-changed:503101:337133,503102,503103,503104": {
-      "document": "urban",
-      "reason": "active-body-status-changed",
-      "baseline": {
-        "editionId": 477703,
-        "editionDate": "20260901",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 337133,
-            "editionDate": "20270101"
-          },
-          {
-            "editionId": 493299,
-            "editionDate": "20270301"
-          },
-          {
-            "editionId": 496081,
-            "editionDate": "20270901"
-          }
-        ]
-      },
-      "observed": {
-        "editionId": 503101,
-        "editionDate": "20261228",
-        "officialBodyReady": false,
-        "futureEditions": [
-          {
-            "editionId": 337133,
-            "editionDate": "20270101"
-          },
-          {
-            "editionId": 503102,
-            "editionDate": "20270108"
-          },
-          {
-            "editionId": 503103,
-            "editionDate": "20270301"
-          },
-          {
-            "editionId": 503104,
-            "editionDate": "20270901"
-          }
-        ]
-      },
-      "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
-    },
-    "urban:new-deferred-edition:503101:337133,503102,503103,503104": {
-      "document": "urban",
-      "reason": "new-deferred-edition",
-      "baseline": {
-        "editionId": 477703,
-        "editionDate": "20260901",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 337133,
-            "editionDate": "20270101"
-          },
-          {
-            "editionId": 493299,
-            "editionDate": "20270301"
-          },
-          {
-            "editionId": 496081,
-            "editionDate": "20270901"
-          }
-        ]
-      },
-      "observed": {
-        "editionId": 503101,
-        "editionDate": "20261228",
-        "officialBodyReady": false,
-        "futureEditions": [
-          {
-            "editionId": 337133,
-            "editionDate": "20270101"
-          },
-          {
-            "editionId": 503102,
-            "editionDate": "20270108"
-          },
-          {
-            "editionId": 503103,
-            "editionDate": "20270301"
-          },
-          {
-            "editionId": 503104,
-            "editionDate": "20270901"
-          }
-        ]
-      },
-      "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
       "articleChangeError": "<urlopen error timed out>"
     },
     "penal-enforcement:new-deferred-edition:500816:503423": {
@@ -12017,100 +11910,6 @@
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
       "articleChangeError": "<urlopen error timed out>"
-    },
-    "budget:new-deferred-edition:501283:483532,501286,501287,501365,503412": {
-      "document": "budget",
-      "reason": "new-deferred-edition",
-      "baseline": {
-        "editionId": 501283,
-        "editionDate": "20261211",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 483532,
-            "editionDate": "20270901"
-          },
-          {
-            "editionId": 501284,
-            "editionDate": "20270101"
-          },
-          {
-            "editionId": 501286,
-            "editionDate": "20280101"
-          },
-          {
-            "editionId": 501287,
-            "editionDate": "20280701"
-          },
-          {
-            "editionId": 501365,
-            "editionDate": "20270401"
-          }
-        ]
-      },
-      "observed": {
-        "editionId": 501283,
-        "editionDate": "20261211",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 483532,
-            "editionDate": "20270901"
-          },
-          {
-            "editionId": 501286,
-            "editionDate": "20280101"
-          },
-          {
-            "editionId": 501287,
-            "editionDate": "20280701"
-          },
-          {
-            "editionId": 501365,
-            "editionDate": "20270401"
-          },
-          {
-            "editionId": 503412,
-            "editionDate": "20270101"
-          }
-        ]
-      },
-      "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
-    },
-    "arbitration:new-deferred-edition:483504:495393,503377": {
-      "document": "arbitration",
-      "reason": "new-deferred-edition",
-      "baseline": {
-        "editionId": 483504,
-        "editionDate": "20260101",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 495393,
-            "editionDate": "20270727"
-          }
-        ]
-      },
-      "observed": {
-        "editionId": 483504,
-        "editionDate": "20260101",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 495393,
-            "editionDate": "20270727"
-          },
-          {
-            "editionId": 503377,
-            "editionDate": "20270101"
-          }
-        ]
-      },
-      "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
     },
     "administrative-procedure:new-deferred-edition:490431:503273,503274": {
       "document": "administrative-procedure",
@@ -12138,7 +11937,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "civil-procedure:new-deferred-edition:496093:503369": {
       "document": "civil-procedure",
@@ -12267,7 +12066,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "tax-2:active-body-status-changed:503398:483515,501263,501265,501266,501267,501270,503402,503403,503404,503405,503406": {
       "document": "tax-2",
@@ -12477,127 +12276,6 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
-    },
-    "civil-1:new-deferred-edition:498756:503464": {
-      "document": "civil-1",
-      "reason": "new-deferred-edition",
-      "baseline": {
-        "editionId": 498756,
-        "editionDate": "20261023",
-        "officialBodyReady": true,
-        "futureEditions": []
-      },
-      "observed": {
-        "editionId": 498756,
-        "editionDate": "20261023",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 503464,
-            "editionDate": "20280301"
-          }
-        ]
-      },
-      "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
-    },
-    "criminal-procedure:new-deferred-edition:501681:503389,503391": {
-      "document": "criminal-procedure",
-      "reason": "new-deferred-edition",
-      "baseline": {
-        "editionId": 501681,
-        "editionDate": "20261213",
-        "officialBodyReady": true,
-        "futureEditions": []
-      },
-      "observed": {
-        "editionId": 501681,
-        "editionDate": "20261213",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 503389,
-            "editionDate": "20270101"
-          },
-          {
-            "editionId": 503391,
-            "editionDate": "20270108"
-          }
-        ]
-      },
-      "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
-    },
-    "tax-1:new-deferred-edition:501276:483526,501278,501279,501280,501281,503409": {
-      "document": "tax-1",
-      "reason": "new-deferred-edition",
-      "baseline": {
-        "editionId": 501276,
-        "editionDate": "20261130",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 483526,
-            "editionDate": "20270401"
-          },
-          {
-            "editionId": 501277,
-            "editionDate": "20270101"
-          },
-          {
-            "editionId": 501278,
-            "editionDate": "20270701"
-          },
-          {
-            "editionId": 501279,
-            "editionDate": "20270901"
-          },
-          {
-            "editionId": 501280,
-            "editionDate": "20280101"
-          },
-          {
-            "editionId": 501281,
-            "editionDate": "20280701"
-          }
-        ]
-      },
-      "observed": {
-        "editionId": 501276,
-        "editionDate": "20261130",
-        "officialBodyReady": true,
-        "futureEditions": [
-          {
-            "editionId": 483526,
-            "editionDate": "20270401"
-          },
-          {
-            "editionId": 501278,
-            "editionDate": "20270701"
-          },
-          {
-            "editionId": 501279,
-            "editionDate": "20270901"
-          },
-          {
-            "editionId": 501280,
-            "editionDate": "20280101"
-          },
-          {
-            "editionId": 501281,
-            "editionDate": "20280701"
-          },
-          {
-            "editionId": 503409,
-            "editionDate": "20270101"
-          }
-        ]
-      },
-      "reviewRequired": true,
-      "articleChangesStatus": "unavailable",
       "articleChangeError": "<urlopen error timed out>"
     }
   },
@@ -12668,17 +12346,6 @@
         }
       ]
     },
-    "land": {
-      "editionId": 501418,
-      "editionDate": "20261213",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 502170,
-          "editionDate": "20270901"
-        }
-      ]
-    },
     "criminal": {
       "editionId": 501424,
       "editionDate": "20261213",
@@ -12713,29 +12380,6 @@
         },
         {
           "editionId": 503349,
-          "editionDate": "20270901"
-        }
-      ]
-    },
-    "urban": {
-      "editionId": 503101,
-      "editionDate": "20261228",
-      "officialBodyReady": false,
-      "futureEditions": [
-        {
-          "editionId": 337133,
-          "editionDate": "20270101"
-        },
-        {
-          "editionId": 503102,
-          "editionDate": "20270108"
-        },
-        {
-          "editionId": 503103,
-          "editionDate": "20270301"
-        },
-        {
-          "editionId": 503104,
           "editionDate": "20270901"
         }
       ]
@@ -12786,59 +12430,6 @@
       "editionDate": "20261102",
       "officialBodyReady": true,
       "futureEditions": []
-    },
-    "civil-4": {
-      "editionId": 475868,
-      "editionDate": "20260104",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 496067,
-          "editionDate": "20270101"
-        }
-      ]
-    },
-    "budget": {
-      "editionId": 501283,
-      "editionDate": "20261211",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 483532,
-          "editionDate": "20270901"
-        },
-        {
-          "editionId": 501286,
-          "editionDate": "20280101"
-        },
-        {
-          "editionId": 501287,
-          "editionDate": "20280701"
-        },
-        {
-          "editionId": 501365,
-          "editionDate": "20270401"
-        },
-        {
-          "editionId": 503412,
-          "editionDate": "20270101"
-        }
-      ]
-    },
-    "arbitration": {
-      "editionId": 483504,
-      "editionDate": "20260101",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 495393,
-          "editionDate": "20270727"
-        },
-        {
-          "editionId": 503377,
-          "editionDate": "20270101"
-        }
-      ]
     },
     "administrative-procedure": {
       "editionId": 490431,
@@ -12927,75 +12518,6 @@
           "editionDate": "20300101"
         }
       ]
-    },
-    "civil-1": {
-      "editionId": 498756,
-      "editionDate": "20261023",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 503464,
-          "editionDate": "20280301"
-        }
-      ]
-    },
-    "civil-2": {
-      "editionId": 493400,
-      "editionDate": "20260610",
-      "officialBodyReady": true,
-      "futureEditions": []
-    },
-    "criminal-procedure": {
-      "editionId": 501681,
-      "editionDate": "20261213",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 503389,
-          "editionDate": "20270101"
-        },
-        {
-          "editionId": 503391,
-          "editionDate": "20270108"
-        }
-      ]
-    },
-    "tax-1": {
-      "editionId": 501276,
-      "editionDate": "20261130",
-      "officialBodyReady": true,
-      "futureEditions": [
-        {
-          "editionId": 483526,
-          "editionDate": "20270401"
-        },
-        {
-          "editionId": 501278,
-          "editionDate": "20270701"
-        },
-        {
-          "editionId": 501279,
-          "editionDate": "20270901"
-        },
-        {
-          "editionId": 501280,
-          "editionDate": "20280101"
-        },
-        {
-          "editionId": 501281,
-          "editionDate": "20280701"
-        },
-        {
-          "editionId": 503409,
-          "editionDate": "20270101"
-        }
-      ]
-    },
-    "constitution": {
-      "editionId": 406785,
-      "editionDate": "20221005",
-      "officialBodyReady": false,
-      "futureEditions": []
     }
   },
   "contentRevision": 20
