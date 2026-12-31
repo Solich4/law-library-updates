@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T14:30:35.983822+00:00",
+  "checkedAt": "2026-12-31T23:38:47.431150+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -16,6 +16,76 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612310086",
       "publishedAt": "2026-12-30T21:00:00+00:00",
       "metadataHash": "115c76a99870785a27d1f9d5a976a502169dc0bcf7d02d3c9beec0ebf09eb875",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612310126",
+      "title": "Указ Президента Российской Федерации от 31.12.2026 № 1018 \"О присвоении классных чинов государственной гражданской службы Российской Федерации федеральным государственным гражданским служащим\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612310126",
+      "publishedAt": "2026-12-30T21:00:00+00:00",
+      "metadataHash": "e974ee7d6ea5420e74eee703ca75b784aff7d5ec6f9ba1e6d6e0f076cd844bd3",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612310124",
+      "title": "Указ Президента Российской Федерации от 31.12.2026 № 1017 \"О Комиссии при Президенте Российской Федерации по развитию экосистем цифровой экономики и цифровых платформ\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612310124",
+      "publishedAt": "2026-12-30T21:00:00+00:00",
+      "metadataHash": "3f3826fcbe4f21c1c2852799a7db0b189085546b89289ab9440df62752411ef4",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612310098",
+      "title": "Указ Президента Российской Федерации от 31.12.2026 № 1016 \"О проведении в Российской Федерации Года человека труда\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612310098",
+      "publishedAt": "2026-12-30T21:00:00+00:00",
+      "metadataHash": "6376a48d11827ec5d2e50160ce80ce177ac721d71674708ed455b274f3096f0e",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612310119",
+      "title": "Указ Президента Российской Федерации от 31.12.2026 № 1015 \"О направлении представителей Центрального банка Российской Федерации для работы в иностранных государствах\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612310119",
+      "publishedAt": "2026-12-30T21:00:00+00:00",
+      "metadataHash": "eb0368e766cbab6fee61f86004b311ecd93439e4a97c4f72ef80ea885d10f3cd",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612310118",
+      "title": "Указ Президента Российской Федерации от 31.12.2026 № 1014 \"О внесении изменения в Устав федерального государственного бюджетного учреждения \"Российский институт стратегических исследований\", утвержденный Указом Президента Российской Федерации от 27 апреля 2020 г. № 290\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612310118",
+      "publishedAt": "2026-12-30T21:00:00+00:00",
+      "metadataHash": "ee1f823d14e98923bbb996de014096bffa15f244b5e9a4a9f8be85692ac1e79c",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612310125",
+      "title": "Указ Президента Российской Федерации от 31.12.2026 № 1013 \"О назначении судей федеральных судов и о представителе Президента Российской Федерации в квалификационной коллегии судей Республики Дагестан\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612310125",
+      "publishedAt": "2026-12-30T21:00:00+00:00",
+      "metadataHash": "2f288d255e610e4b8b8d01de6a88d5eb0b306fad9db51a3924ad5265dcaa0e85",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202612310123",
+      "title": "Распоряжение Президента Российской Федерации от 31.12.2026 № 507-рп \"О специальном решении о совершении сделок (операций) публичным акционерным обществом \"Газпром\" и лицами, находящимися под его контролем\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202612310123",
+      "publishedAt": "2026-12-30T21:00:00+00:00",
+      "metadataHash": "5302a272508174abf55619329547ca54f5ff7e41a201b12349a3d7880bb11a39",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
