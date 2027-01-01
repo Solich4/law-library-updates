@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T06:48:12.585015+00:00",
+  "checkedAt": "2027-01-01T19:48:57.149710+00:00",
   "mode": "live-official-trigger",
   "transports": {
     "president": "http-untrusted-trigger-only",
@@ -10,6 +10,86 @@
   "monitoringSince": "2026-10-23",
   "problems": [],
   "pendingReview": [
+    {
+      "id": "0001202701010004",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 9 \"О внесении изменений в перечень воинских должностей, подлежащих замещению высшими офицерами Министерства Российской Федерации по делам гражданской обороны, чрезвычайным ситуациям и ликвидации последствий стихийных бедствий, и соответствующих этим должностям воинских званий, утвержденный Указом Президента Российской Федерации от 26 июля 2011 г. № 1009\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010004",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "958ff1aabbffcc2f36de2c4f7bb04b984ab5a2f0412702e5adefca289cc8c17b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202701010003",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 8 \"О заместителе руководителя Федерального агентства по делам Содружества Независимых Государств, соотечественников, проживающих за рубежом, и по международному гуманитарному сотрудничеству\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010003",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "f5eb2863f919e4db7d15975fe6cc56ef99a6fe15705defbc2eaeccb9b460fa82",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202701010006",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 6 \"О присвоении классных чинов государственной гражданской службы Российской Федерации и классных чинов юстиции федеральным государственным гражданским служащим\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010006",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "302b9cc053fec907beada14374d5624d12663b6be75ea7ff98842c1ac59f39f5",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202701010002",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 4 \"О праздновании 80-летия Общероссийской общественно-государственной просветительской организации \"Российское общество \"Знание\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010002",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "e86d7b3fd2df0448770a6cd8af4f22a766a615773c3588d6f1d4036910dec5cb",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202701010001",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 3 \"О внесении изменений в Указ Президента Российской Федерации от 3 августа 2023 г. № 582 \"О мерах по обеспечению обязательного государственного страхования жизни и здоровья граждан Российской Федерации, пребывающих в добровольческих формированиях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010001",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "a38c4d333afe2196e9329a9f3acac5f086bb1e9c43943c6c9bb0ea4c897a5be1",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202701010005",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 10 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010005",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "865fa141cb6f79006cb0f92111863c3c2f476f39c76444aeed20dcd31cf9842b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202701010007",
+      "title": "Распоряжение Президента Российской Федерации от 01.01.2027 № 4-рп \"О поощрении\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010007",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "2272c87dddc7c9d1b983070a8e883c64230f870b9982ea3e757b6766c682868b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    {
+      "id": "0001202701010008",
+      "title": "Распоряжение Президента Российской Федерации от 01.01.2027 № 11-рп \"О специальном решении о совершении сделок (операций) с акциями публичных акционерных обществ \"Россети Центр\" и \"Россети Центр и Приволжье\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010008",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "86cdb701922fb6fbbeda14df92daa0b2075359b131885512f9694f3ade920b66",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
     {
       "id": "0001202612310086",
       "title": "Указ Президента Российской Федерации от 30.12.2026 № 1009 \"О внесении изменения в Указ Президента Российской Федерации от 18 марта 2022 г. № 126 \"О дополнительных временных мерах экономического характера по обеспечению финансовой стабильности Российской Федерации в сфере валютного регулирования\"",

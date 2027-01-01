@@ -2,6 +2,14 @@
   "feeds": {
     "president": {
       "known": {
+        "0001202701010004": "958ff1aabbffcc2f36de2c4f7bb04b984ab5a2f0412702e5adefca289cc8c17b",
+        "0001202701010003": "f5eb2863f919e4db7d15975fe6cc56ef99a6fe15705defbc2eaeccb9b460fa82",
+        "0001202701010006": "302b9cc053fec907beada14374d5624d12663b6be75ea7ff98842c1ac59f39f5",
+        "0001202701010002": "e86d7b3fd2df0448770a6cd8af4f22a766a615773c3588d6f1d4036910dec5cb",
+        "0001202701010001": "a38c4d333afe2196e9329a9f3acac5f086bb1e9c43943c6c9bb0ea4c897a5be1",
+        "0001202701010005": "865fa141cb6f79006cb0f92111863c3c2f476f39c76444aeed20dcd31cf9842b",
+        "0001202701010007": "2272c87dddc7c9d1b983070a8e883c64230f870b9982ea3e757b6766c682868b",
+        "0001202701010008": "86cdb701922fb6fbbeda14df92daa0b2075359b131885512f9694f3ade920b66",
         "0001202612310126": "e974ee7d6ea5420e74eee703ca75b784aff7d5ec6f9ba1e6d6e0f076cd844bd3",
         "0001202612310124": "3f3826fcbe4f21c1c2852799a7db0b189085546b89289ab9440df62752411ef4",
         "0001202612310098": "6376a48d11827ec5d2e50160ce80ce177ac721d71674708ed455b274f3096f0e",
@@ -193,15 +201,7 @@
         "0001202612020025": "2561496b7021d5aad7fc4e3ca5e062f5e269b60522f8d8d74148da721f7adbcc",
         "0001202612020026": "47c657cd3c901813be2357474c9d22846fa435cfad3bb95e67a9548fef2e3e16",
         "0001202612020024": "2beffc65311f7dd487054cd1d8cc72e1b5fca648c241cb060ef39e6a125aac6e",
-        "0001202612020039": "afc9ac98e8c1378a199f88aa269b2b2c4954dd2d62dc99ab45eadbd2eb866cf6",
-        "0001202612020040": "9bc45f613961437758c6c8c83dea32df58458d40986b782e039497a8dc77f157",
-        "0001202612010003": "396acb5ba6e8264a19ff60af84427e7bf0e0290a6453e3e857ff6d8047a43ae4",
-        "0001202612010002": "05bc3436ade434189a4b14697deaca355caacf23a94ed662db36f16fcda6779b",
-        "0001202611300080": "9a87d05303f0868e4d86bf0c91ca98d8762b086463e16b3f0672d56029fbc1e4",
-        "0001202611300054": "a81960d6d375916d475ee10d359ccae41e6be565953f7f551495a6e3ecb0a779",
-        "0001202611300053": "4a9552660dfe5203f0c0042244b65c91d0b992094fc43c5bf2b00af93e69659a",
-        "0001202611300082": "4cb46d03a6bcafa449bf684271bb645cccc5709fd253bf95c1b540479ce8a41c",
-        "0001202611300052": "3c64d39cde13d0d5a40685cf4138d1ce6aab7680a920187febe8f6fd5d47f4c3"
+        "0001202612020039": "afc9ac98e8c1378a199f88aa269b2b2c4954dd2d62dc99ab45eadbd2eb866cf6"
       }
     },
     "court": {
@@ -3336,6 +3336,86 @@
       "url": "https://publication.pravo.gov.ru/document/0001202612310123",
       "publishedAt": "2026-12-30T21:00:00+00:00",
       "metadataHash": "5302a272508174abf55619329547ca54f5ff7e41a201b12349a3d7880bb11a39",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202701010004": {
+      "id": "0001202701010004",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 9 \"О внесении изменений в перечень воинских должностей, подлежащих замещению высшими офицерами Министерства Российской Федерации по делам гражданской обороны, чрезвычайным ситуациям и ликвидации последствий стихийных бедствий, и соответствующих этим должностям воинских званий, утвержденный Указом Президента Российской Федерации от 26 июля 2011 г. № 1009\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010004",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "958ff1aabbffcc2f36de2c4f7bb04b984ab5a2f0412702e5adefca289cc8c17b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202701010003": {
+      "id": "0001202701010003",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 8 \"О заместителе руководителя Федерального агентства по делам Содружества Независимых Государств, соотечественников, проживающих за рубежом, и по международному гуманитарному сотрудничеству\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010003",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "f5eb2863f919e4db7d15975fe6cc56ef99a6fe15705defbc2eaeccb9b460fa82",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202701010006": {
+      "id": "0001202701010006",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 6 \"О присвоении классных чинов государственной гражданской службы Российской Федерации и классных чинов юстиции федеральным государственным гражданским служащим\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010006",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "302b9cc053fec907beada14374d5624d12663b6be75ea7ff98842c1ac59f39f5",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202701010002": {
+      "id": "0001202701010002",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 4 \"О праздновании 80-летия Общероссийской общественно-государственной просветительской организации \"Российское общество \"Знание\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010002",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "e86d7b3fd2df0448770a6cd8af4f22a766a615773c3588d6f1d4036910dec5cb",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202701010001": {
+      "id": "0001202701010001",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 3 \"О внесении изменений в Указ Президента Российской Федерации от 3 августа 2023 г. № 582 \"О мерах по обеспечению обязательного государственного страхования жизни и здоровья граждан Российской Федерации, пребывающих в добровольческих формированиях\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010001",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "a38c4d333afe2196e9329a9f3acac5f086bb1e9c43943c6c9bb0ea4c897a5be1",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202701010005": {
+      "id": "0001202701010005",
+      "title": "Указ Президента Российской Федерации от 01.01.2027 № 10 \"О награждении государственными наградами Российской Федерации\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010005",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "865fa141cb6f79006cb0f92111863c3c2f476f39c76444aeed20dcd31cf9842b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202701010007": {
+      "id": "0001202701010007",
+      "title": "Распоряжение Президента Российской Федерации от 01.01.2027 № 4-рп \"О поощрении\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010007",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "2272c87dddc7c9d1b983070a8e883c64230f870b9982ea3e757b6766c682868b",
+      "reason": "new-publication",
+      "sourceGroup": "president",
+      "reviewStatus": "scope-and-legal-effect-not-reviewed"
+    },
+    "0001202701010008": {
+      "id": "0001202701010008",
+      "title": "Распоряжение Президента Российской Федерации от 01.01.2027 № 11-рп \"О специальном решении о совершении сделок (операций) с акциями публичных акционерных обществ \"Россети Центр\" и \"Россети Центр и Приволжье\"",
+      "url": "https://publication.pravo.gov.ru/document/0001202701010008",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "metadataHash": "86cdb701922fb6fbbeda14df92daa0b2075359b131885512f9694f3ade920b66",
       "reason": "new-publication",
       "sourceGroup": "president",
       "reviewStatus": "scope-and-legal-effect-not-reviewed"
