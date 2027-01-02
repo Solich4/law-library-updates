@@ -1,18 +1,30 @@
 {
-  "checkedAt": "2027-01-02T06:05:01.113985+00:00",
+  "checkedAt": "2027-01-02T13:40:11.830306+00:00",
   "scope": "Detection only. No automatic legal interpretation, content replacement, signing or publication.",
   "transport": "Official legacy metadata endpoint uses HTTP; changes are untrusted review triggers until corroborated.",
   "errors": [
     {
-      "document": "land",
+      "document": "police",
       "error": "<urlopen error timed out>"
     },
     {
-      "document": "inland-water",
+      "document": "criminal",
       "error": "<urlopen error timed out>"
     },
     {
-      "document": "administrative-procedure",
+      "document": "forest",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "air",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "civil-3",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "document": "arbitration",
       "error": "<urlopen error timed out>"
     },
     {
@@ -24,15 +36,7 @@
       "error": "<urlopen error timed out>"
     },
     {
-      "document": "tax-2",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "tax-1",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "document": "constitution",
+      "document": "civil-1",
       "error": "<urlopen error timed out>"
     }
   ],
@@ -556,7 +560,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "police:active-body-status-changed:501217:501218,501219": {
       "document": "police",
@@ -584,7 +588,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "police:new-deferred-edition:501217:501218,501219": {
       "document": "police",
@@ -11614,7 +11618,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "police:active-body-status-changed:501218:501219": {
       "document": "police",
@@ -11647,7 +11651,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "labour:new-deferred-edition:492286:495396,503379": {
       "document": "labour",
@@ -11680,7 +11684,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "water:active-edition-changed:496075:": {
       "document": "water",
@@ -11728,7 +11732,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "housing:new-deferred-edition:501232:485999,495376,503107": {
       "document": "housing",
@@ -11773,7 +11777,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "No official article headings"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "criminal:active-edition-changed:503424:494253,503426": {
       "document": "criminal",
@@ -11872,7 +11876,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "forest:new-deferred-edition:496070:496071,496073,503349": {
       "document": "forest",
@@ -11917,7 +11921,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "urban:active-edition-changed:337133:503102,503103,503104": {
       "document": "urban",
@@ -12007,7 +12011,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "urban:new-deferred-edition:337133:503102,503103,503104": {
       "document": "urban",
@@ -12052,7 +12056,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "penal-enforcement:new-deferred-edition:500816:503423": {
       "document": "penal-enforcement",
@@ -12076,7 +12080,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "civil-4:active-edition-changed:496067:": {
       "document": "civil-4",
@@ -12191,7 +12195,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "budget:active-body-status-changed:503412:483532,501286,501287,501365": {
       "document": "budget",
@@ -12306,7 +12310,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "administrative-procedure:active-edition-changed:503273:503274": {
       "document": "administrative-procedure",
@@ -12330,7 +12334,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "administrative-procedure:active-body-status-changed:503273:503274": {
       "document": "administrative-procedure",
@@ -12354,7 +12358,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "administrative-procedure:new-deferred-edition:503273:503274": {
       "document": "administrative-procedure",
@@ -12517,7 +12521,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "<urlopen error timed out>"
+      "articleChangeError": "No official article headings"
     },
     "tax-2:active-body-status-changed:503402:483515,501263,501265,501266,501267,501270,503403,503404,503405,503406": {
       "document": "tax-2",
@@ -12618,7 +12622,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article source total timeout"
+      "articleChangeError": "No official article headings"
     },
     "tax-2:new-deferred-edition:503402:483515,501263,501265,501266,501267,501270,503403,503404,503405,503406": {
       "document": "tax-2",
@@ -12719,7 +12723,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article source total timeout"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "civil-1:new-deferred-edition:498756:503464": {
       "document": "civil-1",
@@ -12743,7 +12747,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article comparison run budget exhausted"
+      "articleChangeError": "No official article headings"
     },
     "criminal-procedure:active-edition-changed:503389:503391": {
       "document": "criminal-procedure",
@@ -12767,7 +12771,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article comparison run budget exhausted"
+      "articleChangeError": "<urlopen error timed out>"
     },
     "criminal-procedure:active-body-status-changed:503389:503391": {
       "document": "criminal-procedure",
@@ -12791,7 +12795,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article comparison run budget exhausted"
+      "articleChangeError": "No official article headings"
     },
     "criminal-procedure:new-deferred-edition:503389:503391": {
       "document": "criminal-procedure",
@@ -12815,7 +12819,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article comparison run budget exhausted"
+      "articleChangeError": "No official article headings"
     },
     "administrative-offences:active-edition-changed:496102:495401,503385,503387,503388": {
       "document": "administrative-offences",
@@ -12860,7 +12864,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article comparison run budget exhausted"
+      "articleChangeError": "No official article headings"
     },
     "administrative-offences:active-body-status-changed:496102:495401,503385,503387,503388": {
       "document": "administrative-offences",
@@ -12905,7 +12909,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article comparison run budget exhausted"
+      "articleChangeError": "No official article headings"
     },
     "administrative-offences:new-deferred-edition:496102:495401,503385,503387,503388": {
       "document": "administrative-offences",
@@ -12950,7 +12954,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article comparison run budget exhausted"
+      "articleChangeError": "No official article headings"
     },
     "tax-1:active-edition-changed:503409:483526,501278,501279,501280,501281": {
       "document": "tax-1",
@@ -13015,7 +13019,7 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article comparison run budget exhausted"
+      "articleChangeError": "No official article headings"
     },
     "tax-1:active-body-status-changed:503409:483526,501278,501279,501280,501281": {
       "document": "tax-1",
@@ -13080,21 +13084,10 @@
       },
       "reviewRequired": true,
       "articleChangesStatus": "unavailable",
-      "articleChangeError": "Article comparison run budget exhausted"
+      "articleChangeError": "No official article headings"
     }
   },
   "observed": {
-    "police": {
-      "editionId": 501218,
-      "editionDate": "20270101",
-      "officialBodyReady": false,
-      "futureEditions": [
-        {
-          "editionId": 501219,
-          "editionDate": "20270301"
-        }
-      ]
-    },
     "labour": {
       "editionId": 492286,
       "editionDate": "20260901",
@@ -13141,36 +13134,13 @@
         }
       ]
     },
-    "criminal": {
-      "editionId": 503424,
-      "editionDate": "20270101",
-      "officialBodyReady": false,
-      "futureEditions": [
-        {
-          "editionId": 494253,
-          "editionDate": "20270301"
-        },
-        {
-          "editionId": 503426,
-          "editionDate": "20270108"
-        }
-      ]
-    },
-    "forest": {
-      "editionId": 496070,
-      "editionDate": "20260901",
+    "land": {
+      "editionId": 501418,
+      "editionDate": "20261213",
       "officialBodyReady": true,
       "futureEditions": [
         {
-          "editionId": 496071,
-          "editionDate": "20270301"
-        },
-        {
-          "editionId": 496073,
-          "editionDate": "20280301"
-        },
-        {
-          "editionId": 503349,
+          "editionId": 502170,
           "editionDate": "20270901"
         }
       ]
@@ -13194,13 +13164,21 @@
         }
       ]
     },
-    "air": {
-      "editionId": 492300,
-      "editionDate": "20260901",
+    "inland-water": {
+      "editionId": 477761,
+      "editionDate": "20260301",
       "officialBodyReady": true,
       "futureEditions": [
         {
-          "editionId": 492301,
+          "editionId": 495404,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 496108,
+          "editionDate": "20270901"
+        },
+        {
+          "editionId": 496109,
           "editionDate": "20280301"
         }
       ]
@@ -13215,12 +13193,6 @@
           "editionDate": "20270627"
         }
       ]
-    },
-    "civil-3": {
-      "editionId": 498859,
-      "editionDate": "20261102",
-      "officialBodyReady": true,
-      "futureEditions": []
     },
     "civil-4": {
       "editionId": 496067,
@@ -13251,25 +13223,61 @@
         }
       ]
     },
-    "arbitration": {
-      "editionId": 503377,
+    "administrative-procedure": {
+      "editionId": 503273,
       "editionDate": "20270101",
       "officialBodyReady": false,
       "futureEditions": [
         {
-          "editionId": 495393,
-          "editionDate": "20270727"
+          "editionId": 503274,
+          "editionDate": "20270108"
         }
       ]
     },
-    "civil-1": {
-      "editionId": 498756,
-      "editionDate": "20261023",
-      "officialBodyReady": true,
+    "tax-2": {
+      "editionId": 503402,
+      "editionDate": "20270101",
+      "officialBodyReady": false,
       "futureEditions": [
         {
-          "editionId": 503464,
-          "editionDate": "20280301"
+          "editionId": 483515,
+          "editionDate": "20271001"
+        },
+        {
+          "editionId": 501263,
+          "editionDate": "20270301"
+        },
+        {
+          "editionId": 501265,
+          "editionDate": "20270701"
+        },
+        {
+          "editionId": 501266,
+          "editionDate": "20270727"
+        },
+        {
+          "editionId": 501267,
+          "editionDate": "20270901"
+        },
+        {
+          "editionId": 501270,
+          "editionDate": "20990101"
+        },
+        {
+          "editionId": 503403,
+          "editionDate": "20270128"
+        },
+        {
+          "editionId": 503404,
+          "editionDate": "20270401"
+        },
+        {
+          "editionId": 503405,
+          "editionDate": "20280101"
+        },
+        {
+          "editionId": 503406,
+          "editionDate": "20300101"
         }
       ]
     },
@@ -13312,6 +13320,39 @@
           "editionDate": "20270901"
         }
       ]
+    },
+    "tax-1": {
+      "editionId": 503409,
+      "editionDate": "20270101",
+      "officialBodyReady": false,
+      "futureEditions": [
+        {
+          "editionId": 483526,
+          "editionDate": "20270401"
+        },
+        {
+          "editionId": 501278,
+          "editionDate": "20270701"
+        },
+        {
+          "editionId": 501279,
+          "editionDate": "20270901"
+        },
+        {
+          "editionId": 501280,
+          "editionDate": "20280101"
+        },
+        {
+          "editionId": 501281,
+          "editionDate": "20280701"
+        }
+      ]
+    },
+    "constitution": {
+      "editionId": 406785,
+      "editionDate": "20221005",
+      "officialBodyReady": false,
+      "futureEditions": []
     }
   },
   "contentRevision": 20
